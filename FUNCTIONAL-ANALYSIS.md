@@ -1,6 +1,6 @@
 # Analyse fonctionnelle — Levier de verrouillage (locating lever, Davenport Model B)
 
-Méthode : bête à cornes → pieuvre (interacteurs) → fonctions de service → fonctions techniques → critères. Sources : `research/RESEARCH-part1-locking-lever.md`, nomenclature OEM, tech tips Davenport, docx du rapport.
+Méthode : bête à cornes → pieuvre (interacteurs) → fonctions de service → fonctions techniques. Sources : `research/RESEARCH-part1-locking-lever.md`, nomenclature OEM, tech tips Davenport, docx du rapport.
 
 ## 1. Bête à cornes (besoin)
 
@@ -44,63 +44,63 @@ Décomposition des fonctions de service en **fonctions techniques internes** —
 
 ### FS1 — Verrouiller et localiser la tête tournante après indexation
 
-| FT | Fonction technique | Critère associé |
-|---|---|---|
-| FT1.1 | Recevoir l'ordre de verrouillage de la came | Synchronisation avec le cycle d'index |
-| FT1.2 | Engager le contact avec les blocs de localisation | Côté angle d'abord, rappel 0,012" |
-| FT1.3 | Reporter l'effort de verrouillage sur les 5 blocs simultanément | Répartition d'effort, ±0,001" entre blocs |
-| FT1.4 | Maintenir la position pendant l'usinage (pas de desserrage) | Tenue vibratoire, cadence ~2,5 index/s |
-| FT1.5 | Libérer la tête en fin de cycle pour le prochain index | Dégagement complet des blocs |
+| FT | Fonction technique |
+|---|---|
+| FT1.1 | Recevoir l'ordre de verrouillage de la came |
+| FT1.2 | Engager le contact avec les blocs de localisation |
+| FT1.3 | Reporter l'effort de verrouillage sur les 5 blocs simultanément |
+| FT1.4 | Maintenir la position pendant l'usinage (pas de desserrage) |
+| FT1.5 | Libérer la tête en fin de cycle pour le prochain index |
 
 ### FS2 — Dégager les blocs pendant la rotation
 
-| FT | Fonction technique | Critère associé |
-|---|---|---|
-| FT2.1 | Suivre la came sur toute la course d'index | Sans accrochage, sans jeu excessif |
-| FT2.2 | Occuper une position à l'écart des blocs pendant la rotation | Dégagement ≥ course de rotation du barillet |
-| FT2.3 | Revenant en position de verrouillage à la fin de course | Reproductibilité de la position |
+| FT | Fonction technique |
+|---|---|
+| FT2.1 | Suivre la came sur toute la course d'index |
+| FT2.2 | Occuper une position à l'écart des blocs pendant la rotation |
+| FT2.3 | Revenir en position de verrouillage à la fin de course |
 
 ### FS3 — Transmettre l'effort came → levier
 
-| FT | Fonction technique | Critère associé |
-|---|---|---|
-| FT3.1 | Convertir le mouvement de rotation de la came en basculement du levier | Rapport de transmission stable |
-| FT3.2 | Absorber les à-coups d'engagement/dégagement | Durabilité du contact (galet/axe) |
-| FT3.3 | Limiter l'usure du contact came/levier | Lubrification, matière de contact |
+| FT | Fonction technique |
+|---|---|
+| FT3.1 | Convertir le mouvement de rotation de la came en basculement du levier |
+| FT3.2 | Absorber les à-coups d'engagement/dégagement |
+| FT3.3 | Limiter l'usure du contact came/levier |
 
 ### FS4 — Reporter l'effort sur les blocs sans se déformer
 
-| FT | Fonction technique | Critère associé |
-|---|---|---|
-| FT4.1 | Diffuser l'effort dans la structure du levier | Contrainte < limite matière / coefficient |
-| FT4.2 | Conserver la géométrie des faces de contact | Portée 90 %, planéité |
-| FT4.3 | Éviter la flexion parasite du bras | Raideur du bras |
+| FT | Fonction technique |
+|---|---|
+| FT4.1 | Diffuser l'effort dans la structure du levier |
+| FT4.2 | Conserver la géométrie des faces de contact |
+| FT4.3 | Éviter la flexion parasite du bras |
 
 ### FS5 — Permettre le réglage
 
-| FT | Fonction technique | Critère associé |
-|---|---|---|
-| FT5.1 | Autoriser un déplacement de réglage en position montée | Excentrique accessible |
-| FT5.2 | Verrouiller le réglage une fois obtenu | Pas de déréglage en service |
-| FT5.3 | Rendre le réglage mesurable | Repère/lecture broche 3 < +0,002" |
+| FT | Fonction technique |
+|---|---|
+| FT5.1 | Autoriser un déplacement de réglage en position montée |
+| FT5.2 | Verrouiller le réglage une fois obtenu |
+| FT5.3 | Rendre le réglage mesurable |
 
 ### FS6/FS7 — Tenue vibratoire et environnementale
 
-| FT | Fonction technique | Critère associé |
-|---|---|---|
-| FT6.1 | Résister aux vibrations sans jeu au pivot | Jeu goupille/bague maîtrisé |
-| FT6.2 | Éviter les résonances propres du bras | Fréquences propres hors excitation |
-| FT7.1 | Résister à l'huile de coupe et aux copeaux | Matière, absence de zones de rétention |
-| FT7.2 | Tenir la température d'atelier | Dilatation compatible avec les jeux |
+| FT | Fonction technique |
+|---|---|
+| FT6.1 | Résister aux vibrations sans jeu au pivot |
+| FT6.2 | Éviter les résonances propres du bras |
+| FT7.1 | Résister à l'huile de coupe et aux copeaux |
+| FT7.2 | Tenir la température d'atelier |
 
 ### FS8/FS9 — Interchangeabilité et montage
 
-| FT | Fonction technique | Critère associé |
-|---|---|---|
-| FT8.1 | Respecter les cotes d'interface (ouverture, entraxe, blocs) | C1–C15 au relevé |
-| FT8.2 | Respecter les ajustements fonctionnels | Alésages, filets aux cotes d'origine |
-| FT9.1 | Se monter avec la goupille et les vis existantes | Ø .248/.250", filets 1/4-20, 7/16-14, 3/8-16 |
-| FT9.2 | Se régler sur la machine sans retouche | Portée 90 %, excentrique |
+| FT | Fonction technique |
+|---|---|
+| FT8.1 | Respecter les cotes d'interface (ouverture, entraxe, blocs) |
+| FT8.2 | Respecter les ajustements fonctionnels |
+| FT9.1 | Se monter avec la goupille et les vis existantes |
+| FT9.2 | Se régler sur la machine sans retouche |
 
 ## 5. Solutions techniques actuelles (constat, post-AFT)
 
@@ -113,20 +113,6 @@ Décomposition des fonctions de service en **fonctions techniques internes** —
 | FT9.x | Goupille 624-1, filets documentés (procédure installation) |
 
 → Cette table est le pont vers la **rétro-conception** : chaque FT doit être retrouvée dans le modèle A0 et vérifiable sur la pièce réelle.
-
-## 6. Critères et niveaux cibles
-
-| FS | Critère | Niveau cible / source |
-|---|---|---|
-| FS1 | Précision de positionnement des 5 blocs | ≤ ±0,001" (~±0,025 mm) — tech tip ST-6183 |
-| FS2 | Dégagement des blocs pendant l'index | Sans contact — procédure fonctionnement |
-| FS3 | Transmission d'effort came→levier | Effort à estimer ; galet/axe 5080-36/37 |
-| FS4 | Rappel à la fermeture | 0,012" (~0,3 mm), contact côté angle d'abord |
-| FS5 | Réglage | Excentrique ; broche 3 < +0,002" |
-| FS6 | Jeu/tenue vibratoire | À définir (fréquence index ~2,5 index/s) |
-| FS7 | Tenue environnement | Huile de coupe, copeaux, T° atelier — matière à identifier |
-| FS8 | Interchangeabilité | Cotes interfaces identiques à l'original |
-| FS9 | Montage | Goupille Ø .248/.250", filets 1/4-20, 7/16-14, 3/8-16 ; portée 90 % |
 
 ## 6. Hypothèses à lever (relevé fablab)
 
