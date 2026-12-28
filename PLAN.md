@@ -15,14 +15,26 @@
 
 ## Étape 1 — Analyse fonctionnelle du système
 
-`FUNCTIONAL-ANALYSIS.md` est une **première passe** à corriger et compléter. Travail à faire :
+`FUNCTIONAL-ANALYSIS.md` est une première passe à corriger et compléter. Quatre blocs :
 
-- **Contraintes de la pièce** : inventorier et inférer toutes les contraintes (ajustements, filets, portée d'appui, rappel, jeux, tenue mécanique) à partir des docs OEM + observation de la pièce
-- **Environnement** : caractériser ce qui agit sur la pièce (vibrations, huile de coupe, copeaux, température, cadence ~8 600 cycles/h) et ses conséquences sur les fonctions
-- **Système dans son ensemble** : comprendre le cycle d'indexation et la place du levier dans la machine (came 5080-75-1, galet/axe 5080-36/37, excentrique 5080-196, goupille 624-1, blocs 724-1…5, extension 5080-35-1) — chaque pièce voisine est un interacteur à documenter
-- **Défauts et usure** : relever sur la pièce réelle les points d'usure et dégradations (bord de l'œillet, jeux, ovalisation des alésages, état des faces de contact) → liste des points à corriger par la reproduction
-- **Validation des fonctions** : vérifier chaque FS/FT du fichier sur la pièce physique ; corriger, compléter ou supprimer ce qui ne correspond pas
-- **Variantes** : esquisser les variantes qui respecteraient les contraintes identifiées (A réplique / B DfAM) — le détail est en étape 3
+**Bloc 1 — Besoin & système** (docs)
+- Bête à cornes finalisé ; phases de vie de la pièce
+- Système + environnement : cycle d'indexation, pièces voisines (came 5080-75-1, galet/axe 5080-36/37, excentrique 5080-196, goupille 624-1, blocs 724-1…5, extension 5080-35-1), ambiant machine
+- Interfaces : entrée/sortie par interacteur
+
+**Bloc 2 — Fonctions** (docs + photos)
+- FAST : hiérarchiser les FS ; fonctions de transfert (énergie/effort)
+- Schéma pieuvre ; plan de vérification par fonction
+
+**Bloc 3 — Contraintes & risques** (docs + photos)
+- Inventaire des contraintes : filets, portées, ajustements, rappel, ±0,001"
+- Risques de défaillance : usure, fatigue, desserrage
+
+**Bloc 4 — Terrain** (pièce physique requise)
+- Fiche de relevé ; relevé cotes/masse/matière/usure
+- Validation des FS/FT sur la pièce ; esquisse variantes A/B
+
+Blocs 1–3 parallélisables. Bloc 4 = goulot.
 
 **Livrable** : analyse fonctionnelle validée + liste des contraintes + liste des défauts à corriger.
 
