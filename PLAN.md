@@ -10,14 +10,15 @@
 - [x] Modèle CAO V3 photographique (estimations visuelles)
 - [ ] Relevé au fablab + A0 + variantes + simulation + étude éco
 
-## Étape 1 — Analyse fonctionnelle
+## Étape 1 — Analyse fonctionnelle (technique uniquement)
 
-Finaliser la section 1 du rapport :
+Finaliser la section 1 du rapport — **rien d'économique ici** :
 
 - Confirmer/corriger les fonctions FP/FC et les critères à partir des specs OEM trouvées (±0,001", rappel 0,012", filets, Ø goupille)
-- Compléter le tableau 1.5 (critères chiffrables)
+- Compléter le tableau 1.5 (critères techniques chiffrables : cotes, ajustements, tenue)
 - Ajouter le diagramme des interacteurs (pieuvre) à partir de la nomenclature
 - Documenter les hypothèses restantes (matière, composant de la lumière, repère exact)
+- FC7 (coût/délai) reste un critère de contrainte dans le tableau, **sans chiffrage** — l'étude éco est en étape 5
 
 **Livrable** : section 1 terminée.
 
