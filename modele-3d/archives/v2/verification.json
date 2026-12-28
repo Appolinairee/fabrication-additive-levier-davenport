@@ -1,0 +1,23 @@
+{
+  "version": 2,
+  "statut": "ESTIMATIONS VISUELLES — AUCUNE COTE MESUREE",
+  "taraudages_geometriques": 2,
+  "pas_filets_hypothetiques_mm": [
+    2.0,
+    1.25
+  ],
+  "rebord_peripherique_supprime": true,
+  "cad_valide": true,
+  "solides": 1,
+  "maillage_ferme": true,
+  "normales_coherentes": true,
+  "composants_maillage": 1,
+  "triangles": 8352,
+  "dimensions_mm_hypothetiques": [
+    120.48555755615234,
+    51.42458152770996,
+    24.0
+  ],
+  "volume_cao_mm3": 59821.6205769862,
+  "volume_stl_mm3": 59784.30105486655
+}

@@ -1,0 +1,117 @@
+<div id="levier-davenport-v1">
+  <div class="viz-controls" role="group" aria-label="Orientation de la pièce">
+    <button type="button" class="btn" data-view="relief" aria-pressed="true">Reliefs</button>
+    <button type="button" class="btn" data-view="face" aria-pressed="false">Face</button>
+    <button type="button" class="btn" data-view="dos" aria-pressed="false">Dos</button>
+    <button type="button" class="btn" data-view="profil" aria-pressed="false">Profil</button>
+  </div>
+  <canvas aria-label="Modèle 3D du levier, rotation par glissement ou avec les curseurs ci-dessous" role="img" style="width:100%;height:390px;display:block;touch-action:none"></canvas>
+  <div class="viz-controls">
+    <label class="form-label" for="levier-yaw">Rotation <output id="levier-yaw-val">0°</output>
+      <input id="levier-yaw" class="form-range" type="range" min="-180" max="180" step="1" value="20">
+    </label>
+    <label class="form-label" for="levier-pitch">Inclinaison <output id="levier-pitch-val">0°</output>
+      <input id="levier-pitch" class="form-range" type="range" min="-180" max="180" step="1" value="-48">
+    </label>
+  </div>
+  <div class="text-small" aria-live="polite">Version 2 · taraudages modélisés · cotes et pas estimés</div>
+</div>
+<script type="application/json" id="levier-mesh">MESH_PLACEHOLDER</script>
+<script>
+(() => {
+ const root=document.getElementById('levier-davenport-v1');
+ const canvas=root.querySelector('canvas'), ctx=canvas.getContext('2d');
+ const data=JSON.parse(document.getElementById('levier-mesh').textContent);
+ const yaw=root.querySelector('#levier-yaw'),pitch=root.querySelector('#levier-pitch');
+ const center=[38.238,-3.714,12];
+ const vertices=data.vertices.map(v=>v.map((n,i)=>n-center[i]));
+ const faces=data.faces;
+ let zoom=1, active='relief', drag=null;
+ const presets={relief:[20,-48],face:[0,0],dos:[180,0],profil:[0,-90]};
+ const norm=(v)=>{const l=Math.hypot(...v)||1;return v.map(x=>x/l);};
+ const normal=faces.map(f=>{
+  const a=vertices[f[0]],b=vertices[f[1]],c=vertices[f[2]];
+  const u=b.map((n,i)=>n-a[i]),v=c.map((n,i)=>n-a[i]);
+  return norm([u[1]*v[2]-u[2]*v[1],u[2]*v[0]-u[0]*v[2],u[0]*v[1]-u[1]*v[0]]);
+ });
+ function rgb(css){
+  const probe=document.createElement('span');probe.style.color=css;root.appendChild(probe);
+  const val=getComputedStyle(probe).color;probe.remove();
+  return (val.match(/[\d.]+/g)||['128','128','128']).slice(0,3).map(Number);
+ }
+ function render(){
+  const w=canvas.clientWidth,h=canvas.clientHeight;
+  if(!w||!h)return;
+  const dpr=Math.min(devicePixelRatio||1,2);
+  if(canvas.width!==Math.round(w*dpr)||canvas.height!==Math.round(h*dpr)){
+   canvas.width=Math.round(w*dpr);canvas.height=Math.round(h*dpr);
+  }
+  ctx.setTransform(dpr,0,0,dpr,0,0);ctx.clearRect(0,0,w,h);
+  const ya=Number(yaw.value)*Math.PI/180,pi=Number(pitch.value)*Math.PI/180;
+  const cy=Math.cos(ya),sy=Math.sin(ya),cp=Math.cos(pi),sp=Math.sin(pi);
+  const rotate=([x,y,z])=>[cy*x+sy*(sp*y+cp*z),cp*y-sp*z,-sy*x+cy*(sp*y+cp*z)];
+  const pts=vertices.map(rotate), ns=normal.map(rotate);
+  const scale=Math.min(w/153,h/105)*zoom;
+  const light=norm([-0.35,0.65,1]);
+  const fg=rgb('var(--foreground)'),bg=rgb('var(--background)');
+  // Les faces orientées vers l'observateur sont éclairées et triées en profondeur.
+  const ordered=faces.map((f,i)=>({f,i,z:f.reduce((s,j)=>s+pts[j][2],0)/3}))
+                     .filter(t=>ns[t.i][2]>0.000001).sort((a,b)=>a.z-b.z);
+  for(const t of ordered){
+   const n=ns[t.i];
+   const intensity=Math.max(0,n.reduce((s,v,i)=>s+v*light[i],0));
+   const amount=.26+.55*intensity;
+   const color=fg.map((v,i)=>Math.round(bg[i]+(v-bg[i])*amount));
+   ctx.fillStyle=`rgb(${color.join(',')})`;
+   ctx.beginPath();
+   t.f.forEach((j,k)=>{const v=pts[j],x=w/2+v[0]*scale,y=h/2-v[1]*scale;
+    if(k===0)ctx.moveTo(x,y);else ctx.lineTo(x,y);
+   });
+   ctx.closePath();ctx.fill();
+   // Même teinte pour supprimer les joints de sous-pixels entre triangles coplanaires.
+   ctx.strokeStyle=ctx.fillStyle;ctx.lineWidth=.95;ctx.stroke();
+  }
+  root.querySelector('#levier-yaw-val').textContent=yaw.value+'°';
+  root.querySelector('#levier-pitch-val').textContent=pitch.value+'°';
+  root.querySelectorAll('[data-view]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.view===active)));
+  canvas.dataset.rendered=String(ordered.length);
+ }
+ function persist(){
+  if(window.openai?.setWidgetState)window.openai.setWidgetState({
+   modelContent:{piece:'levier Davenport',vue:active,cotes:'estimées'},
+   privateContent:{yaw:Number(yaw.value),pitch:Number(pitch.value),zoom,active}
+  }).catch(()=>{});
+ }
+ function applyState(state){
+  const s=state?.privateContent;
+  if(s&&Number.isFinite(s.yaw)&&Number.isFinite(s.pitch)){
+   yaw.value=s.yaw;pitch.value=s.pitch;zoom=Math.max(.6,Math.min(1.8,s.zoom||1));active=s.active||'';
+  }render();
+ }
+ for(const slider of [yaw,pitch]){
+  slider.addEventListener('input',()=>{active='';render();});
+  slider.addEventListener('change',persist);
+ }
+ root.querySelectorAll('[data-view]').forEach(b=>b.addEventListener('click',()=>{
+  active=b.dataset.view;[yaw.value,pitch.value]=presets[active];zoom=1;render();persist();
+ }));
+ canvas.addEventListener('pointerdown',e=>{
+  drag={x:e.clientX,y:e.clientY,yaw:Number(yaw.value),pitch:Number(pitch.value)};
+  canvas.setPointerCapture(e.pointerId);
+ });
+ const wrap=a=>((a+180)%360+360)%360-180;
+ canvas.addEventListener('pointermove',e=>{
+  if(!drag)return;active='';
+  yaw.value=wrap(drag.yaw+(e.clientX-drag.x)*.6);
+  pitch.value=wrap(drag.pitch+(e.clientY-drag.y)*.6);render();
+ });
+ canvas.addEventListener('pointerup',()=>{drag=null;persist();});
+ canvas.addEventListener('pointercancel',()=>{drag=null;});
+ canvas.addEventListener('wheel',e=>{e.preventDefault();zoom=Math.max(.6,Math.min(1.8,zoom*Math.exp(-e.deltaY*.001)));render();},{passive:false});
+ new ResizeObserver(render).observe(canvas);
+ new MutationObserver(render).observe(document.documentElement,{attributes:true,attributeFilter:['class','style','data-theme']});
+ window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change',render);
+ window.addEventListener('openai:set_globals',e=>applyState(e.detail?.globals?.widgetState));
+ applyState(window.openai?.widgetState);
+})();
+</script>

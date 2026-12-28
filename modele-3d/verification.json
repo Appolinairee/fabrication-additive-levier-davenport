@@ -1,0 +1,28 @@
+{
+  "version": 3,
+  "statut": "ESTIMATIONS VISUELLES — AUCUNE COTE MESUREE",
+  "taraudages_geometriques": 2,
+  "transitions_courbes": true,
+  "entrees_evasees": 3,
+  "element_bombe": "Relief illustratif, nature et dimensions non identifiées",
+  "pas_filets_hypothetiques_mm": [
+    1.4,
+    0.8
+  ],
+  "rebord_peripherique_supprime": true,
+  "cad_valide": true,
+  "solides": 1,
+  "maillage_ferme": true,
+  "normales_coherentes": true,
+  "composants_maillage": 1,
+  "triangles": 36908,
+  "dimensions_mm_hypothetiques": [
+    119.99565124511719,
+    50.0,
+    24.0
+  ],
+  "volume_cao_mm3": 66775.26280421388,
+  "volume_stl_mm3": 66750.94958523235,
+  "volume_step_reimporte_mm3": 66776.01861186861,
+  "ecart_relatif_step": 1.131867735128882e-05
+}

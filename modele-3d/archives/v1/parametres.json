@@ -1,0 +1,16 @@
+{
+  "statut": "ESTIMATIONS VISUELLES — AUCUNE COTE MESUREE",
+  "echelle": 1.0,
+  "epaisseur_base": 8.0,
+  "epaisseur_grand_bossage": 14.0,
+  "epaisseur_cadre": 24.0,
+  "epaisseur_oeillet": 21.0,
+  "diametre_grand_alesage": 16.0,
+  "diametre_petit_alesage": 8.0,
+  "diametre_trou_lateral_cadre": 13.0,
+  "diametre_trou_lateral_oeillet": 6.0,
+  "diametre_trou_oppose": 3.0,
+  "fenetre_largeur": 28.0,
+  "fenetre_hauteur": 28.0,
+  "fenetre_rayon": 3.0
+}
