@@ -61,10 +61,59 @@ La pièce 2 du projet (« support de barillet », ≈ 30 cm) = **MB-380-2 / 5080
 
 ## 5. Sources
 
-`research/sources/` :
-- `davenport/` — 15 PDF OEM : 11 tech tips, machine condition checklist, bulletins 624-2-SA et 5134-1, World of Attachments.
-- `parts-catalogs/` — nomenclature complète (120 p., Turning Concepts) + page catalogue ISMS.
-- `am-economics/` — white papers GE Additive (fuel nozzle LEAP : −95 % stock, −30 % coût, ×5 durée de vie).
-- `forums/` — articles maintenance/têtes Davenport + « Davenport Dinosaurs » (machine toujours produite et en service).
+### `sources/davenport/` — PDFs officiels Davenport Machine (davenportmachine.com)
 
-Références externes : davenportmachine.com, hyetech.com, internationalscrew.com, setterstools.com, graffpinkert.com, swistek.com, lathes.co.uk, astrela3d.eu, dpsd.ma, 3dware.ma, dssf.fr, medias24.com (Thales 3D Maroc).
+| Fichier | Contenu | URL source |
+|---|---|---|
+| `TT-5080-34-1-installation-locating-lever.pdf` | **Procédure d'installation du levier** (scan, OCR fait) | https://www.davenportmachine.com/wp-content/uploads/TT-5080-34-1-installation-locating-lever.pdf |
+| `TT-check-locating-block.pdf` | Contrôle des blocs de localisation ±0,001" | https://www.davenportmachine.com/wp-content/uploads/TT-check-locating-block.pdf |
+| `Needle-Bearing-624-2-SA-1.pdf` | Bulletin : levier avec roulements à aiguilles (upgrade OEM) | https://www.davenportmachine.com/wp-content/uploads/Needle-Bearing-624-2-SA-1.pdf |
+| `5134-1-geneva-motion-star-wheel.pdf` | Bulletin : roue Geneva, usure coussinets → crashs | https://www.davenportmachine.com/wp-content/uploads/5134-1-geneva-motion-star-wheel.pdf |
+| `machine-condition-checklist-final.pdf` | Checklist état machine (item 4 = tête/levier) | https://www.davenportmachine.com/wp-content/uploads/machine-condition-checklist-final.pdf |
+| `World-of-Attachments.pdf` | Catalogue des attachments + specs Model B | https://www.davenportmachine.com/wp-content/uploads/World-of-Attachments.pdf |
+| `TT-5133-revolving-head-gear.pdf` | Tech tip : roue dentée tête tournante | https://www.davenportmachine.com/wp-content/uploads/TT-5133-revolving-head-gear.pdf |
+| `TT-adjusting-clutch.pdf` | Tech tip : réglage embrayage | https://www.davenportmachine.com/wp-content/uploads/TT-adjusting-clutch.pdf |
+| `TT-cross-slide-installation.pdf` | Tech tip : crosses slides | https://www.davenportmachine.com/wp-content/uploads/TT-cross-slide-installation.pdf |
+| `TT-removing-threading-without-pulley.pdf` | Tech tip : filetage | https://www.davenportmachine.com/wp-content/uploads/TT-removing-threading-without-pulley.pdf |
+| `TT-fitting-slotter-spindle.pdf` | Tech tip : broche slotter | https://www.davenportmachine.com/wp-content/uploads/TT-fitting-slotter-spindle.pdf |
+| `TT-rollaway-clutch-fit.pdf` | Tech tip : embrayage rollaway | https://www.davenportmachine.com/wp-content/uploads/TT-rollaway-clutch-fit.pdf |
+| `TT-slotter-inspection.pdf` | Tech tip : inspection slotter | https://www.davenportmachine.com/wp-content/uploads/TT-slotter-inspection.pdf |
+| `TT-spindle-breakin-procedure.pdf` | Tech tip : rodage broches | https://www.davenportmachine.com/wp-content/uploads/TT-spindle-breakin-procedure.pdf |
+| `barrel-chuck-advantages.pdf` | Tech tip : chucking barillet | https://www.davenportmachine.com/wp-content/uploads/barrel-chuck-advantages.pdf |
+
+### `sources/parts-catalogs/`
+
+| Fichier | Contenu | URL source |
+|---|---|---|
+| `davenport_part_list_turningconcepts.pdf` | Nomenclature complète Model B (120 p.) | https://turningconcepts.com/wp-content/uploads/2020/01/davenport_part_list.xlsx_-_sheet1-1.pdf |
+| `internationalscrew_davenport_catalog.html` | Catalogue après-vente ISMS | https://www.internationalscrew.com/html/davenport_automatic_catalog.htm |
+
+### `sources/am-economics/`
+
+| Fichier | Contenu | URL source |
+|---|---|---|
+| `GE_path_to_production_whitepaper.pdf` | GE Additive : retour d'expérience production AM | https://go.additive.ge.com/rs/706-JIU-273/images/GE%20Additive_Path%20to%20Production_White%20paper_Final.pdf |
+| `GE_journey_AM_whitepaper.pdf` | GE Additive : cas d'usage AM aéro | https://go.additive.ge.com/rs/706-JIU-273/images/GE_JourneyAM_WP_FINAL.pdf |
+| `GE_aerospace_brochure.pdf` | Brochure GE Aerospace AM/MRO | https://3dprint.com/wp-content/uploads/2022/03/GE_Aerospace_Brochure.pdf |
+
+### `sources/forums/` — pages web sauvegardées
+
+| Fichier | URL source |
+|---|---|
+| `davenport-preventative-maintenance.html` | https://www.davenportmachine.com/blog/preventative-maintenance-and-troubleshooting-for-multi-spindle-screw-machines/ |
+| `davenport-understanding-machine-heads.html` | https://www.davenportmachine.com/blog/understanding-machine-heads |
+| `davenport-dinosaurs.html` | https://todaysmachiningworld.com/davenport-screw-machine-history/ |
+
+### Références externes (non téléchargées)
+
+- Tech tips Davenport (page index) : https://www.davenportmachine.com/resources/technical-tips-davenport-machines-parts/
+- Bulletins produit : https://www.davenportmachine.com/engineering-bulletins/
+- Rebuilds ISMS (inclut le 5080-34-1-SA) : https://www.internationalscrew.com/pages/Services/machine_partial_rebuilding.htm
+- Pièces ISMS : https://www.internationalscrew.com/html/davenport_automatic_catalog.htm
+- Hye-Tech (distributeur) : https://hyetech.com/thread-rolls-tooling/davenport-replacement-parts/
+- SettersTools (galet/axe) : https://setterstools.com/item/195 et /item/197
+- Machines d'occasion : graffpinkert.com, swistek.com (~10–37,5 k$)
+- AM Maroc : dpsd.ma (scan→CAO→SLM), 3dware.ma, dssf.fr, Thales 3D Maroc (medias24.com, 06/11/2025)
+- Coûts AM : astrela3d.eu/en/metal-3d-printing-cost/ (~€3,5–10/cm³ LPBF)
+- Parts List Book scanné (23 Mo, à télécharger manuellement) : http://vintagemachinery.org/pubs/detail.aspx?id=33465
+- Manual opérateur 1983 : https://industrialmanuals.com/davenport-model-spindle-screw-machine-operators-instruction-manual-p-1230.php (~93 $) ; https://store.lathes.co.uk/document/md76 (~52 £)
