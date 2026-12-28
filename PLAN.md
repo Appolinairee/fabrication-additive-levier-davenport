@@ -7,18 +7,29 @@
 ## Avancement
 
 - [x] Recherche documentaire + identification de la pièce
-- [x] Modèle CAO V3 photographique (`cad-model/`, estimations visuelles)
-- [x] Analyse fonctionnelle technique (`FUNCTIONAL-ANALYSIS.md`)
-- [ ] Relevé fablab → A0 → variantes → simulation → étude éco
+- [x] Reconstruction CAO photographique V3 (`cad-model/`, estimations visuelles — pas de cotes mesurées)
+- [ ] Analyse fonctionnelle complète et validée
+- [ ] Rétro-conception (relevé + A0)
+- [ ] Variantes A/B + simulation
+- [ ] Étude éco + rapport final
 
-## Étape 1 — Analyse fonctionnelle (terminée, à valider)
+## Étape 1 — Analyse fonctionnelle du système
 
-`FUNCTIONAL-ANALYSIS.md` : bête à cornes, pieuvre (10 interacteurs), 9 fonctions de service, ~25 fonctions techniques. Reste à faire : validation sur la pièce réelle au relevé.
+`FUNCTIONAL-ANALYSIS.md` est une **première passe** à corriger et compléter. Travail à faire :
+
+- **Contraintes de la pièce** : inventorier et inférer toutes les contraintes (ajustements, filets, portée d'appui, rappel, jeux, tenue mécanique) à partir des docs OEM + observation de la pièce
+- **Environnement** : caractériser ce qui agit sur la pièce (vibrations, huile de coupe, copeaux, température, cadence ~8 600 cycles/h) et ses conséquences sur les fonctions
+- **Système dans son ensemble** : comprendre le cycle d'indexation et la place du levier dans la machine (came 5080-75-1, galet/axe 5080-36/37, excentrique 5080-196, goupille 624-1, blocs 724-1…5, extension 5080-35-1) — chaque pièce voisine est un interacteur à documenter
+- **Défauts et usure** : relever sur la pièce réelle les points d'usure et dégradations (bord de l'œillet, jeux, ovalisation des alésages, état des faces de contact) → liste des points à corriger par la reproduction
+- **Validation des fonctions** : vérifier chaque FS/FT du fichier sur la pièce physique ; corriger, compléter ou supprimer ce qui ne correspond pas
+- **Variantes** : esquisser les variantes qui respecteraient les contraintes identifiées (A réplique / B DfAM) — le détail est en étape 3
+
+**Livrable** : analyse fonctionnelle validée + liste des contraintes + liste des défauts à corriger.
 
 ## Étape 2 — Rétro-conception
 
 - **Relevé au fablab** : cotes au pied à coulisse, masse, matière (aimant/étincelle/dureté), photos cotées, usure
-- **Modèle A0** : reconstruire depuis les mesures ; rendre les cotes paramétrables via `cad-model/parameters.json`
+- **Modèle A0** : reconstruire depuis les mesures ; cotes paramétrables via `cad-model/parameters.json`
 - Validation : masse CAO vs réelle (< 5 %)
 
 **Livrable** : A0 figé (STEP/STL) = référence.
@@ -27,7 +38,7 @@
 
 - **A (réplique)** : A0 + surépaisseurs d'usinage sur les zones fonctionnelles
 - **B (DfAM)** : mêmes interfaces, formes libérées (ogive lumière, transitions, évidement)
-- Chaque modification justifiée par un gain chiffré
+- Chaque modification justifiée par un gain chiffré ; les contraintes de l'étape 1 sont les critères de comparaison
 
 **Livrable** : A et B (STEP/STL) + source paramétrique.
 

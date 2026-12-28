@@ -1,5 +1,7 @@
 # Analyse fonctionnelle — Levier de verrouillage (locating lever, Davenport Model B)
 
+**Statut** : première passe — déduite de la documentation OEM et des photos. À valider et corriger sur la pièce réelle (voir `PLAN.md`, étape 1).
+
 Méthode : bête à cornes → pieuvre (interacteurs) → fonctions de service → fonctions techniques. Sources : `research/part1-locking-lever.md`, nomenclature OEM, tech tips Davenport.
 
 ## 1. Bête à cornes (besoin)
