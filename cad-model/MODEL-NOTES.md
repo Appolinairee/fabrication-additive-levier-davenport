@@ -1,14 +1,17 @@
 # Levier Davenport — prototype photographique V3
 
-Cette reconstruction permet de comparer la forme et de réaliser une maquette plastique. Elle repose sur les photos de `../part-1/`, notamment les vues de 11.51.07, 12.51.10 (1), 12.51.13 (1), 12.51.20 (2), 12.51.25 et 12.51.31 (1). Les copies de certaines photos dans le dossier ne sont pas des prises de vue supplémentaires.
+Cette reconstruction permet de comparer la forme et de réaliser une maquette plastique. Elle repose sur les photos de `../part-1/photos/`, notamment les vues de 11.51.07, 12.51.10 (1), 12.51.13 (1), 12.51.20 (2), 12.51.25 et 12.51.31 (1). Les copies de certaines photos ne sont pas des prises de vue supplémentaires.
 
 ## Fichiers utiles
 
-- `levier-prototype.stl` : maillage imprimable, coordonnées en millimètres.
-- `levier-prototype.step` : solide CAO pour FreeCAD, Fusion, SolidWorks, etc.
-- `build.py` et `parameters.json` : source paramétrique et paramètres modifiables.
-- `preview-local.html` : aperçu tournant autonome, ouvrable dans un navigateur, sans connexion ni serveur.
-- `verification.json` : contrôle géométrique du solide et du STL.
+- `output/levier-prototype.stl` : maillage imprimable, coordonnées en millimètres.
+- `output/levier-prototype.step` : solide CAO pour FreeCAD, Fusion, SolidWorks, etc.
+- `output/levier-v2.*`, `output/levier-v3.*` : exports figés des versions précédentes.
+- `output/mesh.json`, `output/verification.json` : maillage et rapport de contrôles.
+- `build.py`, `parameters.json` : source paramétrique et paramètres modifiables.
+- `preview/preview-local.html` : aperçu tournant autonome, ouvrable dans un navigateur, sans connexion ni serveur.
+- `preview/check-*.png` : captures de vérification de l'aperçu.
+- `archives/v1/`, `archives/v2/` : sources et exports des versions initiales.
 
 Le modèle a une face plane à Z=0. Les reliefs et rampes sont sur l'autre face. La lumière centrale traverse la pièce. Les deux alésages principaux, le gros trou latéral du cadre et le trou radial de l'œillet sont modélisés. Dans la paroi opposée au gros taraudage, un petit relief bombé figure l’élément métallique visible sur les photos. Sa nature n’est pas identifiée : ce relief solidaire n’est pas une reproduction de mécanisme.
 

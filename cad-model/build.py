@@ -9,7 +9,9 @@ from pathlib import Path
 import cadquery as cq
 import trimesh
 
-OUT = Path(__file__).resolve().parent
+SRC = Path(__file__).resolve().parent
+OUT = SRC/"output"
+OUT.mkdir(exist_ok=True)
 
 
 def contour():
@@ -145,7 +147,7 @@ def build(p):
 
 
 def export():
-    p=json.loads((OUT/"parameters.json").read_text())
+    p=json.loads((SRC/"parameters.json").read_text())
     shape=build(p)
     cq.exporters.export(shape,str(OUT/"levier-prototype.step"))
     cq.exporters.export(shape,str(OUT/"levier-prototype.stl"),tolerance=.035,angularTolerance=.12)

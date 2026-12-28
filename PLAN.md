@@ -1,31 +1,24 @@
-# PLAN — Projet Fabrication Additive : levier de verrouillage Davenport Model B
+# PLAN — Fabrication additive : levier de verrouillage Davenport Model B
 
-**Objectif** : démontrer (ou infirmer) la pertinence technique et économique de la fabrication additive pour la pièce de rechange n°1 (locating lever ~5080-34-1, ≈15 cm) du Davenport Model B de Howmet Aerospace Casablanca.
+**Objectif** : évaluer la pertinence technique et économique de la fabrication additive pour la pièce de rechange n°1 (locating lever ~5080-34-1, ≈15 cm) du Davenport Model B de Howmet Aerospace Casablanca.
 
-**Contraintes réelles** : la pièce physique est disponible au **fablab** (pas de machine, pas de dossiers Howmet). Toutes les infos fonctionnelles viennent du local : `research/RESEARCH-part1-locking-lever.md`, photos `part-1/`, sources OEM `research/sources/`.
+**Contrainte** : la pièce physique est au fablab ; pas de machine ni de dossiers Howmet. Sources locales : `research/part1-locking-lever.md`, `part-1/photos/`, `research/sources/`.
 
 ## Avancement
 
 - [x] Recherche documentaire + identification de la pièce
-- [x] Modèle CAO V3 photographique (estimations visuelles)
-- [ ] Relevé au fablab + A0 + variantes + simulation + étude éco
+- [x] Modèle CAO V3 photographique (`cad-model/`, estimations visuelles)
+- [x] Analyse fonctionnelle technique (`FUNCTIONAL-ANALYSIS.md`)
+- [ ] Relevé fablab → A0 → variantes → simulation → étude éco
 
-## Étape 1 — Analyse fonctionnelle (technique uniquement)
+## Étape 1 — Analyse fonctionnelle (terminée, à valider)
 
-Finaliser la section 1 du rapport — **rien d'économique ici** :
-
-- Confirmer/corriger les fonctions FP/FC et les critères à partir des specs OEM trouvées (±0,001", rappel 0,012", filets, Ø goupille)
-- Compléter le tableau 1.5 (critères techniques chiffrables : cotes, ajustements, tenue)
-- Ajouter le diagramme des interacteurs (pieuvre) à partir de la nomenclature
-- Documenter les hypothèses restantes (matière, composant de la lumière, repère exact)
-- FC7 (coût/délai) reste un critère de contrainte dans le tableau, **sans chiffrage** — l'étude éco est en étape 5
-
-**Livrable** : section 1 terminée.
+`FUNCTIONAL-ANALYSIS.md` : bête à cornes, pieuvre (10 interacteurs), 9 fonctions de service, ~25 fonctions techniques. Reste à faire : validation sur la pièce réelle au relevé.
 
 ## Étape 2 — Rétro-conception
 
-- **Relevé au fablab** : C1–C15 au pied à coulisse, masse à la balance, matière (aimant/étincelle/dureté), photos cotees, état d'usure
-- **Modèle A0** : reconstruire la pièce depuis les mesures dans `cad-model/build.py` (rendre les cotes paramétrables via `parameters.json`)
+- **Relevé au fablab** : cotes au pied à coulisse, masse, matière (aimant/étincelle/dureté), photos cotées, usure
+- **Modèle A0** : reconstruire depuis les mesures ; rendre les cotes paramétrables via `cad-model/parameters.json`
 - Validation : masse CAO vs réelle (< 5 %)
 
 **Livrable** : A0 figé (STEP/STL) = référence.
@@ -34,7 +27,7 @@ Finaliser la section 1 du rapport — **rien d'économique ici** :
 
 - **A (réplique)** : A0 + surépaisseurs d'usinage sur les zones fonctionnelles
 - **B (DfAM)** : mêmes interfaces, formes libérées (ogive lumière, transitions, évidement)
-- Chaque modif justifiée par un gain chiffré
+- Chaque modification justifiée par un gain chiffré
 
 **Livrable** : A et B (STEP/STL) + source paramétrique.
 
@@ -42,13 +35,12 @@ Finaliser la section 1 du rapport — **rien d'économique ici** :
 
 - Simulation A0/A/B sous le même cas de charge (effort de verrouillage à estimer)
 - Comparer déplacement/contrainte ; vérifier le débattement dans la lumière
-- Compléter le tableau comparatif 3.7 (volume, masse, supports, temps, simulation)
 
-**Livrable** : tableau comparatif rempli.
+**Livrable** : tableau comparatif (volume, masse, supports, temps, simulation).
 
 ## Étape 5 — Étude économique + conclusion
 
-- Devis : OEM (ISMS/Hye-Tech), AM local (DPSD, 3dware, DSSF), revient
+- Devis : OEM (ISMS/Hye-Tech), AM local (DPSD, 3dware, DSSF)
 - Coût/délai A vs B vs achat OEM ; matrice de décision
 - Conclusion : la FA est-elle pertinente pour ce volume de rechange ?
 

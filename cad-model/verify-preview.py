@@ -1,7 +1,7 @@
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 import json
-folder=Path(__file__).resolve().parent
+folder=Path(__file__).resolve().parent/'preview'
 with sync_playwright() as p:
  browser=p.chromium.launch(executable_path='/usr/bin/google-chrome',headless=True,args=['--no-sandbox'])
  page=browser.new_page(viewport={'width':900,'height':760},device_scale_factor=1)
