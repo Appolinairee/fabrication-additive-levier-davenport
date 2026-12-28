@@ -7,7 +7,7 @@ Méthode : bête à cornes → pieuvre (interacteurs) → fonctions de service �
 - **À qui** : la machine Davenport Model B (et indirectement l'opérateur/maintenance)
 - **Sur quoi** : le barillet (tête tournante 8-SA) et son système d'indexation
 - **Dans quel but** : verrouiller et localiser le barillet après chaque indexation, pour que les broches soient positionnées avec précision avant usinage — malgré vibrations, huile et cadence (~8 600 index/h)
-- **Validation du besoin** : la pièce est au catalogue OEM (non obsolète) → le besoin de rechange vient du **coût et du délai d'approvisionnement**, pas de la disparition. À confirmer avec Howmet (volume annuel de casse).
+- **Validation du besoin** : la pièce est au catalogue OEM (non obsolète) → le besoin de rechange relève de la maintenance de la machine.
 
 ## 2. Pieuvre — interacteurs
 
