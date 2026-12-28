@@ -1,13 +1,13 @@
 # Levier Davenport — prototype photographique V3
 
-Cette reconstruction permet de comparer la forme et de réaliser une maquette plastique. Elle repose sur les photos de `pièce 1`, notamment les vues de 11.51.07, 12.51.10 (1), 12.51.13 (1), 12.51.20 (2), 12.51.25 et 12.51.31 (1). Les copies de certaines photos dans le dossier ne sont pas des prises de vue supplémentaires.
+Cette reconstruction permet de comparer la forme et de réaliser une maquette plastique. Elle repose sur les photos de `../part-1/`, notamment les vues de 11.51.07, 12.51.10 (1), 12.51.13 (1), 12.51.20 (2), 12.51.25 et 12.51.31 (1). Les copies de certaines photos dans le dossier ne sont pas des prises de vue supplémentaires.
 
 ## Fichiers utiles
 
 - `levier-prototype.stl` : maillage imprimable, coordonnées en millimètres.
 - `levier-prototype.step` : solide CAO pour FreeCAD, Fusion, SolidWorks, etc.
-- `construire.py` et `parametres.json` : source paramétrique et paramètres modifiables.
-- `apercu-local.html` : aperçu tournant autonome, ouvrable dans un navigateur, sans connexion ni serveur.
+- `build.py` et `parameters.json` : source paramétrique et paramètres modifiables.
+- `preview-local.html` : aperçu tournant autonome, ouvrable dans un navigateur, sans connexion ni serveur.
 - `verification.json` : contrôle géométrique du solide et du STL.
 
 Le modèle a une face plane à Z=0. Les reliefs et rampes sont sur l'autre face. La lumière centrale traverse la pièce. Les deux alésages principaux, le gros trou latéral du cadre et le trou radial de l'œillet sont modélisés. Dans la paroi opposée au gros taraudage, un petit relief bombé figure l’élément métallique visible sur les photos. Sa nature n’est pas identifiée : ce relief solidaire n’est pas une reproduction de mécanisme.
@@ -29,13 +29,13 @@ Pour fixer une première échelle, mesurer la longueur hors tout et renseigner `
 Environnement local installé dans `.cad-venv` dans le dossier parent, avec CadQuery 2.8.0 et trimesh. Depuis le dossier `fabrication additive` :
 
 ```bash
-.cad-venv/bin/python modele-3d/construire.py
+.cad-venv/bin/python levier-verrouillage/cad-model/build.py
 ```
 
-Le script produit STEP, STL, maillage JSON et rapport de vérification. Les coordonnées du contour et des centres sont dans `construire.py` ; `parametres.json` expose l'échelle, les épaisseurs, les diamètres et la lumière. Après une modification de géométrie, régénérer aussi l’aperçu depuis le STL :
+Le script produit STEP, STL, maillage JSON et rapport de vérification. Les coordonnées du contour et des centres sont dans `build.py` ; `parameters.json` expose l'échelle, les épaisseurs, les diamètres et la lumière. Après une modification de géométrie, régénérer aussi l’aperçu depuis le STL :
 
 ```bash
-.cad-venv/bin/python modele-3d/preparer-apercu.py
+.cad-venv/bin/python levier-verrouillage/cad-model/prepare-preview.py
 ```
 
 Ce script utilise le STL livré, sans géométrie illustrative différente. Pour actualiser le fichier autonome, utiliser le script `render.py` du skill visualize sur le fragment généré, avec `--force`.

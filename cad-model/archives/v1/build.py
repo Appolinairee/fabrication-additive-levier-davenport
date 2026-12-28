@@ -1,6 +1,6 @@
 """Prototype photographique Davenport. Millimètres hypothétiques, non métrologiques.
 
-Depuis le dossier parent : .cad-venv/bin/python modele-3d/construire.py
+Depuis le dossier parent : .cad-venv/bin/python cad-model/build.py
 CadQuery 2.8.0 et trimesh. Les coordonnées du contour sont aussi modifiables ici.
 X : grand alésage vers œillet. Z=0 : face plane. Z+ : face en relief.
 """
@@ -74,7 +74,7 @@ def build(p):
 
 
 def export():
-    p=json.loads((OUT/"parametres.json").read_text())
+    p=json.loads((OUT/"parameters.json").read_text())
     shape=build(p)
     cq.exporters.export(shape,str(OUT/"levier-prototype.step"))
     cq.exporters.export(shape,str(OUT/"levier-prototype.stl"),tolerance=.06,angularTolerance=.12)
@@ -92,7 +92,7 @@ def export():
     assert abs(imported.Volume()-shape.Volume())/shape.Volume()<1e-6
     (OUT/"verification.json").write_text(json.dumps(report,indent=2,ensure_ascii=False))
     # Exactement le même maillage pour l'aperçu : pas de modèle illustratif distinct.
-    (OUT/"maillage.json").write_text(json.dumps({
+    (OUT/"mesh.json").write_text(json.dumps({
         "vertices":mesh.vertices.round(3).tolist(),"faces":mesh.faces.tolist()
     },separators=(',',':')))
     print(json.dumps(report,indent=2,ensure_ascii=False))

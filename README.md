@@ -8,12 +8,12 @@ du tour automatique multibroche Davenport Model B.
 
 | Dossier | Contenu |
 |---|---|
-| `cours/` | Supports de cours (syllabus, process & org, DfX/coût) |
-| `rapport/` | Notes de travail + rapport de développement produit (docx/pdf) |
-| `modele-3d/` | Reconstruction CAO paramétrique CadQuery (V1→V3), STEP/STL, scripts, vérifications |
-| `piece-1/` | Photos de la pièce réelle + archive zip |
+| `course-materials/` | Supports de cours (syllabus, process & org, DfX/coût) |
+| `report/` | Notes de travail + rapport de développement produit (docx/pdf) |
+| `cad-model/` | Reconstruction CAO paramétrique CadQuery (V1→V3), STEP/STL, scripts, vérifications |
+| `part-1/` | Photos de la pièce réelle + archive zip |
 | `howmet/` | Slides de présentation Howmet + photos terrain |
-| `recherche/` | Deep research : identification de la pièce (5080-34-1), docs constructeur, sources |
+| `research/` | Deep research : identification de la pièce (5080-34-1), docs constructeur, sources |
 
 ## Pièces du projet
 
@@ -35,6 +35,6 @@ du tour automatique multibroche Davenport Model B.
 Depuis la racine du workspace (là où se trouve `.cad-venv`) :
 
 ```bash
-.cad-venv/bin/python levier-verrouillage/modele-3d/construire.py
-.cad-venv/bin/python levier-verrouillage/modele-3d/preparer-apercu.py
+.cad-venv/bin/python levier-verrouillage/cad-model/build.py
+.cad-venv/bin/python levier-verrouillage/cad-model/prepare-preview.py
 ```

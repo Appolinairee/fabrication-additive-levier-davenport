@@ -76,6 +76,42 @@ Pièce 2 (« support de barillet », ≈ 30 cm) = **MB-380-2 / 5080-380-7 REV HE
 ## 6. Points de vigilance
 
 - Ne pas affirmer « pièce introuvable » : elle est au catalogue OEM. Formuler : « délai d'approvisionnement long, coût unitaire élevé, dépendance logistique ».
-- Le levier travaille **à chaque index** (≈ 8 640 cycles/h à 0,4 s) → dimensionnement fatigue/vibrations, coefficient de sécurité à justifier en simulation.
+- Le levier travaille **à chaque index** (~8 640 cycles/h à 0,4 s) → dimensionnement fatigue/vibrations, coefficient de sécurité à justifier en simulation.
 - Trous taraudés : en AM, tarauder après impression (perçage + taraudage) ou concevoir des inserts ; ne pas imprimer les filets.
 - Les cotes du modèle V3 restent hypothétiques tant que le relevé C1–C15 n'est pas fait.
+
+## 7. Approfondissement (2e passe)
+
+### 7.1 Contexte économique machine
+
+- Davenport Model B d'occasion : **~10 000 $** (1971, partiel, Graff-Pinkert) à **~37 500 $** (1996 reconditionné, Swistek). Un crash de tête tournante (côtes fissurées, démontage complet) = coût et arrêt majeurs → le verrouillage est critique.
+- Bulletin **5134-1 Geneva Motion Star Wheel** : l'usure du coussinet bronze de la roue de Geneva provoque une indexation irrégulière, **cause principale de crashs de tête tournante** ; les roulements à aiguilles durent ~10× plus longtemps. Chez le levier de localisation, même problème : coussinets bronze → réglages répétés, « pick-up »/grippage, variation d'index.
+- Maintenance officielle (blog Davenport) : contrôle mensuel — « le levier de localisation doit verrouiller correctement et le galet doit tourner » ; soupçon de torsion de l'arbre de cames avant ; contact **côté angle d'abord avec 0,012" de rappel**.
+
+### 7.2 Écosystème AM au Maroc (faisabilité locale)
+
+- **DPSD Engineering** (Aïn Sebaa, Casablanca) : fait exactement ce cas d'usage — scan de pièce usée/obsolète → modèle CAO → impression SLM (métal), SLA/FDM (polymères), petites séries. Contact direct possible.
+- **3dware.ma** (Témara) : service SLM/DMLS, acier inox, titane, aluminium, aciers à outils, Inconel ; post-traitements CNC/thermique.
+- **DSSF** (Tanger/Kénitra/Casablanca/Agadir) : FA métal + reprise d'usinage des portées fonctionnelles.
+- **Thales 3D Maroc** (Casablanca) : > 50 000 pièces aéronautiques/spatiales produites depuis 2017 — preuve d'écosystème industriel local.
+- Comment exploiter : la pièce est à Casablanca (Howmet Midparc) → refaire et imprimer **localement** élimine le délai transatlantique ; argument central de l'étude éco.
+
+### 7.3 Ordres de grandeur coût AM (données marché)
+
+- LPBF acier inoxydable : ~**€3,5–10 / cm³** ; pièce seule ~€155–625 ; ×1,5–2 pour une pièce unique vs lot de 10.
+- Notre pièce : ~**67 cm³** (verification.json) → ordre de grandeur **~500–900 €** brut imprimé, hors reprise d'usinage et sans chiffrage Casablanca — à comparer au prix OEM (sur demande) + fret + délai.
+- ABL/BAE : 17-4PH ~1 100–1 300 MPa (H900) vs 316L ~550–650 MPa — le 17-4PH est le candidat pour une pièce de verrouillage chargée ; source originale à identifier (fonte GS ou acier moulé ?).
+
+### 7.4 Fichiers téléchargés dans `research/sources/`
+
+- `davenport/` : 11 tech tips (installation levier, contrôle blocs, embrayages, crosses slides, slotter, rodage broches…), machine condition checklist, bulletin 624-2-SA (levier roulements à aiguilles), bulletin 5134-1 (roue Geneva), World of Attachments.
+- `parts-catalogs/` : nomenclature complèteTurning Concepts (120 p.) + catalogue ISMS (HTML).
+- `am-economics/` : 3 white papers GE Additive (fuel nozzle LEAP : −95 % stock, −30 % coût, ×5 durée ; exemples délai).
+- `forums/` : pages Davenport maintenance/têtes + article « Davenport Dinosaurs ».
+- **Non récupéré** : Parts List Book Model B scanné (23 Mo) sur vintagemachinery.org — site injoignable au moment du téléchargement ; à prendre manuellement (page 5 = le levier). Manual opérateur 1983 : ~80–93 $ (industrialmanuals.com) ou ~52 £ (lathes.co.uk).
+
+### 7.5 Sources complémentaires à solliciter (actions manuelles)
+
+- Demander le plan cotation 5080-34-1 / page 5 du Parts List Book auprès de Davenport (portail client), Hye-Tech ou ISMS.
+- Prix : devis ISMS, Hye-Tech, SettersTools (galet/axe seuls), distributeur EU de Davenport.
+- Sur site : relever la pièce réelle + noter le jeu, l'usure de l'œillet, la matière (test aimant/étincelle/dureté).

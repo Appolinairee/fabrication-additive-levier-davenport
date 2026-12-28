@@ -7,12 +7,12 @@ with sync_playwright() as p:
  page=browser.new_page(viewport={'width':900,'height':760},device_scale_factor=1)
  errors=[]
  page.on('pageerror',lambda e:errors.append(str(e)))
- page.goto((folder/'apercu-local.html').as_uri())
+ page.goto((folder/'preview-local.html').as_uri())
  frame=page.frame_locator('iframe')
  frame.locator('canvas[data-rendered]').wait_for()
  for view in ['relief','face','dos','profil']:
   frame.locator('[data-view='+view+']').click()
-  page.screenshot(path=str(folder/('controle-'+view+'.png')))
+  page.screenshot(path=str(folder/('check-'+view+'.png')))
   assert int(frame.locator('canvas').get_attribute('data-rendered'))>100
  frame.locator('[data-view=relief]').click()
  old=frame.locator('canvas').screenshot()
@@ -24,7 +24,7 @@ with sync_playwright() as p:
   page.wait_for_timeout(100)
   size=frame.locator('#levier-davenport-v1').evaluate('(el)=>({w:el.clientWidth,s:el.scrollWidth})')
   assert size['s']<=size['w']+1,size
-  page.screenshot(path=str(folder/f'controle-{width}.png'))
+  page.screenshot(path=str(folder/f'check-{width}.png'))
  assert not errors,errors
  print(json.dumps({'erreurs_javascript':errors,'vues_verifiees':4,'rotation':'OK','largeurs':[360,736]},indent=2))
  browser.close()

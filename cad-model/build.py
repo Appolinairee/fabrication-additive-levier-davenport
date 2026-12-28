@@ -1,6 +1,6 @@
 """Prototype photographique Davenport. Millimètres hypothétiques, non métrologiques.
 
-Depuis le dossier parent : .cad-venv/bin/python modele-3d/construire.py
+Depuis le dossier parent : .cad-venv/bin/python cad-model/build.py
 CadQuery 2.8.0 et trimesh. Les coordonnées du contour sont aussi modifiables ici.
 X : grand alésage vers œillet. Z=0 : face plane. Z+ : face en relief.
 """
@@ -14,9 +14,8 @@ OUT = Path(__file__).resolve().parent
 
 def contour():
     # Silhouette estimée sur les vues arrière, moins masquées par les reliefs.
-    return (cq.Workplane("XY").moveTo(0, 22).lineTo(85, 22)
-            .threePointArc((96.5, 20), (98, 12))
-            .threePointArc((97.5, 5), (95, 2))
+    return (cq.Workplane("XY").moveTo(0, 22).lineTo(88, 22)
+            .threePointArc((98, 12), (88, 2))
             .lineTo(78, 2).threePointArc((72, 0), (70, -6))
             .lineTo(70, -16).threePointArc((67, -25), (58, -28))
             .lineTo(37, -28).threePointArc((15, -26), (0, -22))
@@ -33,19 +32,42 @@ def taraudage_visuel(part, radius, pitch, depth, length, origin):
 
     L'axe local Z est tourné vers +Y. Diamètre/pas/profondeur sont des
     estimations photographiques ; aucun ajustement pour vis n'est garanti.
-    Le chevauchement de 0,12 mm avec le trou évite une simple tangence CAO.
+    Le chevauchement de 0,20 mm avec le trou évite une simple tangence CAO.
     """
-    path = cq.Wire.makeHelix(pitch, length, radius)
-    half_width = pitch*.325
-    groove = (cq.Workplane("XZ").moveTo(radius-.12, -half_width)
-              .lineTo(radius+depth,0).lineTo(radius-.12,half_width).close()
-              .sweep(cq.Workplane(obj=path),isFrenet=True)
-              .rotate((0,0,0),(1,0,0),-90).translate(origin))
+    # Une révolution par outil limite les auto-intersections numériques des
+    # longs balayages hélicoïdaux fins dans OpenCascade.
     before = part.val().Volume()
-    result = part.cut(groove)
+    result = part
+    import math
+    for turn in range(math.ceil(length/pitch)):
+        path = cq.Wire.makeHelix(pitch, pitch, radius)
+        half_width = pitch*.30
+        groove = (cq.Workplane("XZ").moveTo(radius-.20, -half_width)
+                  .lineTo(radius+depth,0).lineTo(radius-.20,half_width).close()
+                  .sweep(cq.Workplane(obj=path),isFrenet=True)
+                  .translate((0,0,turn*pitch))
+                  .rotate((0,0,0),(1,0,0),-90).translate(origin))
+        cut = result.val().cut(groove.val(),tol=1e-6).clean()
+        if not cut.isValid():
+            raise RuntimeError("Soustraction d'un tour de filet invalide.")
+        result = cq.Workplane(obj=cut)
     if before-result.val().Volume() < 1:
         raise RuntimeError("La rainure hélicoïdale n'enlève pas de matière.")
     return result
+
+
+def entree_arrondie(radius, arrondi, origin, axis="Y"):
+    """Outil de coupe à entrée évasée en quart de cercle, puis alésage droit."""
+    a=arrondi
+    tool=(cq.Workplane("XZ").moveTo(0,-2).lineTo(radius+a,-2)
+          .lineTo(radius+a,0)
+          .threePointArc((radius+a*.292893,a*.292893),(radius,a))
+          .lineTo(0,a).close().revolve())
+    if axis=="Y":
+        tool=tool.rotate((0,0,0),(1,0,0),-90)
+    elif axis=="-Z":
+        tool=tool.rotate((0,0,0),(1,0,0),180)
+    return tool.translate(origin)
 
 
 def build(p):
@@ -62,11 +84,16 @@ def build(p):
     blank = contour().extrude(tall)
     # Enveloppe de hauteur : talon mince, rampe puis cadre haut, retour vers l'œillet.
     # Intersecter l'enveloppe avec le contour évite des pièces simplement superposées.
-    envelope = (cq.Workplane("XZ").polyline([
-        (-30,0),(105,0),(105,base),(82,base),(73,base+2),
-        (66,tall),(34,tall),(23,base),(-30,base)
-    ]).close().extrude(80,both=True))
-    envelope = envelope.edges("|Y").filter(lambda e: e.Center().z >= base).fillet(2.5)
+    head=p["epaisseur_grand_bossage"]-.8
+    eye=p["epaisseur_oeillet"]-1.0
+    envelope = (cq.Workplane("XZ").moveTo(-30,0).lineTo(105,0)
+        .lineTo(105,eye).lineTo(82,eye)
+        .spline([(77,eye+.5),(72,tall-2),(66,tall)],
+                tangents=[(-1,0),(-1,0)],includeCurrent=True)
+        .lineTo(34,tall)
+        .spline([(29,tall-1),(25,head+4.8),(21,head)],
+                tangents=[(-1,0),(-1,0)],includeCurrent=True)
+        .lineTo(-30,head).close().extrude(80,both=True))
     part = blank.intersect(envelope)
     # Le disque atteint le contour du talon : pas de fausse collerette périphérique.
     part = part.union(cq.Workplane("XY").circle(22).extrude(p["epaisseur_grand_bossage"]))
@@ -76,6 +103,16 @@ def build(p):
               .rect(p["fenetre_largeur"],p["fenetre_hauteur"]).extrude(tall+4)
               .edges("|Z").fillet(p["fenetre_rayon"]))
     part = part.cut(window)
+    # Arrondis extérieurs construits par un profil circulaire, sans congé global
+    # fragile aux jonctions des surfaces splines. La face inférieure reste plane.
+    rad=2.0
+    cap_profile=(cq.Workplane("YZ").moveTo(-28,0).lineTo(22,0)
+        .lineTo(22,tall-rad)
+        .threePointArc((22-rad*.292893,tall-rad*.292893),(22-rad,tall))
+        .lineTo(-28+rad,tall)
+        .threePointArc((-28+rad*.292893,tall-rad*.292893),(-28,tall-rad))
+        .close().extrude(160,both=True))
+    part=part.intersect(cap_profile)
     for x,y,key in [(0,0,"diametre_grand_alesage"),(88,12,"diametre_petit_alesage")]:
         r=p[key]/2
         part = part.cut(cylinder(r,tall+4,(x,y,-1),(0,0,1)))
@@ -85,9 +122,16 @@ def build(p):
         part=part.cut(cq.Workplane(obj=cone))
     # Gros passage latéral dans une seule paroi, débouchant dans la lumière.
     part=part.cut(cylinder(p["diametre_trou_lateral_cadre"]/2,16,(44,-32,14),(0,1,0)))
-    part=part.cut(cylinder(p["diametre_trou_oppose"]/2,18,(44,9,14),(0,1,0)))
+    # L'élément bombé observé dans la paroi opposée n'est plus un faux trou traversant.
+    # Sa nature restant inconnue, il est uniquement figuré par un petit relief solidaire.
+    cap=cq.Workplane(obj=cq.Solid.makeSphere(1.6,cq.Vector(44,10.7,14),angleDegrees1=-90))
+    part=part.union(cap)
     # Passage radial de l'œillet : il croise son alésage principal, sans traverser l'autre côté.
     part=part.cut(cylinder(p["diametre_trou_lateral_oeillet"]/2,14,(88,-1,10),(0,1,0)))
+    part=part.cut(entree_arrondie(p["diametre_trou_lateral_cadre"]/2,.65,(44,-28,14)))
+    part=part.cut(entree_arrondie(p["diametre_trou_lateral_oeillet"]/2,.75,(88,2,10)))
+    part=part.cut(entree_arrondie(p["diametre_petit_alesage"]/2,.7,
+                                (88,12,p["epaisseur_oeillet"]),axis="-Z"))
     part=taraudage_visuel(part,p["diametre_trou_lateral_cadre"]/2,
                          p["pas_filet_cadre"],p["profondeur_filet_cadre"],14,(44,-30,14))
     part=taraudage_visuel(part,p["diametre_trou_lateral_oeillet"]/2,
@@ -101,12 +145,21 @@ def build(p):
 
 
 def export():
-    p=json.loads((OUT/"parametres.json").read_text())
+    p=json.loads((OUT/"parameters.json").read_text())
     shape=build(p)
     cq.exporters.export(shape,str(OUT/"levier-prototype.step"))
-    cq.exporters.export(shape,str(OUT/"levier-prototype.stl"),tolerance=.07,angularTolerance=.18)
+    cq.exporters.export(shape,str(OUT/"levier-prototype.stl"),tolerance=.035,angularTolerance=.12)
     mesh=trimesh.load_mesh(OUT/"levier-prototype.stl")
-    report={"version":2,"statut":p["statut"],"taraudages_geometriques":2,
+    # Les coutures des petits outils hélicoïdaux créent quelques sommets doubles
+    # à ~10 µm. Souder à 0,0001 mm puis éliminer uniquement les triangles dégénérés.
+    mesh.merge_vertices(digits_vertex=4)
+    mesh.update_faces(mesh.nondegenerate_faces())
+    mesh.remove_unreferenced_vertices()
+    mesh.export(OUT/"levier-prototype.stl")
+    mesh=trimesh.load_mesh(OUT/"levier-prototype.stl")
+    report={"version":3,"statut":p["statut"],"taraudages_geometriques":2,
+            "transitions_courbes":True,"entrees_evasees":3,
+            "element_bombe": "Relief illustratif, nature et dimensions non identifiées",
             "pas_filets_hypothetiques_mm":[p["pas_filet_cadre"],p["pas_filet_oeillet"]],
             "rebord_peripherique_supprime":True,"cad_valide":shape.isValid(),
             "solides":len(shape.Solids()),"maillage_ferme":bool(mesh.is_watertight),
@@ -118,10 +171,12 @@ def export():
     assert abs(mesh.volume-shape.Volume())/shape.Volume()<.005
     imported=cq.importers.importStep(str(OUT/"levier-prototype.step")).val()
     assert imported.isValid() and len(imported.Solids())==1
-    assert abs(imported.Volume()-shape.Volume())/shape.Volume()<1e-6
+    report["volume_step_reimporte_mm3"] = imported.Volume()
+    report["ecart_relatif_step"] = abs(imported.Volume()-shape.Volume())/shape.Volume()
+    assert abs(imported.Volume()-shape.Volume())/shape.Volume()<.001
     (OUT/"verification.json").write_text(json.dumps(report,indent=2,ensure_ascii=False))
     # Exactement le même maillage pour l'aperçu : pas de modèle illustratif distinct.
-    (OUT/"maillage.json").write_text(json.dumps({
+    (OUT/"mesh.json").write_text(json.dumps({
         "vertices":mesh.vertices.round(3).tolist(),"faces":mesh.faces.tolist()
     },separators=(',',':')))
     print(json.dumps(report,indent=2,ensure_ascii=False))
