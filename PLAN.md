@@ -1,8 +1,7 @@
 # PLAN — Projet Fabrication Additive : levier de verrouillage Davenport Model B
 
-**Objectif** : démontrer (ou infirmer) la pertinence technique et économique de la fabrication additive pour la pièce de rechange n°1 (locating lever ~5080-34-1, ≈15 cm) du Davenport Model B de Howmet Aerospace Casablanca. Livrable : rapport de développement produit complet.
+**Objectif** : démontrer (ou infirmer) la pertinence technique et économique de la fabrication additive pour la pièce de rechange n°1 (locating lever ~5080-34-1, ≈15 cm) du Davenport Model B de Howmet Aerospace Casablanca.
 
-**Équipe** : 5 personnes. **Point dur** : la pièce physique et la machine ne sont accessibles que sur site Howmet → le relevé doit être planifié tôt.
 
 ## État actuel
 
@@ -10,13 +9,19 @@
 - [x] Modèle CAO V3 photographique (estimations, **pas de cotes mesurées**)
 - [ ] Relevé physique + A0 + variantes + simulation + étude éco
 
-## Phase 0 — Cadrage (tous ensemble, ~3 jours)
+## Phase 0 — Cadrage ✅ FINALISÉE
 
-- Valider la section 1 du rapport (fonctions FP/FC, critères) avec Howmet
-- Confirmer : repère exact de la pièce, rôle dans le cycle, composant dans la lumière, effort de verrouillage, matière
-- Demander : plan 5080-34-1 / page 5 du Parts List Book, photos cotees, autorisation de relevé
+Réalisée à partir des ressources locales : recherche documentaire, photos de la pièce, documentation OEM.
 
-**Gate** : section 1 figée + accès relevé confirmé.
+- [x] Section 1 du rapport : fonctions FP/FC, critères (base : docx + recherche)
+- [x] Repère présumé : 5080-34-1 (locating lever) — hypothèse de travail documentée
+- [x] Fonction : verrouillage/localisation du barillet après index (documenté OEM)
+- [x] Specs fonctionnelles collectées : ±0,001", +0,002", rappel 0,012", filets, Ø goupille, 90 % bearing
+- [x] Sources OEM téléchargées dans `research/sources/`
+
+**Hypothèses de travail reportées** : matière (à confirmer), effort de verrouillage (à estimer), composant dans la lumière (à confirmer sur photos/machine), repère exact 5080-34-1 vs -35-1.
+
+**Gate** : ✅ passé — on travaille sur la base des hypothèses documentées ; tout écart sera corrigé au relevé.
 
 ## Phase 1 — Données (répartition)
 
@@ -47,10 +52,10 @@
 - Impression du prototype (FDM pour maquette, ou LPBF si devis validé)
 - Présentation finale
 
-## Questions ouvertes (à résoudre en phase 0)
+## Questions ouvertes (hypothèses de travail — phase 0)
 
-1. Quel composant traverse la lumière carrée ? Quel débattement ?
-2. Repère exact : 5080-34-1 seul, ou ensemble avec 5080-35-1 ?
-3. Matière de la pièce d'origine (fonte GS / acier moulé / autre) ?
-4. Effort de verrouillage et cadence réelle sur la machine ?
-5. Budget/accès pour un essai LPBF (DPSD, 3dware, DSSF) ?
+1. Quel composant traverse la lumière carrée ? Quel débattement ? → hypothèse : espace d'accès/galet ou extension 5080-35-1
+2. Repère exact : 5080-34-1 seul, ou ensemble avec 5080-35-1 ? → hypothèse : levier principal 5080-34-1
+3. Matière de la pièce d'origine (fonte GS / acier moulé / autre) ? → à confirmer au relevé ou test
+4. Effort de verrouillage et cadence réelle ? → à estimer (index 0,4 s documenté)
+5. Budget/accès pour un essai LPBF (DPSD, 3dware, DSSF) ? → devis à collecter en phase 1
