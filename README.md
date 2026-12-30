@@ -8,6 +8,7 @@
 |---|---|
 | `PLAN.md` | Plan du projet en 5 étapes + avancement |
 | `FUNCTIONAL-ANALYSIS.md` | Analyse fonctionnelle technique (besoin, interacteurs, fonctions) |
+| `analysis/` | Livrables par bloc : `system-and-environment.md` (M1), `functions.md` (M2), `constraints-and-risks.md` (M3), `releve-checklist.md` (M4/M5), `photo-observations.md`, `traceability.md` (M6) |
 | `course-materials/` | Supports de cours (syllabus, process & org, DfX/coût) |
 | `cad-model/` | Reconstruction CAO paramétrique CadQuery : `build.py`, `parameters.json`, `output/` (STEP/STL), `preview/` (aperçu), `archives/` |
 | `part-1/photos/` | Photos de la pièce réelle + archive zip |

@@ -15,24 +15,21 @@
 
 ## Étape 1 — Analyse fonctionnelle du système
 
-`FUNCTIONAL-ANALYSIS.md` est une première passe à corriger et compléter. Quatre blocs :
+`FUNCTIONAL-ANALYSIS.md` est une première passe à corriger et compléter. Brouillons produits dans `analysis/` (à confronter avec les membres) :
 
-**Bloc 1 — Besoin & système** (docs)
-- Bête à cornes finalisé ; phases de vie de la pièce
-- Système + environnement : cycle d'indexation, pièces voisines (came 5080-75-1, galet/axe 5080-36/37, excentrique 5080-196, goupille 624-1, blocs 724-1…5, extension 5080-35-1), ambiant machine
-- Interfaces : entrée/sortie par interacteur
+**Bloc 1 — Besoin & système** → `analysis/system-and-environment.md`
+- Bête à cornes ; phases de vie ; système + environnement ; interfaces par interacteur
 
-**Bloc 2 — Fonctions** (docs + photos)
-- FAST : hiérarchiser les FS ; fonctions de transfert (énergie/effort)
-- Schéma pieuvre ; plan de vérification par fonction
+**Bloc 2 — Fonctions** → `analysis/functions.md`
+- FAST ; fonctions de transfert ; pieuvre (mermaid) ; plan de vérification
 
-**Bloc 3 — Contraintes & risques** (docs + photos)
-- Inventaire des contraintes : filets, portées, ajustements, rappel, ±0,001"
-- Risques de défaillance : usure, fatigue, desserrage
+**Bloc 3 — Contraintes & risques** → `analysis/constraints-and-risks.md` + `analysis/photo-observations.md`
+- 18 contraintes tracées ; 10 risques ; défauts confirmés photos
 
-**Bloc 4 — Terrain** (pièce physique requise)
-- Fiche de relevé ; relevé cotes/masse/matière/usure
-- Validation des FS/FT sur la pièce ; esquisse variantes A/B
+**Bloc 4 — Terrain** → `analysis/releve-checklist.md`
+- Fiche de relevé ; relevé cotes/masse/matière/usure ; validation FS/FT ; esquisse variantes
+
+**Bloc transverse** → `analysis/traceability.md` : matrice FS ↔ FT ↔ K ↔ risque ↔ vérification ↔ mesure.
 
 Blocs 1–3 parallélisables. Bloc 4 = goulot.
 

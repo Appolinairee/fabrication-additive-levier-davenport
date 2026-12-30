@@ -118,8 +118,14 @@ Décomposition des fonctions de service en **fonctions techniques internes** —
 
 ## 6. Hypothèses à lever (relevé fablab)
 
-- Matière réelle (test aimant/étincelle/dureté)
-- Composant traversant la lumière carrée (accès galet ? extension 5080-35-1 ?)
+Confirmé par photos (`analysis/photo-observations.md`) :
+- Pièce **moulée** (fonte ou acier moulé probable) — test à faire
+- Œillet : **bord maté + bavures + déformation** de l'entrée de trou — défaut majeur
+- ~4 taraudages visibles autour de la lumière carrée ; organe mobile probable à l'intérieur
+- Faces de contact : stries d'usinage + rayures de frottement ; pas de bleu identifiable
+
+Reste à lever physiquement :
 - Repère exact : 5080-34-1 seul ou ensemble -SA
+- Rôle exact de l'œillet et du composant dans la lumière
 - Effort de verrouillage réel (estimation ou mesure)
-- État d'usure (bord de l'œillet irrégulier sur photos)
+- Toutes les cotes (aucune mesurée à ce jour)
