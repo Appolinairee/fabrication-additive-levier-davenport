@@ -1,0 +1,22 @@
+{
+  "variante": "levier-A",
+  "cad_valide": true,
+  "solides": 1,
+  "maillage_ferme": true,
+  "normales_coherentes": true,
+  "composants_maillage": 1,
+  "volume_cao_mm3": 67495.32346281565,
+  "volume_stl_mm3": 67470.31045685614,
+  "dimensions_mm": [
+    119.99565124511719,
+    50.0,
+    24.0
+  ],
+  "sur_epaisseur_usinage_mm": 0.5,
+  "alesages_reduits": [
+    "grand",
+    "petit",
+    "trou_lateral_cadre",
+    "trou_lateral_oeillet"
+  ]
+}

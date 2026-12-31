@@ -1,0 +1,19 @@
+{
+  "variante": "levier-B",
+  "cad_valide": true,
+  "solides": 1,
+  "maillage_ferme": true,
+  "normales_coherentes": true,
+  "composants_maillage": 1,
+  "volume_cao_mm3": 66547.29784423677,
+  "volume_stl_mm3": 66527.82934093905,
+  "dimensions_mm": [
+    119.99565124511719,
+    50.0,
+    24.0
+  ],
+  "poche_decharge": true,
+  "fenetre_rayon": 6.0,
+  "rayon_bords": 3.5,
+  "epaisseur_base": 6.5
+}

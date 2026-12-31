@@ -1,4 +1,6 @@
-# Fonctions — Levier de verrouillage (Davenport Model B)
+# Fonctions — Cam Lever « Locating » (Davenport Model B)
+
+> **⚠ Révision d'identification** : la pièce est **probablement le 5080-35-1** (extension cam lever), pas le 5080-34-1. L'arbre FAST ci-dessous (FS1–FS9) est écrit sous l'hypothèse « levier principal » — voir `FUNCTIONAL-ANALYSIS.md` §3a pour les fonctions reformulées sous l'hypothèse dominante. Les contraintes excentrique/bearing/pin (K3, K4–K9, K19–K23) appartiennent vraisemblablement au 5080-34-1.
 
 Livrable M2 (brouillon interne pour confrontation). Suite de `FUNCTIONAL-ANALYSIS.md` et `analysis/system-and-environment.md`.
 
@@ -9,7 +11,7 @@ FS1 Verrouiller et localiser la tête tournante après indexation        [Princi
 ├── FT1.1 Recevoir l'ordre de verrouillage de la came                  [contrainte cycle]
 ├── FT1.2 Engager le contact avec les blocs (côté angle d'abord)       [K2 : rappel 0,012"]
 ├── FT1.3 Reporter l'effort sur les 5 blocs simultanément              [K1 : ±0,001"]
-├── FT1.4 Maintenir la position pendant l'usinage                      [K15 : ~8 600 cycles/h]
+├── FT1.4 Maintenir la position pendant l'usinage                      [K15 : index 0,4 s, débit ex. 75 p/min]
 └── FT1.5 Libérer la tête en fin de cycle                              [K10 : dégagement complet]
 
 FS2 Dégager les blocs pendant la rotation du barillet                  [Principale — Blocs 724]
@@ -28,12 +30,13 @@ FS4 Reporter l'effort de verrouillage sans se déformer                 [Contrai
 └── FT4.3 Éviter la flexion parasite du bras                           [raideur]
 
 FS5 Permettre le réglage de position                                   [Complémentaire — Réglage]
-├── FT5.1 Autoriser un déplacement de réglage en position montée       [excentrique 5080-196]
+├── FT5.1 Autoriser un déplacement de réglage en position montée       [excentrique 5080-196, rectifié]
 ├── FT5.2 Verrouiller le réglage une fois obtenu                        [pas de déréglage]
-└── FT5.3 Rendre le réglage mesurable                                   [K3 : broche 3 < +0,002"]
+├── FT5.3 Rendre le réglage mesurable                                   [K3 : broche 3 < +0,002", spindle 5 aussi]
+└── FT5.4 Régler la pression du contact came/levier                     [roll pressure, TT-5080-34-1]
 
 FS6 Résister aux vibrations sans desserrage ni jeu                     [Contrainte — Environnement]
-├── FT6.1 Résister aux vibrations sans jeu au pivot                    [goupille 624-1]
+├── FT6.1 Résister aux vibrations sans jeu au pivot                    [stud 624-1 en coussinets bronze — usure documentée OEM, kit 624-2-SA]
 └── FT6.2 Éviter les résonances propres du bras                        [fréquences propres]
 
 FS7 Résister à l'huile, aux copeaux et à la température                [Contrainte — Environnement]
@@ -78,9 +81,10 @@ FS9 Se monter/remplacer avec les outillages existants                 [Contraint
 
 ```mermaid
 graph TD
-    CAME[Came 5080-75-1<br/>mouvement] -->|énergie| LEVIER[LEVIER 5080-34<br/>pièce étudiée]
+    CAME[Came 5080-75-1<br/>mouvement] -->|énergie| LEVIER[CAM LEVER 5080-35-1 ?<br/>pièce étudiée]
     GALET[Galet/axe 5080-36/37] -->|contact roulant| CAME
-    LEVIER -->|effort + position ±0,001"| BLOC[Blocs 724-1…5 + 729]
+    LEVIER -->|effort came→levier| LEVIER2[Levier principal 5080-34-1]
+    LEVIER2 -->|effort + position ±0,001"| BLOC[Blocs 724-1…5 + 729]
     BLOC -->|verrouillage| BARILLET[Tête tournante 8-SA]
     EXC[Excentrique 5080-196] -->|réglage +0,002"| LEVIER
     GOUPILLE[Goupille 624-1] -->|pivot| LEVIER

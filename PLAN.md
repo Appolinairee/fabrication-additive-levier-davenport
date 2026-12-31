@@ -1,6 +1,6 @@
 # PLAN — Fabrication additive : levier de verrouillage Davenport Model B
 
-**Objectif** : évaluer la pertinence technique et économique de la fabrication additive pour la pièce de rechange n°1 (locating lever ~5080-34-1, ≈15 cm) du Davenport Model B de Howmet Aerospace Casablanca.
+**Objectif** : évaluer la pertinence technique et économique de la fabrication additive pour la pièce de rechange n°1 (cam lever ~5080-35-1 « CAM LEVER - LOCATING », ≈15 cm — identification révisée, voir `research/part1-locking-lever.md`) du Davenport Model B de Howmet Aerospace Casablanca.
 
 **Contrainte** : la pièce physique est au fablab ; pas de machine ni de dossiers Howmet. Sources locales : `research/part1-locking-lever.md`, `part-1/photos/`, `research/sources/`.
 
@@ -32,6 +32,10 @@
 **Bloc transverse** → `analysis/traceability.md` : matrice FS ↔ FT ↔ K ↔ risque ↔ vérification ↔ mesure.
 
 Blocs 1–3 parallélisables. Bloc 4 = goulot.
+
+**Assignations** : M1 Wilfried · M2 Mohamed · M3 Marie-Reine · M4/M5 Appolinaire + binôme · M6 à attribuer (voir `TEAM-TASKS.md`).
+
+**Planning** : relevé fablab le 31/12 → modélisations des variantes les 01–02/01 → impression plastique ensuite.
 
 **Livrable** : analyse fonctionnelle validée + liste des contraintes + liste des défauts à corriger.
 
@@ -68,7 +72,28 @@ Blocs 1–3 parallélisables. Bloc 4 = goulot.
 
 ## Hypothèses de travail (à corriger au relevé)
 
-1. Repère : 5080-34-1 (levier principal), pas l'extension 5080-35-1
+1. Repère : **5080-35-1** (cam lever / extension) — hypothèse révisée et dominante (nom slide Howmet + photos OEM + position machine) ; à confirmer par le **repère gravé** au relevé. Si la pièce s'avère être le 5080-34-1, toute l'analyse fonctionnelle est à reprendre
 2. Matière : fonte ou acier — test au fablab
 3. Lumière carrée : espace d'accès/galet — à confirmer sur la pièce
-4. Effort de verrouillage : à estimer (index 0,4 s → ~8 600 cycles/h)
+4. Effort transmis came → levier : à estimer (index+avance 0,4 s constant, catalogue ; débit exemple 75 pièces/min — cadence de cycle réelle non documentée)
+
+
+Bloc 1 — Besoin & système ()
+Wilfried, nous fait un retour,
+ce que je présentais était dans: analysis/constraints-and-risks.md
+
+Bloc 2 — Fonctions
+Mohamed, on met au propre et on les ajoute aux repos
+(voir dans analysis/functions.md)
+
+Bloc 3 — Contraintes & risques
+Marie-Reine, le fichier que je montrais: analysis/constraints-and-risks.md
+Je continuerai dans ce cas
+
+Bloc 4 — Terrain
+Appolinaire, demain on peut aller récupérer la pièce au fab
+et prendre les mesures; suivant les points du .md
+
+Demain soir, on finalise ses points ici
+Vendredi, Samedi, chacun se lance sur des modélisations
+et on imprime par suite

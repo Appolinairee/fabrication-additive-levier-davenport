@@ -1,0 +1,4658 @@
+Item   Description
+25     SUPPORT ROLL
+126    SAFETY CAM
+132    COLLAR
+208    Bottom Strainer
+218    "O" RING
+308    ERICKSON HOLDER
+311    THRUST WASHER
+326    BUSHING
+327    O-RING
+328    CHUCK SLIDE
+329    THREADING CLUTCH BUSHING
+335    BURRING SPINDLE FRONT BOX
+337    TOOL SPINDLE FRONT BOX
+338    STAT TOOL SPINDLE REAR BOX
+339    REV SPINDLE FRONT BOX
+342    BUSHING
+366    COLLAR BUSHING
+369    FEED TUBE WASHER - REG
+446    FEED SLIDE
+603    ROLL PIN
+607    MITER GEAR
+623    TOOL SPINDLE
+624    STUD LOCATING LEVER
+627    TOOL ARM STUD
+635    FULCRUM - TAPERED
+641    CHUCK ADJUSTING NUT
+672    COLLAR
+680    NUT: TURNBUCKLE 2.500
+696    TOOL ARM STUD WASHER
+714    ADJUSTING SCREW
+715    TOOL POST ECCENTRIC
+716    PLATE SPEC ADJUSTING
+719    CIRCULAR TOOL CLAMP
+729    LEVER BLOCK
+735    TURNBUCKLE LINK END
+737    TOOL SPIN COLLAR SCREW
+740    TOOL POST SCREW 1-1/2
+741    TOOL POST SCREW-FRONT/REAR
+742    REAR TOOL ARM SCREW 3-5/8
+745    PULLER 1/4-24
+746    BOLT 2-5/8
+747    STUD
+749    PIN
+759    CHUCK & FEED SLIDE ROLL
+760    CAM LEVER ROLL
+761    SCREW
+767    SPINDLE GEAR SCREW
+778    DOWEL PIN - STAT HEAD
+786    PLUNGER
+791    T-BOLT CAM LEVER
+797    PLUNGER
+857    GUIDE STUD
+900    THREADING SPINDLE RING CLAMP
+911    FIBER WASHER
+922    RIVET HEAD, ROUND 1/4 X 1-1/4
+934    PINION GEAR
+936    RING GEAR
+938    SCREW
+940    TOOL ARM STOP
+941    SPINDLE CHANGE FILL COLLAR
+945    LEFT HAND NUT
+946    SPINDLE GEAR 30T GEAR
+948    SPINDLE CHANGE GEAR 24T
+949    SPINDLE CHANGE GEAR 26T
+950    SPINDLE CHANGE GEAR 28T
+951    SPINDLE CHANGE GEAR 30T
+952    SPINDLE CHANGE GEAR 32T
+953    SPINDLE CHANGE GEAR 34T
+954    SPINDLE CHANGE GEAR 36T
+955    SPINDLE CHANGE GEAR 38T
+956    SPINDLE CHANGE GEAR 40T
+957    STRAINER ROD
+1064   CROSS SLIDE BASE
+1575   PLATE 3/16 x 5/8 x 1-7/8
+1761   JOURNAL BEARING
+1803   SCREW BUSHING
+1807   FLAT CENTER DRILL - 3/8 - RH
+1809   ADJUSTING SCREW
+2075   REAR BOX KEY - TOOL SPINDLE
+2098   SPINDLE: OUTER, REGULAR OUTER SPINDLE
+2102   OVERSIZE WORK SPINDLE
+2106   O/S FEED TUBE BUSHING FD TUBE BEARING
+2117   THDG CHANGE GEAR DRIVE PIN
+2139   WASHER THRUST
+2165   END LINK
+2489   CLUTCH
+2494   SPRING: Comp, .422 OD 1.625 Lg .062W CG
+2498   SPINDLE STOPPING CAM - D POS
+2501   SCREW TOOL POST
+2502   BACK REST ROLL (.500 DIA)
+2503   BACK REST ROLL (.406 DIA)
+2509   SCREW BACK REST ADJUSTING
+2510   TOOL STOP ON E-2800-1
+2511   THIN ROCKERS
+2512   THICK ROCKERS
+2522   ROLL HOLDER
+2714   DRILL HOLDER
+2736   HOLDER BODY
+3321   TIMING CAM, END WORKING
+3322   TIMING CAM, SIDE WORKING TEST CAM
+5015   FEED SLIDE ROLLER GUIDE
+5016   FEED LEVER
+5021   FEED SLIDE GUIDE BUSHING - SQ
+5026   STARTING SHAFT LEVER
+5108   SHIFTER ROD COLLAR
+5132   GENEVA DISC GEAR
+5133   REVOLVING HEAD GEAR
+5137   CAM LEVER SLEEVE
+5138   SLEEVE NUT
+5141   CAM ROLL PIN
+5144   CAM ROLL PIN
+5145   CAM LEVER SHAFT
+5146   FEED LEVER SHAFT
+5153   CAM SHAFT BUSHING
+5157   FEED SLIDE GUIDE SCREW BLOCK
+5158   FEED LEVER ADJUSTING BLOCK
+5159   FEED SLIDE GUIDE ADJ BLOCK
+5160         FEED SLIDE GUIDE BLOCK SCREW
+5163         GUIDE BUSHING
+5165         FEED SLIDE GUIDE LATCH
+5167         LATCH PIN
+5174         FEED LEVER ROLL THROWOUT
+5176         FEED LEVER ROLL PIN
+5178         FEED LEVER BLOCK PIN
+5190         STARTING SHAFT LEVER PIN
+5215         GUIDE BUSHING - LONG
+5298         SAFETY CAM STUD
+5514         STARTING SHAFT FORK
+5611         DRIVING CLUTCH DISC
+5622         SLEEVE
+5623         CLUTCH FORK SHOE - BRONZE
+9351         BELT, GILMER 1-1/4
+9353         BELT, 255-L-100 1"
+9-27         STATIONARY HEAD
+1-1/16       STEEL BALLS
+60055        OIL SEAL - VICTOPRENE
+101029       Link Blank Assembly
+101030       Interim Link - Wide (Soft)
+101035       Interim Link - Narrow (Soft)
+2183-2-6     H-32 X 3/8 SQ HEAD SCREW
+2183-10-14   COLLAR SCREW; 1/4-24 X 7/8
+2183-12-14   COLLAR SCREW; 5/16-18 X 7/8
+2183-12-16   COLLAR SCREW; 5/16-18 X 1
+2183-12-28   COLLAR SCREW; 5/16-18 X 1-3/4
+108001       Slide Base (1.75" Shank)
+108002       Shave Head Slide
+108004       Adjusting Screw
+108005       T-Bolt
+108006       Narrow Keeper
+108007       Wide Keeper
+108008       Gib
+108009       Roller .750 Dia. (Steel)
+108010       Roller .625 Dia. (Steel)
+108012       Medium Spring
+108013       Heavy Spring
+108014       Extended Shave Tool Adjusting Screw
+108015   Roller Pin For Brckt Lg/Shrt In/Out
+108016   Pin: Spring, .313 dia. x 1.25
+108017   Spring Retainer
+108018   Stop Adjusting Screw
+108019   Nut: Jam, 1/4-20
+108021   Screw: SSS, #10-32 x .625, Half Dog Pt.
+108022   Nut: Jam, #10-32
+108024   Screw: SSS, #6-40 x .125 Cup Pt.
+108025   T-Bolt Nut
+108026   Washer: Flat, .250 dia. (1/4")
+108037   Roller .750 Dia (Carbide)
+108043   Pin
+108044   Key
+108045   Adapter Sleeve
+108046   Dovetail Clamp - 1/2" & 5/8" Reversible
+108047   Roller Pin For Brckt Long & Short Center
+108050   Slide Base (3.00" Shank)
+108054   Shaft Collar
+108110   Bracket: LI (Long Inboard)
+108111   Bracket: SI (Short Inboard)
+108120   Bracket: LO (Long Outboard)
+108121   Bracket: SO (Short Outboard)
+108130   Bracket: LC (Long Center)
+108131   Bracket: SC (Short Center)
+108200   First & Second Position Tool Block (Dav)
+108201   Third Position Tool Block (Davenport)
+108202   Mounting Block Complete Ass'y
+108203   3rd & 4th Pos Tool Block for DAV Slides
+109001   Slide Base (1.250 Dia Shank)
+109002   Shave Head Slide
+109004   Adjusting Screw
+109005   T-Bolt
+109006   Narrow Keeper
+109007   Wide Keeper
+109008   Gib
+109009   Roller .938 Dia. (Steel)
+109010   Roller .750 Dia. (Steel)
+109011   Light Spring
+109012   Medium Spring
+109013   Heavy Spring
+109015   Roller Pin for Brckt Lg/Shrt In/Outboard
+109027   Shaft Collar
+109045   5/8" Dovetail Clamp
+109046   1" Dovetail Clamp
+109047   Roller Pin For Brckt Long & Short Center
+109110   Bracket: LI (Long Inboard)
+109111   Bracket: SI (Short Inboard)
+109120   Bracket: LO (Long Outboard)
+109121   Bracket: SO (Short Outboard)
+109130   Bracket: LC (Long Center)
+109131   Bracket: SC (Short Center)
+109200   Mounting Block Complete Ass'y
+109201   Mounting Block Complete Assembly
+109202   Mounting Block Complete Assembly
+109203   Mounting Block Complete Assembly
+109925   Shave Tool Holder Assembly (Shank/Slide)
+111004   Adjusting Screw
+111006   Taper Arm - 2nd Position
+111010   Taper Adjustment Screw
+111012   T-Key
+111014   Body Pin
+111029   Screw: SSS, #10-32 x 1.25 Cup Pt.
+111030   Pin: Dowel, .0625 dia. x 0.25
+111031   Seal Band
+111058   Expansion Gib Assembly
+111120   Roll Bracket (Center)
+111203   Adapter Plate - Wide (1st & 2nd)
+111205   Tool Block (Dovetail)
+111207   Expansion Locking Gib-Angled-(1st2nd3rd)
+111400   Adapter Plate Assy for NB 60 (3rd Pos)
+111950   QCT Presetting Fixture
+111951   QCT - Presetting Fixture for 1st & 2nd
+111953   QCT Drill Holder Setting Plate
+111960   Complete Preset Fixture - QCT
+116001   Spindle Head
+120056   Spring Plunger (Short)
+125001   Roll Arm Bracket (SA)
+125002   R. H. Roll Arm
+125003   L. H. Roll Arm
+125004   Fulcrum Pin
+125006   Carbide Roll Pin
+125007   Roll Gear
+125008   Roll Gear Washer
+125011   Wedge Roller Pin
+125012   Idler Gear
+125013   Internal Gear
+125016   Compensator Spring Retainer
+125018   Screw: SSS, #4-40x.175 Half Dog w/backer
+125019   Cover Plate
+125020   Adjusting Collar
+125021   Adjusting Collar Pin
+125023   Compensator Spring
+125029   Wedge Roller (.426 dia.)
+125030   Wedge Roller (.486 dia.)
+125031   Wedge Roller (.548 dia.)
+125032   Wedge Roller (.611 dia.)
+125033   Wedge, Narrow
+125034   Wedge, Medium
+125035   Wedge, Large
+125036   Wedge, Ex-Large
+125037   Roll Arm Spring-Short (Red)
+125038   Roll Arm Spring-Long (Green)
+125039   Key .375
+125040   Screw: SSS, #10-32 x .188 Flat Pt.
+125041   Wedge Adapter
+125042   Wedge Adapter Pin
+125046   Cylinder Shaft
+125047   Cylinder Shaft Bushing
+125049   Piston
+125051   Ring: Retaining, .590 dia x .025
+125055   Adjusting Knob
+125056   Stop Nut
+125058   Cylinder
+125060   O-Ring: 2.50 OD x 2.25 ID x .125 W
+125062   Cover Tube
+125070   Quick Disconnect Plug
+125074   Roll Arm Thrust Bushing
+125075   External Gear
+125076   Compensator Bushing
+125081   Nut: Jam, 1/4-20
+125083   T-Bolt
+125085   T-Nut
+125107   Roll Arm Bracket (SA1)
+125108   Tee Key (for 125 SA-1)
+125138   Cylinder End Plate (Poppet)
+125167   Washer
+125169   Screw: SSS, #4-40 x .125 Flat Pt
+125171   Cap Screw Adapter
+125185   Wedge Roller (.469 dia.)
+125186   Wedge Roller (.531 dia.)
+125187   Wedge Roller (.594 dia.)
+125404   Control Valve (3 way)
+125411   Muffler
+125412   Quick Disconnect Plug
+125415   Tubing (Black) 72"
+125416   Tubing 1/4 " x 72" Red
+125417   Tubing 1/4" x 72" Clear
+125419   Spiral Wrapping (24 in.)
+125422   Nut & Sleeve Assembly
+125426   Tubing 1/4" x 48" Blue
+125427   Tubing 1/4" x 48" Black
+125432   Tubing (Blue) 72"
+125801   O Ring Kit
+126001   Cylinder Front Shaft
+126002   Cylinder Rear Shaft
+126003   Baffle Plate
+126004   Adjusting Nut
+126005   Retainer Nut
+126006   Cover Tube
+126007   Cylinder Screw
+130005   Spring Anchor
+130008   Segment Plate
+130009   Segment Worm
+130011   Gib-Tapered (w/extra stock for re-builds)
+130012   Screw: 1/4-28 x 2.125 Hex Set Screw
+130016   Stop Block
+130017   Link Pin
+130018   Stop Pin
+130019   Brass Tip
+130020   Plug, Oil Hole
+130030   Fitting: Grease
+130035   Link Pin
+130039   Adjustment Screw
+130041   Adjustment Screw - Stop Style
+130044   Casting for 130001 Slide
+130053   Independent Stop Block
+130057   Cable Tie: Releasable Nylon .30 x 21.250
+130058   Gib - Expansion Style
+130061   Insert:Threaded(thinwall).313-18 x 10-32
+130063   Adjustable Shave Tool Slide
+130064   Adj Tool Block for Independent Stop
+130904   Link Assembly
+132000   Slide Assembly -Matched-132 EG
+132004   Spring Screw for 132 EG
+132006   Screw: FHCS, #6-32 x .250
+132008   Base Endcap for 132 EG
+132009   Spring Retainer for 132 EG
+132010   Chip Guard 132 -A- Position
+132011   Chip Guard 132 -B- Position
+132012   Drive Pin 132 -A- Position
+132013   Drive Pin 132 -B- Position
+132018   Dead Stop 132 -A- Position
+132019   Dead Stop 132 -B- Position
+132020   Dead Stop Screw for 132
+132021   Spacer for 132EGX
+132024   Screw: SSS, 5/16-24 x 1.00 Full Dog
+132028   Chip Guard 132 -A- Position .125 Thick
+132029   Chip Guard 132 -B- Position .125 Thick
+132058   Gib - Expansion Style
+132061   Insert:Threaded(thinwall).375-16 x.25-28
+132062   T-Slot Filler Assembly For 132EG
+134001   Roll Arm Bracket
+134003   L. H. Roll Arm
+134005   R. H. Roll Arm
+134006   Fulcrum Pin
+134007   Carbide Roll Pin
+134008   Roll Gear
+134009   Roll Gear Washer
+134010   Roll Gear Guard
+134011   Idler Gear Guard
+134019   Slide Plate
+134020   Base Plate
+134021   Riser
+134022   Top Plate
+134023   Eye Bolt Pin
+134024   Trip Bracket
+134030   Key
+134032   Slide Gib
+134034   Pin: Diamond, .375 x 1.000
+134035   Adjusting Screw
+134036   Pin: Diamond, .375 x 2.250
+134043   Washer: Flat, 5/8 dia
+134045   134 4th Position Dead Stop
+134046   Stop Bolt 3/8-24 x 1-1/4"
+134047   Spring Shaft
+134048   Turn Buckle - 6"
+134049   Cam Lever
+134056   Cylinder
+134057   Baffle Plate
+134059   Adapter Elbow
+134065   Spring: Compression, .300 OD x .875
+134067   Diamond Dowel Pin .250 x 1.00
+134069   Valve: Quick Exhaust
+134076   Spring Shaft Extension
+134080   Wedge, Ex-Large
+134081   Wedge, Large
+134082   Wedge, Medium
+134083   Wedge, Narrow
+134084   134SA Control Valve Bracket Sub-Assembly
+134088   134 4th Position Taper Gib
+134090   Spool For Taper Gib
+134091   Tapered Gib Rail
+134096   Swing Bolt
+134100   Setting Gage (Centering)
+134101   Tapered Gib Update Assy for 134 4th pos
+134102   Cylinder End Plate (Poppet)
+134103   Adjusting Screw (Poppet)
+134104   O-Ring Retainer
+134201   134 3RD Position Swing Arm
+134202   Trip Bracket
+134203   Button
+134204   134 3rd Position Dead Stop Locator
+134206   134 3RD Position Swing Arm Gib
+134207   Cam Shaft Pin
+134208   Gib Rod
+134209   Adjusting Screw
+134210   Eccentric
+134211   Tool Arm Bushing
+134212   Thin Tool Arm Nut
+134213   Thick Tool Arm Nut
+134215   Spacer
+134216   Nut: Jam, 3/8-24
+134218   Connector Link
+134219   134 3RD Position Gage Body
+134220   134 3rd Pos Hgt Adj Gage Assembly
+134221   Gage Pin - 5" Long
+134226   Locking Pin
+134229   4th Position Adjustment Body
+134230   4th Position Adjusting Screw
+134231   4th Position Adjustment Slide
+134801   O Ring Kit For 134SA
+134950   Adapter Plate Assy 4th Pos Davenport
+134975   134 3rd Pos Swing Arm Assembly
+140202   Fulcrum Pin
+140203   Key
+140207   Screw: SHCS, #6-32 x .250
+140208   Roll Arm Spring-Short (Red)
+140210   Bolt: TSB, 3/8-16 x 5
+140211   Bolt: TSB, 3/8-16 x 1.75
+140212   Washer: Flat, .375 dia (3/8") Grade 8
+140213   Nut: Hex, 3/8-16
+140216   Spring Retainer w/ pin
+140219   Wedge Roller (.625 dia.)
+140220   Wedge Roller (.750 dia.)
+140221   Wedge Roller (.875 dia.)
+140222   Roll Arm Spring-Long (Green)
+140227   Roll Gear Washer
+140229   Wedge Roller Pin
+140233   Roll Gear Guard
+140234   Idler Gear
+140235   Wedge, Narrow
+140236   Wedge, Medium
+140237   Wedge, Large
+140238   Wedge, Ex-Large
+140239   Adapter Plate Key (.562)
+140241   Tee Nut 3/8-16
+140242   T-Bolt (Wickman & New Britain)
+140246   Adapter Plate Key (.625)
+140247   Nut: T, 3/8-16
+140249   T-Bolt
+140257   O-RING: 3.63 OD x 3.50 ID x .063 W
+140263   Adjusting Screw Nut
+140281   Compensator Spring
+140282   Adjusting Collar Pin
+140287   Screw: SSS, #10-32 x .250 Cup Pt.
+140305   Screw: SPP, 1/8-27 PTF x .250
+140306   Trip Bracket For 9/16 & 1" ACME
+140307   Jam Nut, 5/16-18
+140308   5/16-18 x 1-1/2 LG, SQ. HD. Screw
+140316   Bolt: Hex, 3/8-16 x 5-1/2 lg
+140335   T-Nut
+140378   Wedge Roller (.688 dia.)
+140379   Wedge Roller (.813 dia.)
+140382   T-Nut - 14MM - M10 x 1.5
+141200   Roll Arm Bracket
+141223   R. H. Roll Arm
+141224   L. H. Roll Arm
+141273   Carbide Roll Pin
+141297   Micrometer Setting Gage
+141327   Gage Block
+141328   Micrometer Head
+141329   Micrometer Head (Oversize)
+141351   Piston
+141352   Cylinder Shaft
+141353   Cylinder
+141354   Retainer Nut
+141355   Cylinder Shaft Bushing
+141357   Wedge Adapter
+141358   Wedge Adapter Pin
+141360   O-Ring: 1.56 OD x 1.38 ID x .094 W
+141362   Adjusting Knob
+141363   Plunger - Adj. Knob
+141364   Spring: Compression, .300 OD x .813
+141366   Cylinder Screw
+141369   Quick Disconnect Plug
+141370   Quick Disconnect Plug
+141372   Quick Disconnect Plug
+141373   Cover Tube Washer
+141374   Cover Tube
+141375   Stop Nut
+141377   Plunger Assembly
+141378   Cover Plate
+141379   Screw: SHCS, #6-32 x .500
+141380   Compensator Retaining Ring 5/16 dia.
+141382   Internal Gear
+141383   Adjusting Collar
+141384   Roll Arm Thrust Bushing
+141388   Compensator Bushing
+141389   External Gear
+141390   O-ring: 1.00 OD x 0.88 ID x .063 W
+141391   Roll Arm Spring-Medium (Yellow)
+141394   Roll Gear w/ Heavy Duty Tang
+141415   Quick Disconnect Plug
+141445   Mounting Plate
+141509   Plunger
+141511   Cylinder End Plate (Poppet)
+141512   Poppet Endplate Update Kit-141/145/151
+141600   Control Valve Assembly (New Style)
+141602   Operator
+141630   Control Valve (4 way) only, 141631 assy
+141631   Control Valve 4-Way Replacement Kit
+141704   Muffler
+141705   1/4" Hex Nipple
+141712   Tubing (Clear) 48"
+141801   O Ring Kit
+141810   Conversion Kit: 151SA to 141SA
+141820   Conversion Kit: 141SA to 142SA
+142001   Cylinder Front Shaft
+142002   Cylinder Rear Shaft
+142003   Baffle Plate
+142005   Cover Tube
+143005   Trip Bracket
+143007   Trip Bracket
+143010   Adapter Plate Complete Assembly*
+143032   Adapter Plate Complete Assembly
+143044   Mounting Plate 5-1/4 RAC-6
+143227   Adapter Plate Complete Assembly
+145009   Bearing: Needle, 1.115OD, .627ID, .078Thk
+145021   Taper Adjustment Bolt
+145022   Taper Adjustment Nut
+145025   Fulcrum Lock Screw
+151001   R. H. Roll Arm
+151002   L. H. Roll Arm
+151003   Intermediate Idler Gear
+151004   Intermediate Idler Gear Pin
+151006   Wedge, Auxiliary
+151007   Roll Arm Thrust Bushing
+151009   Idler Gear Guard
+151010   Micrometer Setting Gage
+151805   Conversion Kit: 151 Roll Arm Assy
+151810   Conversion Kit: 141SA to 151SA
+152810   Conversion Kit: 151SA to 152SA
+160002   L. H. Roll Arm
+160003   R. H. Roll Arm
+160004   External Gear
+160005   Idler Gear
+160006   Roll Gear
+160007   Wedge Roller (1.075 dia.)
+160009   Cylinder Front Plate
+160010   Piston
+160011   Cylinder
+160012   Cylinder Front Shaft
+160013   Cylinder Rear Shaft
+160015   Front Plate Bushing
+160016   Baffle Plate
+160019   Cover Tube
+160020   Cover Tube Washer
+160021   O-RING: 4.00 OD x 3.63 ID x .188 W
+160023   O-RING: 4.00 OD x 3.75 ID x .125 W
+160025   Wedge Roller (.625 dia.)
+160026   Wedge Roller (.750 dia.)
+160027   Wedge Roller (.875 dia.)
+160028   Wedge Roller (1.000 dia.)
+160029   Wedge Roller (1.312 dia.)
+160030   Wedge, Narrow
+160031   Wedge, Medium
+160032   Wedge, Large
+160033   Wedge, Ex-Large
+160034   Roll Arm Spring-Short (Red)
+160035   Roll Arm Spring-Long (Green)
+160036   T-Bolt
+160037   Washer: Flat, .50 dia
+160038   Nut: Hex 1/2-13
+160039   Key
+160040   Stepped Key (.750)
+160041   T-Bolt
+160043   Roll Gear Washer
+160044   Carbide Roll Pin
+160045   Roll Gear Guard
+160046   Idler Gear Guard
+160048   Compensator Bushing
+160050   Spring Retainer
+160051   Compensator Spring
+160052   Adjusting Collar Pin
+160053   Pin: Dowel, .250 dia x .500
+160054   Screw: SSS, #10-32 x .250 Half Dog Pt
+160057   Micrometer Setting Gage
+160059   Key Gage Block (.750)
+160060   Key Gage Block (.625)
+160070   Plunger Assembly
+160071   Roll Arm Bracket (SA1)
+160072   Key-Roll Arm Bracket (.687)
+160076   Gage Block (.625)
+160077   Gage Block (.688)
+160078   Key-Gage Block (.687)
+160079   Micrometer Setting Gage
+160081   T-Bolt
+160082   Bolt: Hex Bolt 1/2-13 x 5 (Grade 5)
+160085   Center Gear Guard
+160087   Hex Head Bolt
+160091   Wedge Roller Pin
+160092   Adjusting Collar
+160093   Internal Gear
+160097   Roll Arm Thrust Bushing
+160098   Roll Arm Thrust Washer
+160099   Pin: Dowel, .094 dia. x .438
+160102   Cover Plate
+160108   Retainer Ring, Bowed: .394 Diameter
+160110   Trip Bracket Base
+160111   Adjusting Screw Block
+160112   Trip Valve 31-P Modified
+160119   Valve Mounting Bracket
+160121   Trip Bracket
+160130   Roll Arm Spring-Medium (Yellow)
+160132   Adjustable Key
+160133   Adjusting Screw
+160134   Adjusting Screw Retainer
+160140   Pin: Spring, .063 dia x .438
+160145   Fulcrum Pin (New Style)
+160152   Gage Block
+160175   Interim Roll Arm Bracket
+160305   Adapter Plate Complete Assembly*
+160348   Tee Key (14MM/16MM)
+160357   Stepped Key (14MM/16MM)
+160402   Wedge Roller (.688 dia.)
+160403   Wedge Roller (.813 dia.)
+160405   Wedge Roller (.938 dia.)
+160406   Wedge Roller (1.156 dia.)
+160410   Cylinder End Plate (Poppet)
+160411   Adjusting Screw (Poppet)
+160412   O-Ring Retainer
+160413   Screw: LHCS, #8-32 x .375
+160414   O-Ring: 0.813 OD x 0.546 ID x .139 W
+160415   Quick Release Lock Ring
+160416   Quick Release Adapter
+160417   Quick Release Washer
+160418   Quick Release Retainer
+160422   Poppet Endplate Update Kit - 160 Series
+160426   Conversion Kit: 160 Power Packs to OR
+160433   Wedge Roller (.590 dia.)
+160801   O Ring Kit
+160810   Conversion Kit: 162SA to 160SA
+160820   Conversion Kit: 170SA to 160SA
+160830   Conversion Kit: SA/SA-1/SA-3 to SA-2
+160840   Conversion Kit: SA/SA-1/SA-2 to SA-3
+160850   Conversion Kit: SA/SA-2/SA-3 to SA-1
+160860   Conversion Kit: SA-1/SA-2/SA-3 to SA
+160880   Conversion Kit: 172SA to 160SA
+162001   R. H. Roll Arm
+162002   L. H. Roll Arm
+162003   Adjusting Screw
+162004   Thrust Bearing
+162005   Roll Gear (Replaced by 162020)
+162006   Roll Gear Washer
+162007   Carbide Roll Pin
+162008   Screw: SSS, #10-32 x .375 Half Dog Pt.
+162009   Carbide Roll Pin - Coated
+162017   Spanner Wrench for 160/170 Quick Release
+162020   Roll Gear w/ Heavy Duty Tang
+162820   Conversion Kit: 172SA to 162SA
+162850   Conversion Kit: 160SA to 162SA
+162912   Roll Arm Bracket Assembly (SA)
+162915   Roll Arm Bracket Assembly (SA-3)
+163001   Intermediate Cylinder Shaft
+163002   Cylinder Screw for 163910QR (Triple)
+163003   Cover Tube for 163910QR (Triple)
+163801   O Ring Kit
+165002   R. H. Roll Arm
+165003   L. H. Roll Arm
+165007   L.H. Cover Plate
+165008   R.H. Cover Plate
+165010   Thrust Bearing Race
+165011   Fulcrum Pin
+165013   Idler Gear L.H.
+165014   Idler Gear R.H.
+165015   Intermediate Idler Gear
+165016   Fulcrum Thrust Plate
+165019   Taper Adjustment Bolt
+165020   Wedge Roller (1.000 dia.)
+165022   Wedge, Narrow
+165023   Wedge, Medium
+165025   Wedge, Ex-Large
+165026   Taper Setting Plate (.001)
+165028   Taper Setting Plate (.003)
+165029   Taper Setting Plate (.004)
+165043   Spacer
+165065   Roll Support Shaft - Quick Change
+165066   Tie Rod
+165067   Release Button
+165068   Locking Ramp
+165069   Bearing: Ball, .375 dia, Grade 48
+165072   Wedge Roller (.938 dia.)
+170003   R. H. Roll Arm
+170004   L. H. Roll Arm
+170013   Intermediate Idler Gear
+170014   Intermediate Idler Pin
+170016   Roll Gear Guard
+170810   Conversion Kit: 160SA to 170SA
+170820   Conversion Kit: 172SA to 170SA
+170830   Conversion Kit: 162SA to 170SA
+172001   R. H. Roll Arm
+172002   L. H. Roll Arm
+172810   Conversion Kit: 160SA to 172SA
+172820   Conversion Kit: 162SA to 172SA
+172830   Conversion Kit: 170SA to 172SA
+190001   Shaft
+190002      Spring Housing
+190003      Center Plate
+190004      Front Plate
+190005      Eccentric Roll Pin
+190007      Center Gear
+190008      Eccentric Gear
+190009      Stud (Stop)
+190013      Carbide Roll Bushing
+190015      Bolt: Hex, M5 x .8 x 16MM
+190016      Washer (Ring Style)
+191003      Center Plate
+2485-4-1    ROLL, SPIN STOP CLUTCH - 1" DIA
+2486-2-1    CLUTCH BODY - HP BRAKE STYLE
+2490-4-1    CLUTCH GEAR SLEEVE
+2496-4-4    BUSHING - BRONZE
+2496-4-5    FULCRUM STUD NUT
+2496-4-6    FULCRUM CLUTCH
+2527-4-1    OPENING COLLAR
+234001      Slide Arm
+234011      Roll Sprocket
+2700-4-2    STOP PLATE
+2700-4-3    FILL PIECE
+2700-4-4    ROCKER
+2700-4-5    BACK REST
+2709-3-2    BACK REST
+2716-2-10   STOP PLATE
+2726-5-1    ROLL PIN W/HEAD 2-1/16 LONG
+2730-9-1    Spring: Compression, .480 OD x 1.00
+305004      O-RING
+305011      O-RING
+2744-1-1    BODY
+2744-1-2    ECCENTRIC
+2744-1-3    WEDGE
+2747-10-1   SPINDLE
+2747-10-2   SLEEVE
+2747-10-3   SPRING
+2763-10-1   Holder Body
+2763-10-2   Stock Stop Plate
+2763-10-3   FACING TOOL BLOCK
+2763-10-4    TOOL PLATE
+2768-3-2     CUTOFF BLADE 1/32 WIDE
+2768-3-4     CUTOFF BLADE - 1/16 WIDE
+2768-3-6     Rectangular Cut Off Blade - 3/32
+2768-3-8     CUTOFF BLADE 1/8 WIDE
+2784-6-1     Roll (.500 dia)
+2784-7-1     ROLL PIN
+2784-8-1     Roll (.406 dia)
+2784-9-1     Bolt: Hex, Grade 8,3/8-24 UNF-2A x 1.25lg
+2794-2-1     GAUGE BODY - SHORT
+2904-10-14   SHANK - LONG
+3092-5-1     TOOL STOP PLATE
+3092-9-4     PLATE
+3092-9-5     RISING BLOCK
+3092-10-1    TOOL STOP PLATE
+3092-10-2    RISING BLOCK
+3264-3-2     ANGLE BLOCK
+5015-7-2     ROLLER FEED GUIDE
+5020-10-2    GUIDE PIN
+5020-10-4    CYLINDER CLEVIS
+5020-10-5    PIVOT PIN
+5072-5-1     REV HEAD SUPPORT RING ROLL
+5072-5-2     OUTER SUPPORT ROLL
+5072-6-1     REV HEAD SUPPORT ECC ROLL
+5072-7-1     REV HEAD SUPPORT ROLL WASHER
+5072-11-1    ROD, REAR SUPPORT
+5080-7-10    REAR WORM WHEEL HUB
+5080-9-1     HS CLUTCH BODY - SHORT
+7622600      Idler Gear for 76200
+7623000      Drive Gear for 76200/76300
+7625000      Adjusting Gear Stud for 76200/76300
+7625800      Adjusting Gear for 76200
+7626700      Wear Plate for 76200/76300
+7642500      Idler Gear for 76400
+7642700      Drive Gear for 76400
+7645200      Adjusting Gear for 76400
+7645800      Wear Plate for 76400
+7685500      Idler Gear w/ Bearing for S-386
+7685700      Idler Gear for 76300
+7685800      Adjusting Gear for 76300
+7730800      Thread Roll Pin For 77300
+7730900      Flange Washer for 77300
+7731200      Idler Gear for 77300
+090-00024    COLLET BRUSH
+100-13       WIRE RETAINING RING
+100-18       PIN
+100-19       STEEL BALLS - 3/8
+100-22       SCREW GRIPPING BARREL CHUCK
+100-23       STEEL BARREL
+100-31       SPINDLE SLEEVE
+100-40       OUTER SLEEVE
+100-40-1     BARREL CAGE, BARREL CHUCKING UNIT
+100-40-1C    BARREL CLUTCHING CAGE
+100-40-2     WASHER CAGE
+100-40-3     PIN: DOWEL, .125 x .250 LG.
+100-40-SA    BARREL CHUCKING UNIT
+100-41       CLUTCH SLEEVE
+100-41-SA    BARREL CHUCKING-START CLUTCH
+100-42       CLUTCH SLEEVE
+100-42-SA    BARREL CHUCKING-H.S. CLUTCH
+100-43       SLEEVE INNER
+100-44       BARREL CHUCKING RETAINER
+103-4        MOTOR SHIM 1/4
+108131SA     Bracket: SC (Short Center) Sub Ass'y
+108-LC       Shave Tool Holder Ass'y (Long Center)
+108-LC-EXT   Shave Tool Holder Ass'y (Long Cent Ext
+108-li       Shave Tool Holder Ass'y (Long Inboard)
+108-SC       Shave Tool Holder Ass'y (Short Center)
+108-SC-EXT   Shave Tool Holder Ass'y (Short Cent Ext
+108-SI       Shave Tool Holder Ass'y (Short Inboard)
+108-SI-EXT   Shave Tool Holder Ass'y (Short Inboard)
+109110SA     Bracket: LI (Long Inboard) Sub Ass'y
+109111SA     Bracket: SI (Short Inboard) Sub Ass'y
+109120SA     Bracket: LO (Long Outboard) Sub Ass'y
+109121SA     Bracket: SO (Short Outboard) Sub Ass'y
+109200-1     Taper Adjustment Plate
+109201-1     Taper Adjustment Plate
+109201-2     Adjusting Key
+109202-1       Adjusting Key
+109202-2       T-Bolt 1/2-13
+109203-1       Taper Adjustment Plate
+109-LC         Shave Tool Holder Ass'y (Long Center)
+109-SC         Shave Tool Holder Ass'y (Short Center)
+109-SI         Shave Tool Holder Ass'y (Short Inboard)
+111-01         Shave Tool Assembly
+111-10         1st Position Tool Block Assembly
+111-10-QCT     1st Position Tool Block Assembly - QCT
+111-11         2nd Position Tool Block Assembly
+111-11-QCT     2nd Position Tool Block Assembly - QCT
+111-12         3rd Position Tool Block Assembly
+111-13         Shave Tool and 1st Position Block
+111-13-QCT     Shave Tool and 1st Position Block - QCT
+111-14         Shave Tool and 2nd Position Block
+111-14-DAV     Shave Tool and 2nd Pos Block for Dav
+111-14-QCT     Shave Tool and 2nd Position Block - QCT
+111-15         Shave Tool and 3rd Position Block
+111-17         Shave Tool and 2nd/3rd Position Block
+111-18         Shave Tool and 1st/2nd/3rd Position Block
+111-20         Center Roll Holder Assembly
+111204-A       Dovetail Adapter Plate (1st Pos) - QCT
+111204-B       Dovetail Adapter Plate (2nd Pos) - QCT
+111206-A       Dovetail Adapter for Dav Slide - 1st Pos
+111206-B       Dovetail Adapter for Dav Slide - 2nd Pos
+111-21         Inboard Roll Bracket Assembly
+111-23         Shave Tool w/ 108200 1st/2nd Position
+111-24         Shave Tool w/ 108201 3rd Position
+111950-1       Base Plate - QCT Presetting Fixture
+117-T          SPROCKET, COOLANT PUMP 16T (75-60 CYC)
+119-2          HAND WHEEL - SOLID
+1210-30        SLEEVE NUT
+1211-20        WASHER
+1212-5,6       BEVEL GEAR SET 1:1
+1217-38        HAND WHEEL SHAFT BUSHING
+1219-30-2      SAW ARBOR WASHER
+1232-100-2-2   DRIVE GEAR 20T, 8P
+1232-100-2-3   DRIVE GEAR 20T, 8P
+1232-100-7-1   SPINDLE GEAR 28T 8P
+1232-100-7-2      SPINDLE GEAR 28T 8P
+1232-101-102      REGULAR SLOTTER SPACER
+1232-101-110      OUTER SPINDLE BEARING NUT
+1232-101-111      H.D. SLOTTER GEAR 32T
+1232-101-111-1    H.D. SLOTTER GEAR 54T
+1232-101-116      INNER SPINDLE CLAMP
+1232-101-117      SPACER
+1232-101-12       SAW SPACER
+1232-101-120      LOCK NUT - THIN STYLE
+1232-101-13       SAW CARRIER
+1232-101-14       BEVEL GEAR HUB
+1232-101-17       SWIVEL-SPIN THRUST BRG. HOUSING
+1232-101-19       WASHER SWIVEL CLAMP
+1232-101-20       ECCENTRIC PIN
+1232-101-21       SPINDLE THRUST BRG. HOUSING
+1232-101-23       INNER SPINDLE
+1232-101-25       GUIDE
+1232-101-26       OUTER SPINDLE GUIDE CLAMP
+1232-101-31-1     SLEEVE
+1232-101-32L      BOLT - LEFT
+1232-101-32R      BOLT - RIGHT
+1232-101-3-3      SUPPORT
+1232-101-34       BUSHING
+1232-101-35R      NUT - RIGHT
+1232-101-37       BUSHING - LARGE
+1232-101-55       IDLER GEAR 32T
+1232-101-7        BUSHING
+1232-101-75       SAW HEAD
+1232-101-75L-SA   ROTARY SLOT ATT-EXT BED 16-32 GEARS
+1232-101-75LSA1   ROTARY SLOT ATT-EXT BED 42-54 GEARS
+1232-101-75-SA    ROTARY SLOT ATTACHMENT 16-32 GEARS
+1232-101-75-SA1   ROTARY SLOT ATT 42-54 GEARS
+1232-101-76       PLATE
+1232-101-77       BEARING SPACER
+1232-101-77-1     BUSHING
+1232-101-78       PLATE - THIN
+1232-101-79       PLATE - THICK
+1232-101-80,81    BEVEL GEARS
+1232-101-82-LH    NUT - LEFT HAND
+1232-101-82-RH    NUT - 7/16-24 RIGHT HAND
+1232-101-83-LH    BOLT - LEFT HAND
+1232-101-83-RH    BOLT - RIGHT HAND
+1232-101-84       SPACER - THIN
+1232-101-85       OUTER SPINDLE COLLAR
+1232-101-86       SPACER - THICK SPACER - THICK
+1232-101-87       GEAR 30T
+1232-101-88       OUTER SPINDLE
+1232-101-88-L     OUTER SPINDLE - EXT BED
+1232-101-89       INNER SPINDLE - REGULAR
+1232-101-89-L     INNER SPINDLE - EXT BED
+1232-101-90       32T GEAR - REGULAR SLOTTER
+1232-101-90-1     54T GEAR - REGULAR SLOTTER
+1232-101-91       NUT
+1232-101-92       CLAMP
+1232-101-93       SWIVEL
+1232-101-94       BEARING RETAINER
+1232-101-95       CLAMP - REG DUTY SPIN
+1232-101-97       CLAMP
+1232-101-98       SLEEVE
+1232-101-98-1     SLEEVE
+1232-107-10       WASHER THRUST
+1232-11           BUSHING - RIGHT
+1232-11-2         BUSHING - LEFT
+1232-124-8/1385   BEVEL GEARS-RIGHT/LEFT
+1232-127-10       SPRING PLUNGER
+1232-127-11       PLUG
+1232-127-12       COMPRESSION SPRING
+1232-127-15       PUSHER
+1232-127-16       SPACER
+1232-127-7        SPACER CUTTER
+1232-13           CENTER DRIVE LOCK NUT
+1232-132-12       DUST PLATE
+1232-132-13       SIDE PLATE
+1232-132-15-LH    NUT - LEFT HAND
+1232-132-15-RH    NUT - RIGHT HAND
+1232-132-18       SPACER
+1232-132-2        OUTER SPINDLE
+1232-132-25-L     ARBOR - LEFT
+1232-132-25-R     ARBOR - RIGHT
+1232-132-26       SLEEVE
+1232-132-27       ARM STOP
+1232-132-28       SUPPORT PLATE
+1232-132-3        INNER SPINDLE
+1232-132-4,5      BEVEL GEAR 40T
+1232-132-50L-SA   ATTACHMENT, H/D ROTRY SLOT EXBED 16/32
+1232-132-50LSA1   ATTACHMENT, H/D ROTRY SLOT EXBED 42/54
+1232-132-50-SA    ATTACHMENT, H/D ROTARY SLOT 16/32
+1232-132-50-SA1   ATTACHMENT, H/D ROTARY SLOT 42/54
+1232-132-51       SAW HEAD
+1232-132-52       OUTER SPINDLE - O/S
+1232-132-52-L     OUTER SPINDLE - O/S - EXT BED
+1232-132-53       Spindle:Inner,Reg.Bed HDslotter
+1232-132-53-L     Inner Spindle - O/S - Ext Bed *
+1232-132-54       H.D. SPINDLE COLLAR
+1232-132-54-1     HI-SPEED COLLAR
+1232-132-55       SLEEVE
+1232-132-58       SPACER
+1232-132-59       PLATE
+1232-132-59-4     DUST PLATE FOR 2-1/2 CUTTER
+1232-134-5        OUTER SPINDLE BUSHING
+1232-138-10       GEAR SLEEVE BOLT
+1232-138-11       SPINDLE GEAR 16T
+1232-138-12-L     BOLT - LEFT
+1232-138-12-R     BOLT - RIGHT
+1232-138-13       BUSHING
+1232-138-14       GEAR SPINDLE WASHER
+1232-138-15       SPINDLE HOUSING BUSHING
+1232-138-3,1402   GEAR HOUSING & PLATE SET
+1232-138-4        PIVOT BUSHING
+1232-138-6        BEVEL GEAR WASHER
+1232-138-8        GEAR - LARGE 32T
+1232-138-9        GEAR SLEEVE
+1232-139-1        GEAR - SMALL 24T
+1232-139-2        SPINDLE GEAR - LARGE 24T
+1232-139-3-L      BOLT - LEFT
+1232-139-3-R      BOLT - RIGHT
+1232-139-4        SPACER
+1232-140-1       BODY
+1232-140-3       PIN
+1232-140-L-SA1   HI-SPEED KEYWAY MILL ATT 42/54 EXT BED
+1232-140-L-SA2   HI SPEED KEYWAY MILL ATT 16/32 EXT BED
+1232-140-SA1     HI SPEED KEYWAY MILL ATT 42-54 GEARS
+1232-140-SA2     HI SPEED KEYWAY MILL ATT 16-32 GEARS
+1232-141-1       PUSHER
+1232-141-L-SA    LO-SPEED KEYWAY MILL ATT 16/32 EXT BED
+1232-141-L-SA1   LO-SPEED KEYWAY MILL ATT 42/54 EXT BED
+1232-141-SA1     LO-SPEED KEYWAY MILL ATT 42/54 GEARS
+1232-141-SA2     LO SPEED KEYWAY MILL ATT 16-32 GEARS
+1232-143-23      SPRING
+1232-146-12      TOOL CLAMPING SCREW; SPEC
+1232-146-20      SCREW; SPEC
+1232-146-23      SPEC CHIP GUARD
+1232-150-11      RETAINER
+1232-150-4       CLAMP SWIVEL
+1232-150-8       SWIVEL
+1232-156-1       SLOTTING HEAD
+1232-156-10      WASHER
+1232-156-11-L    BOLT - LEFT
+1232-156-11-R    BOLT - RIGHT
+1232-156-12-L    NUT - LEFT
+1232-156-12-R    NUT - RIGHT
+1232-156-13      SAW CARRIER
+1232-156-14      SPACER - WIDE
+1232-156-15      SPACER - THIN
+1232-156-16      SPACER
+1232-156-17      SPACER
+1232-156-19      SUPPORT PLATE
+1232-156-3       PLATE
+1232-156-4       PLATE
+1232-156-5       GEAR PLATE
+1232-156-6       SLEEVE
+1232-156-7       SLEEVE
+1232-156-8,9     BEVEL GEARS
+1232-156-L-SA    HS SLOT ATT 16-32 - EXT BED
+1232-156-L-SA1   H.S. SLOT ATT 42-54 - EXT. BED
+1232-156-SA      HS SLOT ATT, 16-32 GEARS
+1232-156-SA1      H.S. SLOT ATT, 42-54 GEARS
+1232-40           REAR BOX
+1232-66-4         REV HEAD DRIVE SHAFT - OLD STYLE
+1232-66-4-2       REV HEAD DRIVE SHAFT-NEW STYLE
+1232-66-4-2-L     REV HEAD DRIVE SHAFT-EXT BED
+1232-66-4-2L-SA   CENTER DRIVE ATT - EXT BED
+1232-66-4-2-SA    CENTER DRIVE ATT - REG BED
+1232-68           GEAR 30T - HEAD SLOTTER
+1232-69-1         CENTER DRIVE FRONT BUSHING
+1232-7            GEAR, STD C/D BARREL 16T 8P
+1232-70-3         GEAR, C/D DRIVE 30T 10P
+1232-70-4         GEAR, CENTER DRVN CENTER DRIV
+1232-75-10        SPLIT COUPLING
+1232-75-12        CENTER DR SHAFT SPACER/WRENCH
+1232-75-5         SPACER & WRENCH
+1232-75-8         CENTER DRIVE SHAFT - OLD STYLE
+1232-75-8-5       CENTER DRIVE SHAFT
+1232-75-9         SPLIT BUSHING
+1232-75-9-1       WASHER - C
+1232-76           THRUST SLEEVE
+1232-7-6          GEAR, STD C/D BARREL 42T 16P
+1232-76-1         THRUST SLEEVE
+1232-79           GEAR 30T, 3-1/2" LONG
+1232-79-10        BUSHING, IDLER GEAR; SPEC
+1232-79-21        GEAR, SPEC C/D 30T 2-3/8 LG
+1232-79-4         BUSHING, SPEC IDLER SHAFT GEAR
+1232-79-5         GEAR, CTR DR 30T 10P 2-3/4"LG
+1232-79-7         GEAR, CTR DR 30T 10P 3-1/8"LG
+1232-81           SPACER
+1232-98-10        IDLER STUD NUT
+1232-98-11        STUD (1:1 IDLER)
+1232-98-27        IDLER GEAR BUSHING
+1232-98-28        STUD (2:1 IDLER)
+1232-98-29        WASHER
+1232-98-3         GEAR 17T (1:1 IDLER)
+1232-98-30        17T 10P DRILL SPINDLE GEAR
+1232-98-31        GEAR 14/20T (2:1 IDLER)
+1232-98-32        GEAR 23T (2:1 IDLER)
+1232-98-3-SA      1:1 IDLER GEAR ARGMT
+1232-98-3-SA-1   1:1 IDLER GEAR ARGMT/no c-d components
+1232-98-5        GEAR 20T
+1232-98-5-1-SA   2:1 IDLER GEAR ARRANGEMENT
+1232-98-6        DRIVE GEAR 20T 10P (1:1 IDLER)
+1232-98-70       IDLER GEAR 23T (1/2:1 IDLER)
+1232-98-70-SA    1/2:1 IDLER ARRANGEMENT
+1232-98-71       1/2:1 IDLER GEAR 17T
+1232-98-8        IDLER GEAR BUSHING
+1232-98-9        WASHER
+1234-40          SPRING HOOK (1/4-24)
+1237-99          BUSHING
+1239-44          WASHER
+1240-20-1        FRONT BOX - EXT NOSE
+1240-21          Front Box Nut
+1244-1           TRANSFER ARM BRACKET
+1244-100         LEVER
+1244-100-SA      TRANSFER ARM ATTACHMENT
+1244-101         PIN
+1244-101-3       PIN - GUIDE
+1244-102         DRIVER
+1244-11          BUSHING
+1244-12          SLEEVE
+1244-13          SHOE
+1244-14          PLUG
+1244-15          SPRING
+1244-16          PLUNGER
+1244-17          BALL PIN - SHORT
+1244-17-1        BALL PIN - LONG
+1244-17-4        PIN ASSEMBLY
+1244-18          CONNECTING END LINK
+1244-19          END LINK
+1244-19-2        BOTTOM END LINK
+1244-19-3        BOTTOM END LINK
+1244-20          PLUG
+1244-21          BUSHING
+1244-22-1        WASHER
+1244-25-2        HUB
+1244-25-6        CAM SPACER
+1244-25-7        CAM CARRIER
+1244-28         LOWER STOP
+1244-2-8        TRANSFER ARM
+1244-28-L       LOWER STOP - LONG
+1244-2-9        TRANSFER ARM EXTENSION
+1244-3          LEVER CAM
+1244-3-1        LEVER, SWING CAM; SPEC
+1244-32         CAM LEVER FULCRUM
+1244-35         GUARD
+1244-4-1        CAM LEVER
+1244-4-2        CAM LEVER
+1244-47-1       BUSHING
+1244-47-2       BUSHING - SHORT
+1244-51-B       BUSHING - BLANK
+1244-7          TRANSFER ARM SHAFT
+1244-7-L        TRANSFER ARM SHAFT - EXT BED
+1244-9          BUSHING
+1245-40-3       BACK STOP BLOCK
+1248-18         REAR BUSHING
+1250-25         FELT WASHER - LARGE
+1250-26         FELT WASHER NUT - LARGE; SPEC
+1250-27         DISTRIBUTOR STRAP-OUTER; SPEC
+1250-28         DISTRIBUTOR STRAP-INNER; SPEC
+1250-29         EXTENSION NUT; SPEC
+1251-32-25      TRANS ARM SLOT CAM 3/32 RISE
+1259-110-N      NUT
+1259-110-W      WRENCH
+1259-85-N       NUT
+126-2           SAFETY CAM
+1263-10         OUTER BURRING SPINDLE
+1263-101-14-1   BURRING SPACER - BRONZE
+1263-101-18     GUIDE
+1263-101-19     HANGER
+1263-10-12      OUTER BURRING SPINDLE-NO HOLES BURRING
+1263-10-13      OUTER BURRING SPINDLE-O'SHLDR
+1263-10-14      OUTER BURRING SPINDLE-O'SHLDR
+1263-10-14-L    OUTER BURRING SPINDLE-O'SHLDR
+1263-10-19      SPINDLE, OUTER BURRG W/O HOLES
+1263-10-22      OUTER BURRING SPINDLE-EXT BED SPINDLE
+1263-102-20     FLAT SPRING
+1263-102-35-SA    SPEC BENT SHANK TAP ATT
+1263-102-35-WSA   SPEC BENT SHANK W/O TUBE & BUSH
+1263-102-43       OIL COLLAR - STEEL
+1263-102-43-SA    OIL SLEEVE ASSEMBLY
+1263-102-44       OIL SLEEVE - BRONZE
+1263-102-47       CHUTE COVER
+1263-102-4-SA     SPEC BENT SHANK TAP TUBE ASSY
+1263-102-50-1     GUARD OIL
+1263-102-50-SA    SPEC BENT SHANK TAP ATT
+1263-102-50-WSA   SPEC BS TAP WRENCH W/O TUBE & BUSH
+1263-102-51       PLATE
+1263-102-52       COVER
+1263-102-52-1     BENT SHANK TAPPING CHUTE COVER
+1263-102-53       SPRING HOLDER
+1263-102-54       SPEC MOUNTING PLATE -3RD POS
+1263-102-57       PLATE LOCATING GUIDE
+1263-102-58       OIL GUARD
+1263-102-60,61    SPEC TUBE WORK GUIDE ASSY
+1263-102-73-SA    SPEC BENT SHANK TAP 6" RADIUS
+1263-103-3        CAM LEVER
+1263-105          SPINDLE GEAR NUT
+1263-10-50        OUTER SPINDLE-EXTRA HOLES (6); SPEC
+1263-10-50-L      OUTER SPDLE-EXTRA HOLES(6); SPEC EXT BED
+1263-1-1          CAM LEVER
+1263-113-7        PLUG
+1263-11-4         BURRING SPINDLE GEAR 30T
+1263-114-5        STOP
+1263-114-5-L      STOP - EXT BED
+1263-114-6        BUSHING
+1263-114-7        COUNTERSINK ECCENTRIC
+1263-116-5        CHUCK OPEN/CLOSE CAM CARRIER
+1263-116-7        CAM LEVER FULCRUM
+1263-119-1        CO'SINK & STOP BRACKET
+1263-119-10       CAM LEVER
+1263-119-1-L-SA   CO'SINK ATT - 5TH POS-EXT BED
+1263-119-1-SA     CO'SINK ATTACHMENT - 5TH POS
+1263-119-2-1      CO'SINK LEVER - 5TH POSITION
+1263-119-23-SA    CO'SINK ATT - SELF CENTER
+1263-119-23-SAF   CO'SINK ATT - FRONT END ONLY
+1263-119-28     FULCRUM - LONG
+1263-119-29     BUSHING 3/8
+1263-119-3      STOP LEVER
+1263-119-30     STOP
+1263-119-31     FULCRUM - SHORT
+1263-119-32     LEVER
+1263-119-34     BUSHING 5/8 ID; SPEC
+1263-119-35     SUPPORT BUSHING HOLDER
+1263-119-38     FRONT BOX
+1263-119-38-L   BOX FRONT - LONG BED
+1263-119-39     CO'SINK ARM
+1263-119-4      CAM LEVER
+1263-119-40     BUSHING-FLOATING WITH 1/4 HOLE
+1263-119-5      CO'SINK LEVER STUD
+1263-119-5-L    CO'SINK LEVER STUD - EXT BED
+1263-119-6      PLUG
+1263-119-60     BUSHING .375 ID
+1263-119-61     BUSHING 1/4 HOLE
+1263-119-62     BUSHING 1/2
+1263-12         PIN
+1263-121-1      SLEEVE, EJECTOR ADJ.
+1263-121-1-2    EJECTOR BUSHING
+1263-121-2      EJECTOR LOCK NUT
+1263-121-3      EJECTOR SUPPORT
+1263-121-4      EJECTOR ROD
+1263-121-4-L    EJECTOR ROD - EXT BED
+1263-121-L-SA   EJECTOR ATT - EXT BED
+1263-121-SA     EJECTOR ATTACHMENT
+1263-122-1      CROSS SLIDE BAR
+1263-122-3      CHUCK SLIDE, 3RD POS BURR SPINDLE
+1263-122-4      SUPPORT
+1263-122-L-SA   BURRING ATT - 3RD POS EXT. BED
+1263-122-SA     BURRING ATTACHMENT - 3RD POS
+1263-123-18     CAM LEVER
+1263-125-1      CO'SINK/STOP BRACKET
+1263-127-1      CO'SINK BRACKET
+1263-127-2      CAM LEVER
+1263-127-3      LEVER - 3RD POSITION
+1263-127-4      STOP LEVER
+1263-127-5       SWING LEVER
+1263-127-6       FULCRUM
+1263-127-7       SUPPORT
+1263-127-8       SWING CAM CARRIER
+1263-127-L-SA    CO'SINK ATT - 3RD POS-EXT BED
+1263-127-SA      CO'SINK ATT - 3RD POS
+1263-13          FORK SHOE
+1263-130-1       SPEC EJECTOR TUBE
+1263-130-1-L     EJECTOR TUBE; SPEC EXT BED
+1263-130-2       EJECTOR BUSHING; SPEC
+1263-130-4       TUBE NUT BUSHING; SPEC
+1263-130-L-SA    EJECT TUBE ASSEMBLY EXT BED; SPEC
+1263-130-SA      EJECTING TUBE ASSEMBLY; SPEC
+1263-132         SPINDLE ALIGNING GEAR 30T GEAR; PER
+1263-132-SA      SPINDLE ALIGNING GEAR-SET OF 5
+1263-132-SA-R    SPINDLE ALIGNING GEAR - 1 ASSEMBLY
+1263-133         SPINDLE ALIGNING HUB
+1263-139         BURRING ALIGNING HUB
+1263-139-SA      BURRING ALIGNING GEAR
+1263-14          SHAFT
+1263-140         BURRING ALIGNING GEAR 30T
+1263-141-10      PLATE
+1263-141-11      EJECTOR TUBE
+1263-141-12-B    EJECTOR BLANK
+1263-141-2       STOP COLLAR
+1263-141-32-11   EJECTOR OILING - SPECIAL
+1263-141-4       SLEEVE OIL
+1263-141-5       BUSHING
+1263-141-6       BUSHING
+1263-141-7       SUPPORT
+1263-141-8       STOP ROD
+1263-141-9       BUSHING
+1263-141-SA      EJECTING & OILING ATT
+1263-144-1       LEVER FULCRUM
+1263-144-11      SPRING
+1263-144-2       LEVER
+1263-144-4       PLUNGER
+1263-144-6       EJECTOR SPRING
+1263-144-7       EJECTOR ROD
+1263-144-7-L     EJECTOR ROD - EXT BED
+1263-144-8       CAP NUT
+1263-144-9       PIN
+1263-144-L-SA    BURRING SPINDLE EJECTOR ATT - EXT BED
+1263-144-SA      BURRING SPINDLE EJECTOR ATT - REG BED
+1263-146-10      SUPPORT
+1263-146-11      TUBE EJECTOR
+1263-146-11-SA   SPEC EJECTING ATT
+1263-146-13      SUPPORT
+1263-146-14      PUSHER; SPEC
+1263-146-15      STOP
+1263-146-16      COLLAR
+1263-146-2-20    TUBE EJECTING; SPECIAL
+1263-146-3       ROD
+1263-146-4       BUSHINGS
+1263-146-5       BUSHINGS
+1263-146-6       COLLAR
+1263-146-7       COLLAR
+1263-146-8       SUPPORT
+1263-146-9       PUSHER
+1263-146-SA      SPEC EJECTING ATT
+1263-15-2        EXTENSION, Cam Shaft
+1263-18          CAM CARRIER
+1263-19-1        COLLET CLOSING CAM
+1263-20-1        COLLET CLOSING CAM
+1263-20-2        CAM
+1263-21          FULCRUM - LONG
+1263-21-1        FULCRUM - SHORT
+1263-22          LINK
+1263-24          T-BOLT
+1263-25          COLLAR
+1263-26-10       SUPPORT EJECTOR
+1263-31-15       TRANSFER ARM
+1263-34          FORK PIN - LARGE
+1263-35          INNER SPINDLE THRUST NUT
+1263-40          FRONT BUSHING
+1263-41          REAR BUSHING
+1263-42          REAR BUSHING KEY
+1263-43          NUT
+1263-5-10        BURRING SLIDE
+1263-5-10-L-SA   BURRING ATT - 5TH POS-EXT BED
+1263-5-10-SA     BURRING ATT - 5TH POS
+1263-6-10        SUPPORT
+1263-77          CHUCK NUT
+1263-8-10        LOWER PLATE - NARROW
+1263-8-11        UPPER PLATE - WIDE
+1263-8-12        UPPER SLIDE PLATE; SPEC
+1263-9-1         INNER SPINDLE W/NUT-ASSEMBLED
+1263-9-11        EJECTOR ROD
+1263-9-11-SA     EJECTOR ROD ATT COMPLETE
+1263-9-15        INNER SPIN, BURR-EXT BED W/NUT (2 Slots)
+1263-93          CONE POINT SET SCREW .53 OAL
+1263-93-1        CONE POINT SET SCREW .43 OAL
+1263-93PH        CONE POINT SET SCREW PRE-HDN
+1263-94          CONE POINT SET SCREW 1/4-24
+1263-9-6         EJECTOR SUPPORT COLLAR
+1263-9-7         EJECTOR SUPPORT ROLL
+1266-10-1        PLATE
+1266-11-1        BUSHING
+1266-120         SPRING ANCHOR
+1266-14-1-SA     BALL BEARING RETAINER ASSY
+1266-14-2        BUSHING
+1266-14-3        SLIDE BUSHING
+1266-16          PIN
+1266-17          WASHER
+1266-3           ALUMINUM FORK FOR BRONZE SHOES
+1266-35          CAM LEVER LINK
+1266-4           LEVER
+1266-5-10        GIB, BURRING ATT
+1266-6           CHUCK SLIDE FORK
+1266-7-10        SLIDE GUIDE
+1266-96          TAPER STUD
+1266-97          BUSHING
+1272-10          SLEEVE
+1272-12          PLUNGER
+1272-14          NUT, SPIN RACK SLEEVE
+1272-4           SPACER
+1287-100         HEAD SAW
+1287-100-SA      SCREW SLOTTING ATTACHMENT
+1287-101         SAW HEAD DOOR
+1287-102         SHAFT
+1287-103         BEARING RETAINER
+1287-104         BEARING SPACER - OUTER
+1287-105         BEARING SPACER - INNER
+1287-106         GEAR WASHER
+1287-107         OUTER SPACER
+1287-108         SPACER
+1287-109         GEAR SPACER
+1287-110         MOTOR PINION 24T
+1287-111         SAW SHAFT
+1287-112         BEVEL GEAR
+1287-117         GUARD
+1287-119         WORK SUPPORT
+1287-120         STRIPPER SAW
+1287-121         WORK GUIDE
+1287-122         CHIP CHUTE
+1287-124         SAW SHAFT NUT (LH)
+1287-125         CUTTER GUARD
+1287-16          UPPER STOP
+1287-16-6        SPEC TRANS ARM STOP - UPPER
+1287-17          GUARD
+1287-18          SPRING
+1287-2           BRACKET
+1288-7           TRANSFER ARM ECCENTRIC BUSHING
+130000EG         Slide Assy (Matched)-130EG/131EG
+1304-43          SPINDLE NUT - 3/8-24 - LH
+130EG-Retrofit   Retrofit: 130SA to 130EG
+13-1             BEARING
+13-10            BEARING
+13-105           BEARING, NEEDLE THRUST SET
+13-109           BEARING
+13-11            BEARING A6075-A6162
+13-111           BEARING B-85
+13-112           BEARING NEEDLE THRUST
+13-112-1         THRUST WASHER (.03 W.)
+13-113           BEARING MR-32
+13-114           BEARING
+13-115           BEARING
+13-12            BEARING 2580 (CONE) TIMKEN 2580
+13-120           BEARING FL-12
+13-121           BEARING
+13-12-1          BEARING 2523 (CUP) TIMKEN 2523
+13-128           BEARING; BALL
+13-135           BEARING: DCNB 0.750 x 1.000 x 0.750 W
+13-137           BEARING: DCNB 1.250 x 1.625 x 1.250 W
+13-139           BEARING DOUBLE ROW BALL
+13-13-R          TAPER ROLLER BEARING - SET (cone & cup)
+13-141           BEARING BALL THRUST; SPEC
+13-146           BEARING BALL, PRECISION
+13-147           BEARING BALL
+13-151-2         THRUST WASHER (.06 W.)
+13-151-3         THRUST WASHER (.09 W.)
+13-152           BARDEN 201FF BRG ABEC 5 OR 7 6201-.ABEC
+13-153           BARDEN 202FF BRG ABEC 5 OR 7
+13-166           BEARING: DCNB 1.250 x 1.500 x 1.250 W
+13-167           BEARING: DCNB 1.375 x 1.625 x 0.750 W
+13-169           BEARING: DCNBIR 0.625 x 0.875 x 0.750
+13-17            BEARING: RADIAL BALL BEARING SET
+13-170           BEARING: DCNBIR 0.875 x 1.125 x 1.000
+13-171           FLANGED BRG, CYC DR SHFT
+13-18            BEARING MI-16 AND MR-20
+131EG            ADJ TOOL SLIDE W/EXPANSION GIB & STOP
+131EG-Retrofit   Retrofit: 131SA to 131EG
+13-20            BEARING 207-BZZX
+13-21            BEARING MRC-7202-DBT (Matched Sets)
+1321-1           CROSS DRILL BRACKET
+13-21-1          BEARING MODIFIED 13-21
+1321-13          BEVEL GEAR SHAFT
+1321-13-1        WASHER
+1321-13-2        WASHER
+1321-15          DRIVE SHAFT GEAR - LONG
+1321-16          DRIVING LEVER SHAFT BUSHING
+1321-2           CROSS DRILL BRACKET - BASE
+1321-20          CROSS DRILL LINK
+1321-20-L        CROSS DRILL LINK - EXT BED
+1321-21          GUARD
+1321-23        REDUCING BUSHING - SMALL
+1321-24        REDUCING BUSHING - LARGE
+1321-37        BUSHING TAPPING SPINDLE
+1321-41-1      TAPPING HEAD GUIDE
+1321-42        HEAD PROCUNIER TAPPING
+1321-45        ADJUSTING SCREW NUT
+1321-45-1      BLOCK
+1321-46        ADJUSTING SLIDE PLATE
+1321-47        CROSS DRILL LEVER
+1321-48        CROSS DRILL LEVER LINK-3RD POS
+1321-50        CROSS DRILL SLEEVE
+1321-51        CROSS DRILL RACK
+1321-52        CROSS DRILL SECTION
+1321-56        BEVEL GEAR GUARD
+1321-SA        CROSS DRILL ATTACHMENT - 3RD POS
+132-2          COLLAR, SPEC 1.500 ID
+13-22          BEARING: BALL, ANGULAR CONTACT, DUPLEX
+1323-10        SPRING
+1323-7         CAM LEVER LINK - L.H.
+1323-7-1       CAM LEVER LINK - R.H.
+1323-7-1-SA    SPRING LOADED TURNBUCKLE ASSEM
+1323-7-SA      SPRING TURNBUCKLE ASSY
+1323-9         SPRING, COMPRESSION
+13-24          BEARING
+1325-27        LEVER
+1325-5         BROACH LEVER - LONG
+13-26          BEARING SR8FF; SPEC
+1326-10        PIN
+1326-12        RETAINER RING SPRING
+1326-15        BAR STOP
+13-27          BEARING 200K FAFNIR
+13-28          BEARING 99R-16
+13-29          BEARING ND-9038
+132-A-QCT      QCT Slide - 1st Pos - Modified 132
+132-A-QCT-CS   QCT Slide - 1st Pos - Customer Supplied
+132-A-WC       132-A-QCT,1st Pos, QCT, Waterbase
+132-B-QCT      QCT Slide - 2nd Pos - Modified 132
+132-B-WC       132-B-QCT,2nd Pos ,QCT, Waterbase
+132EG          132EG SERIES REVERSIBLE SLIDE
+132EG-WC      132EG Series Rev Slide (Waterbase)
+132EGX-KIT    Conversion Kit: 132EG to 132EGX
+13-3          BEARING 5304
+13-30         BEARING SINGLE ROW CONRAD
+13-31         BEARING: RADIAL BALL BEARING (2 SHIELDS)
+13-32         BEARING MR-20-ND
+13-33         BEARING: DCNB 1.125 x 1.625 x 1.000 W
+13-34         BEARING: DCNB 1.125 x 1.625 x 1.00 DPLX
+13-35         BEARING 103-SST-3
+13-36         BEARING 100 HDL
+13-37         ANGULAR CONTACT BEARING SET
+13-39         DUPLEX ANG CONT BRG (SET OF 2)
+13-4          BEARING THRUST
+1340-16       SPRING
+1340-17       COLLAR
+1340-20       EJECTOR SLIDE
+1340-21-3     CHUCK OPENING BLOCK
+1340-21-4     CHUCK OPENING SEGMENT CAM
+1340-21-5     SEGMENT STOP CAM
+1340-22       BUSHING, FEED SLIDE GUIDE SQ
+1340-300-SA   SWING ARM LOAD ATT
+1340-325-SA   OILING & EJECTING ATT; SPEC
+1340-326      OILER BUSHING EXTENSION
+1340-34       ECCENTRIC BUSHING
+1340-579-SA   O/S CHUCK & EJECT ATT W/OIL
+13-41         BEARING: RADIAL BALL BEARING (NO SHIELD)
+13-42         BEARING 7-R-8
+13-43         BEARING 7-R-10
+1343-3        SPRING RETAINER HOUSING
+13-44         BEARING 4993L04
+13-45         BEARING: DCNB 0.875 x 1.250 x 0.750 W
+13-46         BEARING MCGILL MR-12N
+13-47         BEARING 93L03
+13-48         BEARING 993L03
+13-49         BEARING 3LO3
+13-50         BEARING 73LO3
+13-51         BEARING: 1.378 X .669 X .394, SEALED
+13-52         BEARING
+13-53         BEARING 3LO4
+13-54         BEARING 4993LO5 W/SNAP RING
+13-55         BEARING 6206
+13-56         BEARING SKF-6206-2RS
+13-57         BEARING MRC-206-SF
+13-58         BEARING: DCNB 1.250 x 1.500 x 1.000 W
+13-60         BEARING SKF-6204
+13-66         BEARING: NEEDLE, EXT PREC, DRAWN CUP
+1366-1        TRANSFER ARM EXTENSION
+1366-135-SA   TRANSFER ARM LOADING ATT
+1366-24       SHAFT - TRANSFER ARM
+1366-28-2     GUIDE STUD
+1366-29       BLOCK - SLIDING LONG
+1366-30       BLOCK - SLIDING SHORT
+1366-31       LEVER - SLIDING BLOCK
+1366-32       LEVER - STOP
+1366-4        SPEC OUTER NUT
+1366-5        NUT - INNER
+13-67         BEARING GB 2414
+13-68         BEARING GB-1612
+13-69         BEARING: DCNB 0.563 x 0.813 x 0.750 W
+13-7          BEARING BALL MRC-200-SF
+13-70         BEARING R6PP
+1370-75       OIL DISTRIBUTOR - BRASS
+13-71         BEARING, HDNR FOR MAIN DRIV SHAFT-DPLX
+13-72         BEARING: DCNB 1.250 x 1.500 x 1.000 W
+13-73         BEARING INNER RACE SET; MI-18-DS
+1373-1        TAPPING BASE BRACKET - 4TH POS
+1373-10       SPINDLE: QUILL
+1373-1-3      BRACKET 4TH POS TAPPING BASE
+1373-2        BRACKET CAP
+1373-25-1     FRONT EXTENSION BLOCK
+1373-25-2     REAR EXTENSION BLOCK
+1373-25-3     ADAPTER SLEEVE; SPEC
+1373-25-4     SPACING BLOCK
+1373-3        SHAFT LEVER LONG
+1373-4-1      SHAFT LEVER
+1373-5        CONNECTING LINK - SHORT
+1373-6-1      CONNECTING LINK
+1373-6-1-L    CONNECTING LINK - EXT BED
+1373-7       BRACKET CAP LEVER
+1373-8       GEAR SEGMENT
+1373-9       TAPPING SPINDLE
+1373-HD-SA   H.D. CROSS TAP ATT - 4TH POS
+1373-SA      REG CROSS TAP ATT - 4TH POS
+13-74        BEARING EW 1-1/8
+1374-1       CROSS DRILL BRACKET - 4TH POS
+1374-1-2     CHUCK OPENING BRACKET BASE
+1374-17      PLATE
+1374-17-1    PLATE
+1374-18      STUD
+1374-2       INTERMEDIATE LEVER
+1374-27      SPRING
+1374-3       DRILL BUSHING HOLDER
+1374-4       DRILL SPINDLE
+1374-5       LOWER SHAFT - LONG
+1374-6       CONNECTING LINK - REG BED
+1374-6-1     LINK CONN REG BED BENT
+1374-6-L     LINK CONN EXT BED
+1374-7       CROSS DRILL SPINDLE ADAPTOR
+1374-8       CROSS DRILL SPINDLE ADAPTOR
+1374-9       SPINDLE ADAPTER CR DRILL; SPEC
+1374-SA      CROSS DRILL ATTACHMENT - 4TH POS
+13-75        BEARING MR-1651
+13-76        BEARING AJT-29439
+13-77        BEARING 202-HDL (set of two)
+13-78        BEARING 15-YO-1
+13-78-1      BEARING: TNB SET 1.500 x 2.187 x .201
+13-79-D      BEARING DAVENPORT (Replaces 13-79-S)
+13-79-DP     BEARING - PLASTIC CAGE DAVENPORT
+13-8         BEARING MRC-201-SF
+13-80        BEARING: 2.00 OD .984 ID .588 W -2 Seals
+1380-1       CLUTCH LEFT END 4T - 1.656 HOLE
+1380-2       CLUTCH GEAR 4T 1.656 BORE
+1380-24      SPEC SPRING COLLAR-REVINLOC REG SLOTTER
+1380-25      REVINLOC SPRING
+1380-3       CLUTCH RIGHT END 4T 1-21/32 HOLE
+1380-4       YOKE ROD
+1380-4-4     YOKE ROD
+1380-5           REVINLOC CLUTCH YOKE
+1380-5-2         REVINLOC CLUTCH YOKE
+1380-5-3         REVINLOC CLUTCH YOKE
+1380-6           YOKE ROD SPRING
+1380-6-2         YOKE ROD SPRING
+1380-6-3         YOKE ROD SPRING
+1380-8           YOKE ROD COLLAR - SMALL
+1380-8-1         YOKE ROD COLLAR
+1380-CU-4-13     4T REVINLOC CLUTCH UNIT 1-3/8
+1380-CU-4-16     4T REVINLOC CLUTCH UNIT 1-21/3
+1380-SA-4-13     REVINLOC ATT, 4T, 1-3/8 HOLE
+1380-SA-4-16     REVINLOC ATT, 4T, 1-21/32 HOLE
+1380-SA-6-13     REVINLOC ATT, 6T, 1-3/8 HOLE
+1380-SA-6-16     REVINLOC ATT, 6T, 1-21/32 HOLE
+13-81            BEARING
+1381-2-10        CLUTCH GEAR 6T X 1.65 REVINLOC 6 TEETH
+1381-38          SLEEVE GEAR
+1381-38-SA-6-3   REVINLOC ATT 6T -BEARING STYLE -3RD POS
+1381-7-1         COLLAR BRAKE
+1381-CU-6-13     6T REVINLOC CLUTCH UNIT 1-3/8
+1381-CU-6-16     6T REVINLOC CLUTCH UNIT 1-21/32
+1382-15          INNER GEAR PIN
+1382-8           ARBOR BOLT NUT - L.H.
+1383-100         SAW ARM; SPEC
+1383-101         TOOL ARM STUD
+1383-102         DRIVE SHAFT; SPEC
+1383-103         DRIVE SHAFT GEAR 28T; SPEC
+1383-104         HOUSING - UPPER BEARING
+1383-105         BEARING HOUSING INTERM; SPEC
+1383-108         SAW ARM COVER; SPEC
+1383-109         RETAINER - LEFT
+1383-110         PLATE - RIGHT
+1383-111         PLATE - LEFT
+1383-112         RETAINER - RIGHT
+1383-114         PIN CLAMP
+1383-13          STUD END; SPEC
+1383-186         GUARD
+1383-19          SAW ARM IDLER GEAR 68T
+1383-2           BLOCK- RT
+1383-20       SAW ARBOR GEAR 31T
+1383-21       SAW ARBOR; RH
+1383-22       Bushing, Saw
+1383-24       LINK END
+1383-25       PIN; IDLER GEAR SPEC
+1383-27       SUPPORT ANGLE
+1383-28       MOTOR SUPPORT BAR; SPEC
+1383-3        BLOCK- LT
+1383-57       PLATE MOTOR
+1383-58-1     SAW GUARD
+13-84         BEARING: NEEDLE ROLLER & CAGE ASSEMBLY
+13-85         BEARING
+13-86         BEARING
+13-89         BEARING
+1389-1-1      SUPPORT SWITCH
+1389-15-5     LATCH
+1389-7        SAFETY STRAP
+1389-8        LATCH SUPPORT
+1389-9        LATCH
+1389-9-1      LATCH
+1389-9-1-SA   STOCK DEPLETION SENSOR
+13-9          BEARING
+1390-1        BRACKET - STRADDLE MILL
+1390-117-4    IDLER SHAFT GEAR
+1390-117-SA   CHANGE GEAR ARRANGEMENT
+1390-15       IDLER GEAR 32T
+1390-16       IDLER GEAR 32T - LONG
+1390-17       IDLER GEAR PIN
+1390-18       IDLER GEAR 28T
+1390-19       IDLER GEAR PIN W/HOLES
+1390-2        DOVETAIL BASE (MALE)
+1390-2,3      STRA MILL BASE/SLIDE SCRAPED
+1390-20       CUTTER ARM BOLT
+1390-21       CUTTER ARM PIVOTS
+1390-22       PLUG
+1390-24       ARBOR BOLT - R.H.
+1390-24-RX    ARBOR BOLT - RH LONG
+1390-25       ARBOR BOLT - L.H.
+1390-25-LX    ARBOR BOLT - L.H. LONG
+1390-27        WASHER - C
+1390-3         SLIDE (2 PC INCLUDES GIB )
+1390-33-K      UNIVERSAL JOINT KEY
+1390-34        UNIVERSAL JOINT DRIVER
+1390-35        UNIVERSAL JOINT SHAFT
+1390-36        KEY DOVETAIL - SMALL
+1390-37        KEY DOVETAIL - LARGE
+1390-38        DRIVE GEAR 18T
+1390-39        ADJUSTING SCREW
+1390-3W        WASHER
+1390-40        ADJUSTING SCREW PLATE
+1390-41,42     CUTTER ARM PLATES, MADE IN SET ARM PLATES
+1390-44        CUTTER ARBOR GEAR for 1/4 W CUTTER
+1390-44-14-B   CUTTER ARBOR GEAR BLANK
+1390-45        SPACER
+1390-46        SPACER SHIELD, CUTTER
+1390-49        SCREW WASHER
+1390-50        MOTOR MOUNTING BAR - UPPER
+1390-50-SA     ATT, POS 4 STR MILL RG BED 1800 RPM .75H
+1390-51        MOTOR MOUNTING BAR - LOWER
+1390-52        PIN
+1390-60        X-MACH; 834-A-12-20 SCREW
+13-94          BEARING
+1395-12        BLOCK, TAPPING HEAD
+13-99-1        THRUST WASHER (.03 W.)
+13-99-3        THRUST WASHER (.09 W.)
+13-JB-25       JOURNAL BEARING
+1414-51        LEVER
+1414-62        PLUNGER SLEEVE
+1414-64-1      PLUNGER STUD NUT
+1414-67        SPACER PLATE - FRONT
+1414-68        SPACER PLATE - REAR
+1419-11        NUT
+1419-12        RETAINER BEARING
+1419-13        PLATE
+1419-16        ARBOR CUTTER
+1419-16-2      EXT ARBOR CUTTER
+1419-18        SHAFT
+1419-19        GEAR 30T
+1419-20      SPACER
+1419-21      CAP
+1419-22      GEAR 21T
+1419-23      CONE POINT SCREW
+1419-24      STOP BLOCK
+1419-25      GIB
+1419-26      SHAFT
+1419-41      PIN
+1419-5       SLIDE BASE
+1419-6 & 7   CROSS SLIDE
+1419-8       GEAR 30T
+1419-9       ADAPTOR
+1421-1       SLIDE, 4TH POS THD ROLL
+1421-10      SLIDE BASE
+1421-11      STOP BLOCK
+1421-12      SLIDE RETURN STUD
+1421-13      YOKE SLIDE
+1421-14      CONNECTING LINK
+1421-15      DRIVEN GEAR 24T - INTERNAL
+1421-16      DRIVEN GEAR 24T - EXTERNAL
+1421-17      RETAINER SPRING
+1421-18      ADJUSTING COLLAR
+1421-19      IDLER GEAR 48T
+1421-1-SA    THREAD ROLL SLIDE & BASE ASSEM
+1421-2       FULCRUM
+1421-20      GEAR, THREAD ROLL 24T
+1421-21      EXTERNAL GEAR BUSHING
+1421-22      GUIDE ROLL
+1421-23      CARBIDE ROLL PIN
+1421-24      PLUG
+1421-25-SA   THREAD ROLL ATTACHMENT 1" WIDE - 4TH POS
+1421-26      LINK PIN - LONG
+1421-27      TIMING SPRING
+1421-28      SQUARE GROUND SPRING
+1421-29      LINK PIN - END
+1421-3       FULCRUM SLEEVE - LOWER
+1421-30      PIN - LONG
+1421-31      PIN - SHORT
+1421-3-1     FULCRUM SLEEVE - UPPER
+1421-32      ADJUSTING COLLAR PIN
+1421-33      TIMING SPRING BUSHING
+1421-4       THRUST GEAR PIN
+1421-5       ROLL ARM - FRONT
+1421-5-G     GEAR COVERS
+1421-6       ROLL ARM - REAR
+1421-7       FULCRUM PLATE
+1421-SA      THREAD ROLL ATTACHMENT - 4TH POS
+1422-17      SPACER
+1422-2       SHAFT
+1422-25      GUARD
+1422-3       GEAR
+1422-5       SPACER
+1422-7       SHAFT
+1422-9       ROLL
+1423-104     BRAKE SHOE
+1428-10      SPINDLE DRIVE GEAR 36T, 16P
+1428-11      DRILL SPINDLE; SPEC
+1428-12      BRKT BUSHING-LARGE
+1428-13      MITER GEAR COVER
+1428-14      PLUG
+1428-15      BEARING HOUSING PIN
+1428-17      SPINDLE LEVER PIN
+1428-18      SPEC SHAFT DRIVE
+1428-20      LEVER
+1428-21      SHAFT - SHORT
+1428-22      SECTOR
+1428-24      BEVEL GEAR SHAFT
+1428-25      GUARD
+1428-3       SPEC GEAR COVER
+1428-4       ROD LEVER
+1428-5       LEVER SPINDLE
+1428-7       BEARING SPACER
+1428-8       BEARING SLEEVE
+1428-9       SPINDLE GEAR
+1429-11      GUARD
+1429-12      PULLEY
+1429-12-18   PULLEY - 18T
+1429-15      LEVER
+1429-16      PIN; SPEC SPINDLE LEVER
+1429-4       LEVER SHAFT - LONG
+1429-7       LINK; SPEC CONNECTING
+14-3         STEEL BALLS 3/16 DIA
+143010-10    Adjustment Screw
+1431-1       TOOL ARM
+1431-2       SWING STOP LEVER
+1431-3       FULCRUM
+1431-4       SHAFT LEVER
+1431-5       PUSH ROD FOR SPRING
+1431-5-1     END ROD
+1431-5-2     SPRING
+1431-5-3     PUSH SPRING ROD BLOCK
+1431-5-4     BLOCK PIN
+1431-6       SWING LEVER WASHER
+1431-7       CONNECTING LINK
+1431-9       STOP PLATE
+1431-SA      THREAD ROLLING ATTACHMENT - 3RD POS
+1431-SA-BZ   ATT 3RD POS THREAD ROLL (BRZ)
+1439-1       ROD CONNECTING
+1439-SA      CROSS DRILL ATT - 3RD POS
+1440-SA      CROSS DRILL ATTACHMENT - 4TH POS
+1443-1       LEVER
+1443-1-SA    CHUCK OPENING ATT - 4TH POS
+1443-2       SHAFT LEVER
+1443-2-1     LEVER SHAFT
+1443-3       LINK CONNECTING; REG BED; SPEC
+1443-3L      LINK CONNECTING; EXTENDED
+1443-4       PLATE CHUCK OPENING LEVER
+1443-SA      CHUCK OPENING ATT - 4TH POS
+1444-1       BRACKET
+1444-10      SLEEVE
+1444-12      IDLER SHAFT
+1444-13      SPACER
+1444-15      SPACER
+1444-17      SPACER
+1444-2       GUARD
+1444-23      GUARD
+1444-24      GUARD
+1444-26       SPACER
+1444-27       WASHER; SPEC
+1444-28       IDLER GEAR 24T
+1444-29       COMPOUND GEAR 30/60
+1444-3        GEAR ARM
+1444-30       GUARD
+1444-32       SLEEVE; SPEC
+1444-33       SLEEVE
+1444-35       KEY
+1444-36       CONNECTING LINK
+1444-36-L     LINK CONNECTING
+1444-37       BLOCK
+1444-38       SHAFT
+1444-39       RING GEAR - PINION DRIVER
+1444-4        IDLER ARM
+1444-40       GEAR, IDLER 24T
+1444-41       GEAR, IDLER 24T
+1444-42       SLEEVE
+1444-43       SPACER
+1444-44       SPACER; SPEC
+1444-45       SPACER
+1444-46       SPACER
+1444-47       PULLEY - TIMING BELT - 20T
+1444-48       PULLEY - TIMING BELT - 16T
+1444-49       PULLEY - TIMING BELT - 24T
+1444-5        IDLER STUD - SHORT
+1444-50       PULLEY - TIMING BELT - 14T
+1444-51       SHAFT
+1444-52       ROLL IDLER
+1444-53       SHAFT
+1444-6        IDLER STUD
+1444-7        SPACER IDLER GEAR STUD
+1444-8        WASHER
+1444-SA       FLAT GENERATING ATTACHMENT
+1444-SB-SAC   FLAT GEN SLI & BASE / BELT
+1448-1        LEVER, 2ND POS THD ROLL; SPEC
+1448-12       BLOCK, STOP
+1448-13       PUSH ROD LINK; SPEC
+1448-14       SPRINGS
+1448-16      SPEC REAR CROSS SLIDE ROD
+1448-17      SPACER; SPEC
+1448-18      PIN; SPEC
+1448-2 SF    CROSS SLIDE
+1448-20      FULCRUM
+1448-22      PIN
+1482-15      PIN
+160001QR     Quick Release Roll Arm Bracket (SA)
+160070-M     Plunger & Collar Only for #112-20
+160071QR     Quick Release Roll Arm Bracket (SA1)
+160151QR     Quick Release Roll Arm Bracket (SA3)
+1605-SA      PNEUMATIC COLLET CHUCKING - MODEL B
+1608-10-SA   2:1 TOOL SPIN CAM LEVER ASSEM 1ST OR 2ND
+160911QR     Quick Release Double Power Pack Assembly
+1615-1       HEAD COUNTERSINK
+1615-10      PINION THRUST BUSHING
+1615-12-L    FORK SEGMENT - LEFT
+1615-12-R    FORK SEGMENT - RIGHT
+1615-13      FORK SHAFT
+1615-14      BRONZE SHOE
+1615-15      BUSHING FORK SHAFT
+1615-16      BUSHING
+1615-17      TOP PLATE
+1615-18      SIDE PLATE
+1615-19      OUTER ADJ SEGMENT
+1615-19-L    ADJ SEGMENT-OUTER; SPEC EXT BED
+1615-2,3     SPIRAL BEVEL GEARS-LH & RH
+1615-20      ADJ SEGMENT - INNER
+1615-20-L    ADJ SLEEVE, INNER; SPEC EXT BED
+1615-21      SHAFT FEED
+1615-21-L    CO'SINK FEED SHAFT (EXT BED)
+1615-22      SLIDE CHUCK GUIDE
+1615-22-1    BLOCK INTERMEDIATE LEVER
+1615-22-SA   INSIDE CO'SINK FEED LEVER ATT
+1615-23      LEVER FEED; SPEC
+1615-24      FULCRUM; SPEC
+1615-25      FEED LEVER BUSHING; SPEC
+1615-26-F    LINK CONNECTING-4TH POS; SPEC
+1615-26-T    LINK CONNECTING-3RD POS; SPEC
+1615-27     WASHER; SPEC
+1615-28     STUD LEVER; SPEC
+1615-29     LEVER INTERM
+1615-29-L   LEVER - EXT BED; SPEC
+1615-2-K    KEY
+1615-32     NUT STUD; SPEC
+1615-3-K    KEY
+1615-4      SPLINED HOUSING
+1615-4-K    SPLINE KEY
+1615-5      DRILL SPINDLE SLEEVE; SPEC
+1615-57     SHAFT, FEED LEVER; SPEC
+1615-6      DRILL SPINDLE
+1615-7      CENTER DRIVE SHAFT BUSHING
+1615-8      THRUST BEARING BUSHING
+1615-9      BUSHING, PINION
+1615-SA     INSIDE CO'SINK ATT - REG BED
+163810QR    Conversion Kit: Dbl to Triple Power Pack
+163910QR    Quick Release Triple Power Pack Assembly
+1642-1      BRACKET FLAT GEN. ATTACHMENT
+1642-12     SPEC CHANGE GEAR SHAFT
+1642-13     SPACER BEARING
+1642-14     SPACER BEARING
+1642-15     BEARING HOUSING
+1642-16     CHANGE GEAR COVER
+1642-18     SPEC INBOARD BEARING BLOCK
+1642-19     U-JOINT LINK
+1642-2      COMPOUND GEAR 30/60
+1642-23     SPEC OIL SEAL
+1642-24     BRACKET GUARD
+1642-25     SHAFT-UNIVERSAL SHAFT
+1642-3      OUTBOARD GEAR 36T
+1642-7      COLLAR DRIVE SHAFT LOCKING
+1642-8      DRIVE SHAFT
+1642-9-SA   ATT COMPOUND GEAR HOUSING
+1644-1      BRACKET MOUNTING
+1644-10     LEVER FULCRUM - 2 PER
+1644-11     BRACKET SPRING
+1644-12     ROD CONNECTING
+1644-14     GUARD GIB
+1644-2        LEVER 3RD POS. CROSS SLIDE
+1644-3        DOVETAIL BASE
+1644-3,4      DOVETAIL BASE/SLIDE SCRAPED
+1644-4        DOVETAIL SLIDE
+1644-5        SLIDE ROLL PIN
+1644-6        SLIDE ROLL
+1644-7        CLEVIS
+1644-8        LEVER FULCRUM
+1644-9        BRACKET MOUNTING
+1644-SA       ATT 3RD POS CROSS SLIDE
+1645-1        PLATE MOUNTING
+1645-7-1      WINDOW CAM
+1645-7-1-SA   CYCLE SWITCH & CAM KIT
+1645-7-2      LIMIT SWITCH MOUNTING BRACKET
+1645-7-4      TRIP DOG
+1645-8-SA     BURR SPINDLE SENS MECH-3RD POS
+1645-9        STOP PLATE
+1645-9-SA     BURR SPINDLE SENS MECH-5TH POS
+165032QR      Quick Release Roll Arm Yoke (OB)
+1807-2        FLAT CO'SINK DRILL - 3/8 - LH
+1807-3        TWIST CO'SINK DRILL - 3/8 -LH
+184-3-S       WORK TRAY SCREEN
+184-4         WORK TRAY COMPLETE
+189 ER-01     189 End Rolling Attachment-5/8" Shank
+189 ER-02     189 End Rolling Attachment - 3/4" Shank
+190 ER-01     End Rolling Attachment (.750 Dia Shank)
+190 ER-02     End Rolling Attachmt (.750 Dia)
+190 ER-04     End Rolling Attach (.866 Dia/22MM Shank)
+190 ER-05     End Rolling Attach (.984 Dia/25MM Shank)
+191 ER-01     191 End Rolling Attachment 1" shank
+2042-31-114   MOTOR PINION 31T 1.250 HOLE
+2042-31-138   MOTOR PINION 31T 1.375 HOLE
+2042-47       LINK CHAIN,1/2P x 2 x 77
+2042-47-1     LINK SET KIT, SILENT CHAIN
+207-1         TOP STRAINER
+2075-2        REAR BOX KEY - TOOL SPINDLE
+207-S         STRAINER SCREEN
+207-SA        STRAINER SCREEN ASSY
+208 EK        ERICKSON TOOL HOLDER
+2098-23-SA       SPINDLE W / NEEDLE BEARINGS
+2098-2-S         WORK SPINDLE SPACER
+2098-34-FS-SA    REG WK SPIN / ONE PC FRT BRG FAST START
+2098-34-SA       REG WK SPIN / ONE PC FRT BRG STD BORE
+2098-34-SP-SA    REG WK SPIN / ONE PC FRT BRG SPEC BORE
+2098-34-T-SA     REG WK SPIN / ONE PC FRT BRG STD BOR THD
+2098-4-S         SPRING
+2098-MH-100-SA   REG WK SPIN / STD TWO PIECE FRT BOX SET
+2098-SA          REGULAR WORK SPINDLE & REPLACEMENT BRG
+209-NP           NOSE PIECE
+2102-131         WASHER
+2102-133-1       CHUCK ADJUSTING NUT; SPEC
+2102-13-SA       OUTER SPINDLE - NEEDLE BEARING, O/S
+2102-34-FS-SA    O/S WK SPIN / ONE PC FRT BRG FAST START
+2102-34-SA       O/S WK SPIN / ONE PC FRT BRG STD BORE
+2102-34-SP-SA    O/S WK SPIN / ONE PC FRT BRG SPEC BORE
+2102-34-T-SA     O/S WK SPIN / ONE PC FRT BRG STD BOR THD
+2102-MH-100-SA   O/S WK SPIN / STD TWO PIECE FRT BOX SET
+2102-SA          O/S WORK SPINDLE & REPLACEMENT BEARING
+2108-S           FEED TUBE SLEEVE - OVERSIZE
+2108-W           FEED TUBE WASHER - OVERSIZE
+2109-14          LEFT END FEED FINGER
+2109-14-2        PAD PINS
+2183-14-14.75    COLLAR SCREW; 3/8-16 X 59/64
+2183-14-20       COLLAR SCREW; 3/8-16 X 1-1/4
+2183-14-24       COLLAR SCREW; 3/8-16 X 1-1/2
+2183-14-30       COLLAR SCREW; 3/8-16 X 1-7/8
+2183-14-34       COLLAR SCREW; 3/8-16 X 2-1/8
+2186-SA          TOOL POST
+2218-1           WASHER
+2219-A           CHUCK LEVER - TAPERED HOLE
+2219-H           CHUCK LEVER - STRAIGHT HOLE CHUCK LEVER
+229 EK           HOLDER ERICKSON TOOL
+2296-31          BUSHING - SMALL; SPEC
+234020-52        Chain: Roller, .1475P x 52 Links
+234020-54        Chain: Roller, .1475P x 54 Links
+234020-56        Chain: Roller, .1475P x 56 Links
+2446-100         LUBE PUMP/MOTOR UNIT
+2446-100-CK      LUBE PUMP/MOTOR UNIT-CONV KIT BASIC PRTS
+2446-100-M    LUBE MOTOR - REPLACEMENT
+2446-100-M1   LUBE MOTOR HI TEMP CAPACITOR
+2446-100-M2   LUBE MOTOR - SERVO MACH
+2446-101      LEVEL SWITCH
+2446-102      PRESSURE SWITCH
+2446-103      CHECK VALVE ASSEM - 1/2"
+2446-105      LUBE LINE INSERT
+2446-119      Bijur Lube Pump Site Glass
+2446-120      Bijur Hex Jamb Nut
+2446-121      Bijur Pressure Gauge (0-100psi)
+2446-13       ELBOW FITTING
+2446-19       OIL TUBING SUPPORT FITTING
+2446-32       COMPRESSION SLEEVE
+2446-33       COMPRESSION NUT FITTING
+2446-34       BUSHING
+2446-35       PLUG
+2446-36       STRAIGHT ADAPTER FITTING
+2446-70       COMPRESSION SLEEVE
+2446-71       LUBE PUMP (V BELT DRIVN)
+2446-72       LUBE RESERVOIR (6 PINT)
+2446-72-SA    LUBE PUMP & RESERVOIR
+2446-74       FILTER DISC - 3-1/4 DIA
+2446-74-K     FILTER KIT FOR MECHANICAL LUBE PUMP
+2446-75-SA    BIJUR FITTING ATTACHMENT-FLOOR STK
+2446-75-SA1   BIJUR FITTING PKG - SINGLE PRESSURE
+2446-76       LUBE PUMP GUN WITH TIP
+2446-76-2     OIL GUN NOZZLE
+2446-80       L/P CONTROL UNIT #3/0
+2446-81       L/P CONTROL UNIT #4/0
+2446-82       L/P CONTROL UNIT #5/0
+2446-83       L/P CONTROL UNIT #00
+2446-84       L/P CONTROL UNIT #1
+2446-85       L/P CONTROL UNIT #2
+2446-86       L/P CONTROL UNIT #3
+2446-87       L/P CONTROL UNIT #4
+2446-88       L/P CONTROL UNIT #0
+2446-89       H/P METER UNIT #0
+2446-89-1     H/P METER UNIT #1
+2446-90       H/P METER UNIT #2
+2446-91-12      12" FLEX LUBE HOSE
+2446-91-7       7" FLEX LUBE HOSE
+2446-92-12      12-WAY JUNCTION SINGLE
+2446-92-12-D    12-WAY JUNCTION DOUBLE
+2446-92-3       3-WAY JUNCTION
+2446-92-4       4-WAY JUNCTION SINGLE
+2446-92-4-S     4-WAY JUNCTION BAR
+2446-92-4-SB    LUBE MANIFOLD BRACKET
+2446-92-4-SSA   4-WAY JUNCTION BAR ASSEM
+2446-92-5       5-WAY JUNCTION SINGLE
+2446-92-6       6-WAY JUNCTION SINGLE
+2446-92-7       7-WAY JUNCTION SINGLE
+2446-92-8       8-WAY JUNCTION SINGLE
+2446-93         FILTER ASSEM W/ ELEMENT
+2446-93-FE      SPARE LUBE FILTER ELEMENT
+2446-94         PRESSURE GAGE (0-60 psi)
+2446-95         PRESS GAGE (0-200 PSI)
+2446-95-1       PRESS GAGE (0-200 PSI)
+2446-96         PRESS GAGE (0-100 PSI)
+2446-96-1       PRESS GAGE (0-100 PSI)
+2446-97         TUBING CLIP SINGLE
+2446-98-LPF     L/P FEED LINE Z/P .046 ID 50' COIL / FT
+2446-98-LPJ     L/P JUNC LINE Z/P .106 ID 12' COIL / FT
+2446-99-HPF     H/P FEED LINE .046 ID; 50' COIL / FT
+2446-99-HPJ     H/P JUNC LINE .106 ID 12' COIL / FT
+2447-1          C.I.REPAIR RINGS, ONE SET (2 full rings)
+2447-1B         1 SET CAST IRON BANDS - STATIONARY HEAD
+2447-1-OS       C.I. REPAIR RINGS - OVERSIZE
+2485-3          FORK CLUTCH
+2485-4          ROLL - SPINDLE STOPPING CLUTCH
+2485-5          ROLL STUD - SPINDLE STOPPING CLUTCH
+2485-6          ROLL SPACER - SPINDLE STOPPING CLUTCH
+2486-1          CLUTCH BODY SCREW
+2486-2          CLUTCH BODY
+2486-2-P        CLUTCH BODY PIN
+2486-2P-1       PIN, MODIFIED
+2486-2-SA       SPINDLE STOPPING CLUTCH UNIT
+2486-4          CLUTCH BODY NUT
+2488-2          THRUST WASHER - SMALL
+2488-3       THRUST WASHER - LARGE
+2489-1       CLUTCH - HP BRAKE STYLE
+2489-R       CLUTCH - REPAIR
+2490-5       Clutch Gear
+2493-1       CLUTCH RING
+2493-2       CLUTCH RING - HP BRAKE STYLE
+2494-1       SPRING - HEAVY DUTY
+2494-2       SPRING, MODIFIED
+2496-3-43    CAM SHAFT WASHER
+2496-40-SA   SPINDLE STOPPING BRAKE
+2496-41      CAM LEVER
+2496-42      BRAKE LEVER
+2496-43      FULCRUM
+2496-44-1    BRAKE SHOE
+2496-44-2    BRAKE SHOE
+2496-45      CAM LEVER LINK
+2496-4-6-1   SPACER, FULCRUM CLUTCH
+2496-48      SUPPORT
+2496-54      SPRING ANCHOR
+2496-57-SA   SPINDLE STOPPING ATT
+2498-4       SPINDLE STOPPING CAM - C/D POS
+2498-6       SPINDLE STOPPING CAM - C POS
+2503-1       BACK REST ROLL PIN
+2503-2       ROLL PIN
+2504-SA      BACK REST HOLDER - RIGHT
+2505-SA      BACK REST HOLDER - LEFT
+2527-10      SELF-OPEN DIE YOKE
+2527-16      YOKE STUD
+2527-16-L    YOKE STUD - LONG
+2527-2       BRACKET SELF-OPENING DIE
+2527-44      SELF OPENING DIE YOKE; SPEC
+2527-5       ROD; STOP COLLAR
+2527-SA      DIE OPEN/CLOSE STUD ASSY NO YOKE
+2700-4-SA    SPECIAL BOX TOOL HOLDER
+2710-2       BACK REST
+2710-SA      DRILL HOLDER w/V-BACK REST
+2714-1       BODY
+2714-11      Drill Holder - QCT
+2714-14      ER25 Drill Holder - QCT
+2714-15          ER25 Collet Nut - QCT
+2714-1-R         BACK REST PLATE
+2714-1R-SA       Drilling & Chamfering Tool Holder
+2714-ER-QCT      QCT ER25 Drill Holder
+2714-QCT         QCT Drill Holder
+2714-QCT-1468    Drill Holder - QCT
+2714-QCT-2093    Drill Holder - QCT
+2714-QCTA-1468   QCT Drill Holder
+2714-QCTA-2093   QCT Drill Holder
+2714-SA          Drill Holder
+2715-14          ER20 Drill Holder - QCT
+2715-15          ER20 Collet Nut - QCT
+2715-19          ER32 Collet Nut - QCT
+2715-20          ER40 Collet Nut - QCT
+2715-ER32-QCT    QCT ER32 Drill Holder
+2715-ER40-QCT    QCT ER40 Drill Holder
+2715-ER-QCT      QCT ER20 Drill Holder
+2716-1           HOLDER
+2716-14          ER16 Drill Holder - QCT
+2716-15          ER16 Collet Nut - QCT
+2716-ER-QCT      QCT ER16 Drill Holder
+2716-SA          Stock Stop & Drill Holder Assembly
+2717-15          Adjustable Drill Holder - Front
+2717-15-S1       ADJ DRILL HOLDER w/MOD FRONT PLATE
+2717-16          Adjustable Drill Holder - Back
+2717-17          CLAMPING STUD
+2717-18          HOLDER SHANK
+2717-18-2        Holder Shank - Oversize (+.002)
+2717-18-QCT      HOLDER SHANK For 2763-10-SA, QCT Tooling
+2717-18-S        HOLDER SHANK - SOLID
+2717-18SPL       Holder Shank "Oversize"
+2717-21-SA       MODIFIED ADJ DRILL HOLDER ASSEM
+2717-31          Adjustable Drill Holder Base/Shank-QCT
+2717-32          Adjustable Drill Holder Base-Plate-QCT
+2717-QCT         Adjustable Drill Holder - QCT
+2717-SA          Adjustable Drill Holder
+2720-1           Body-Centering and Facing Tool
+2720-4           Stock Stop Plate
+2720-SA          Centering & Facing Tool Holder
+2726-11             Cutter Shank
+2726-13             Spring: Compression, .300 OD x .375
+2726-14             Fulcrum Lock Screw
+2726-29-11-1500     CLAMP PLATE PIN, 1-1/2 W TOOL
+2726-29-1-1500      BODY - TOP 1-1/2 W TOOL
+2726-29-12-1500     ROLL PIN
+2726-29-1500-O-SA   SPEC SIZE TOOL HOLDER - O/S-1.500 W TOOL
+2726-29-1500-R-SA   SPEC SIZE TOOL HOLDER -REG- 1.500 W TOOL
+2726-29-2-1500      BODY - BOTTOM 1-1/2 W TOOL
+2726-29-3           CLAMP PLATE; REGULAR
+2726-29-4           CLAMP PLATE - O/S
+2726-29-5           CLAMP SEAT; REGULAR
+2726-29-6           CLAMP SEAT - O/S
+2726-29-7           SWIVEL; REGULAR
+2726-29-8           SWIVEL - O/S
+2726-29-9-1500      CUTTER SHANK 1-1/2 W TOOL
+2726-36-2           SPEC ROLL HOLDER
+2726-36-3           SHOE; SPEC
+2726-36-SA          SPEC SIZE TOOL HOLDER - LG ST
+2726-42-SA          SIZING TOOL HOLDER; SPEC
+2726-44-1           TOOL HOLDER; SPEC
+2726-44-2           ROLL HOLDER; SPEC
+2726-5              Roll Pin
+2726-50             Stud (5/16-18 to 5/16-24)
+2726-51             Adjusting Nut (5/16-32)
+2726-7              SHOE
+2726-9              SPRING PLUNGER
+2726-O-1            Roll Holder
+2726-O-2            Cutter Shank Holder
+2726-O-SA           OVERSIZE SIZING TOOL HOLDER
+2726-R-1            Roll Holder
+2726-R-2            Cutter Shank Holder
+2726-R-3-10         2726-R-3 .625" plate
+2726-R-3-12         2726-R-3 .750" plate
+2726-R-3-14         2726-R-3 .875" plate
+2726-R-3-16         2726-R-3 1.000" plate
+2726-R-3-2          2726-R-3 .125" plate
+2726-R-3-4          2726-R-3 .250" plate
+2726-R-3-5          2726-R-3 .312" plate
+2726-R-3-6    2726-R-3 .375" plate
+2726-R-3-7    2726-R-3 .437" plate
+2726-R-3-8    2726-R-3 .500" plate
+2726-R-4-12   Fulcrum Plate (0.750)
+2726-R-4-16   Fulcrum Plate (1.000)
+2726-R-4-4    Fulcrum Plate (0.250)
+2726-R-4-8    Fulcrum Plate (0.500)
+2726-R-5      FULCRUM
+2726-R-6      Body
+2726-R-7      Plunger Spring
+2726-R-SA     REGULAR SIZING TOOL HOLDER
+2727-1        THREAD ROLL HOLDER
+2727-2        THREAD ROLL HOLDER COVER
+2727-4        ROLL PIN
+2727-SA       HOLDER, THREAD ROLL TOOL; SPEC
+2729-1        Knurl Holder
+2729-15       STRAIGHTENING ROLL
+2729-1-SP     Knurl Holder - Special
+2729-25       Carbide Roll Pin
+2729-SA       Knurl Holder, Bump .250 W. Knurl
+2730-1        Clamp Plate
+2730-2        Top-Knurl Arm
+2730-23-1     Top-Knurl Arm
+2730-23-2     Bottom-Knurl Arm
+2730-23-3     SPACER
+2730-23-5     Carbide Roll Pin
+2730-23-SA    Knurl Tool Holder - Wide Oversize
+2730-3        Bottom-Knurl Arm
+2730-4        KNURL PIN
+2730-5        Carbide Roll Pin
+2730-6        KNURL ARM BUSHING
+2730-7        ROCKER
+2730-8        ADJUSTING SCREW NUT
+2730-9        SPRING PLUNGER
+2730-SA       Knurl Tool Holder - Double
+2736-1        CUTTER STUD
+2736-2        CLAMP SHOE
+2736-SA       POINT TOOL W/ROLLER BACK REST
+2737-1        CUTTER STUD; SPEC
+2737-2         BACK REST
+2737-4         CLAMP SHOE
+2737-SA        POINT TOOL W/V-BACK REST
+2738-1         TOOL POST
+2738-1-SA      FRONT TOOL POST - STRAIGHT TOOL
+2738-2         ADJUSTING WEDGE
+2738-3         ADJUSTING SCREW
+2744-1-SA      REAR TOOL POST - RECT TOOL
+2747-10        SPINDLE HEAD
+2747-10-3C     SPRING
+2747-116-001   SPINDLE HEAD
+2747-116-002   SHANK
+2747-116-003   SPRING
+2747-116-SA    Tap Holder
+2747-17-1      TAPPING SPINDLE NUT #1-E
+2747-17-5      SPRING REPLACEMENT
+2747-17-SA     TAP HOLDER
+2750-10-SA     BOX TOOL
+2763-10-2-M    Interim Stock Stop Plate for 2720 & 2763
+2763-10-SA     Adjustable Drill & Facing Tool Holder
+2763-10-SA1    ADJ DR FACE STK STOP/CUCCHI LD
+2768-1         Bottom Plate
+2768-2         Top Plate
+2768-SA        Rectangular Cut-Off Holder
+2768T-1        Bottom Plate - "T" Blade Style
+2768T-2        Top Plate - "T" Blade Style
+2768-T-SA      Rectangular Cut-Off Holder for T-Blades
+2784-10        Roll Arm Adjusting Screw (24TPI)
+2784-10-F      Roll Arm Adjusting Screw (32TPI)
+2784-4         Roll Arm (Large)
+2784-4-SA      ARM - .406 D ROLL (SET OF 2)
+2784-5         Roll Arm (Small)
+2784-5-SA      ARM - .500 D ROLL (SET OF 2)
+2784-9         ROLL ARM BOLT
+2785-1         BOX TOOL BODY
+2785-1-DAV     BOX TOOL BODY (5/16-32)
+2785-1-SA      Box Tool Assembly
+2785-2         Slide Block
+2785-2P        STOCK STOP PLATE
+2785-3       Slide Adjusting Screw
+2785-31-1    SLIDE BLOCK
+2785-31-2    STOCK STOP PLATE; SPEC
+2785-31-3    TOOL ADJUST SCREW
+2785-31-4    ROLL SUPPORT BLOCK
+2785-31-5    ADJUSTING SCREW - ROLL BLOCK
+2785-31-6    FILL PIECE
+2785-31-7    SPECIAL ROLL PIN
+2785-4       CLAMPING BOLT
+2785-6       FILL PIECE
+2785-8       SHOE (2 PER UNIT)
+2791-1       LETTER HOLDER
+2791-2       PIN
+2791-3       SPRING
+2791-4       PIN
+2791-7       SLEEVE SPRING
+2791-SA      LETTER ROLL HOLDER
+2791-SA-SP   Letter Roll Holder - Special
+2794-2       GAUGE BODY - LONG
+2794-2-SA    SETTING BLOCK GAGE ASSEM
+2800-1       BODY FOR BOX TOOL
+2800-SA      TURN HOLDER W/BACK REST
+2801-11      SPRING PLUNGER
+2801-2       PUSHER SEAT
+2801-3       RECESSING TOOL PUSHER
+2801-5       SHANK
+2801-5-SA    RECESS TOOL HOLDER BODY ASSEM, NO PUSHER
+2801-6       RECESS TOOL ARM (SWING ARM)
+2801-7       STUD
+2801-9       TOOL CLAMP BUSHING - SPECIAL
+2801-SA      RECESS TOOL HOLDER ASSY
+2810-1       STOCK STOP HOLDER
+2810-2       STOCK STOP PLATE
+2810-22-SA   SPEC STOCK STOP HOLDER
+2810-4       HOLDER; SPEC STOCK STOP
+2810-SA      Stock Stop Assembly
+2816-12      DRIVING PIN-O/S WRENCH
+2816-3       KNURLED COLLAR
+2816-41      BODY, WRENCH
+2816-41-SA       CHUCK WRENCH - REGULAR
+2816-42          CHUCK WRENCH KEY
+2816-43          PUSHER COLLAR
+2816-44          WEDGE PIN
+2816-45          WRENCH BODY
+2816-45-SA       CHUCK WRENCH - O/S
+2816-45-SA-CBL   CHUCK WRENCH ASSEM, OS; SPEC
+2816-5           CHUCK WRENCH DRIVING PIN
+2816-9           CHUCK WRENCH SPRING
+2844-10          SPINDLE CLAMP RING; SPEC
+2844-7           STUD WRENCH
+2844-9           SPINDLE LOCATING WRENCH
+2860-5-SA        STOCK STOP CROSS SLIDE
+2861-2           STOCK STOP PLATE
+2861-3           CLAMP; SPEC
+2861-SA          BOX TOOL HOLDER ASSEMBLY; SPEC
+2862-10          BODY
+2862-10-SA       Adjustable Drill Holder
+2862-11          Adjustable Drill Holder
+2862-12          TOOL CLAMP
+2862-13          Tool Clamp Nut
+2903-22          THRD ROLL HOLDER- UPPER
+2903-23          THRD ROLL HOLDER- LOWER
+2903-24          BUSHING
+2903-25          GEAR - LARGE - 48 TEETH
+2903-26          GEAR - 22T
+2903-27          LARGE SPACER
+2903-28          SMALL SPACER
+2903-29          THREAD ROLL STUD
+2903-30          FULCRUM PIN
+2903-31          ROCKER
+2903-32          SPRING
+2903-34          BEARING RETAINER PLATE
+2903-36          THREADING TOOL COVER-SPEC
+2903-38          ROLL STUD NUT
+2903-42          FULCRUM
+2903-43          THREAD ROLL STUDS
+2903-44          BUSHING
+2903-45          BLOCK
+2903-68        GEAR - SHORT
+2903-69        LONG FULCRUM
+2903-72        WASHER
+2904-10        STOCK STOP BODY ONLY
+2904-10-L-SA   SPEC STOCK STOP HOLDER-EXT BED
+2904-10-SA     STOCK STOP ASSY
+2904-11        SHANK
+2904-12        PLATE
+2910-43-SA     SPECIAL THREAD ROLL HOLDER
+2910-5         THREAD ROLL HOLDER
+2910-50-1-SA   SPEC 5TH POS STAMP HOLDER
+2910-55-SA     SPEC STAMP ROLL HOLDER ASSEM
+2910-5-P       ROLL PIN
+2910-5-SA      SPECIAL THREAD ROLL HOLDER
+2910-6         BACK PLATE
+2955-6-SA      SPEC FLOATING HOLDER
+2955-7         SHANK
+2961-7         ROLL PIN; SPEC
+2994-1         STOP PLATE
+2994-2         FRONT TOOL ARM PLATE
+2994-SA        DEAD STOP, 5TH POS
+300 SERIES     300 SERIES COLLET
+3005-6         ADJ SCREW, WEDGE
+301-1-R        ERICKSON TOOL HOLDER
+301-1R-LN      ERICKSON LOCKNUT
+301-1-R-NP     ERICKSON NOSE PIECE HOLDER
+3040-1         HOLDER; SPEC CIRC CUTOFF TOOL
+3040-2         TOOL CLAMP
+3040-3         TOOL CLAMP NUT
+3040-4         BLOCK; SPEC TOOL ARM
+3040-SA        HOLDER; SPEC CIRCULAR TOOL
+3042-3         PIN; THREAD ROLL
+3056-16        KNURL HOLDER
+3060-1         1st Pos. Dovetail Tool holder Body 10 deg
+3060-10        10 Deg - Dovetail Tool Holder Body
+3060-10-QCT    1st Pos Dovetail Tool Holder 10 Deg QCT
+3060-10-SA     1st Position Dovetail Tool Holder 10 Deg
+3060-2         Rising Block
+3060-3         Clamp
+3060-32       Form Tool Base Block (QCT) - 1st Pos
+3060-33       Dovetail Tool Block 5 Deg (QCT)
+3060-34       Dovetail Tool Block 10 Deg (QCT)
+3060-41       Locking Gib
+3060-43       Taper Adjustment Screw
+3060-44       Bolt: Hex, 1/4-28 x 1.75
+3060-45       Screw: LHCS, 1/4-28 x .750
+3060-46       Locking Gib
+3060-5        1st Pos Dovetail Tool holder Body 5 deg
+3060-5-QCT    1st Pos Dovetail Tool Holder 5 Deg QCT
+3060-5-SA     1st Position Dovetail Tool Holder 5 Deg
+3060-6        RISING BLOCK
+3060-7        Taper Adjustment Screw
+3060-8        Clamp (Straight)
+3060-SA       1st Position Dovetail Tool Holder 10 deg
+3089-1-SA     ADJ BROACH HOLDER
+3089-2-SA     SPEC ADJ BROACH HOLDER COMP
+3092-10       BODY - 10 DEGREE
+3092-10-QCT   2nd Pos Dovetail Tool Holder 10 Deg QCT
+3092-10-SA    DOVETAIL FORM TOOL HOLDER 10DG
+3092-34       QCT 2nd Pos Dovetail Tool Block (10 Deg)
+3092-35       Tool Stop Plate (5 Deg)
+3092-37       Tool Stop Plate (10 Deg)
+3092-5        2nd Pos. Dovetail Tool holder Body 5 deg
+3092-5-QCT    2nd Pos Dovetail Tool Holder 5 Deg QCT
+3092-5-SA     2nd Pos Dovetail Tool Holder - 5 Deg
+3092-9-5M     RISING BLOCK
+3093-3        ECCENTRIC PIN
+3096-1        Housing - Self Centering Tool Holder
+3096-2        Body - Self Centering Tool Holder
+3096-3        Pin - Self Centering Tool Holder
+3096-4        Spring: Compression, .181 Dia x .315 lg
+3096-5        Spring: Compression, .250 Dia x .380
+3096-SA       Self Centering Tool Holder
+309-NP        ERICKSON NSPCE FOR 309 HOLDER
+3103-4        PLATE
+3103-SA       HOLDER; SPEC BOX TOOL (BEARING)
+3119-SA       TOOL SPINDLE EXTENSION
+3154-10       T-BOLT
+3154-11      KEY
+3154-12      SPRING C0300-045-1000M COMPRESSION SP
+3154-13      HEX NUT
+3154-14      ADJUSTING SCREW
+3154-15      DOG SCREW
+3154-16      PLUG
+3154-17      ROLL PIN
+3154-18      ADAPTER BLOCK
+3154-18-SA   MOUNTING BLOCK; 3RD & 4TH POS SLIDE
+3154-4       TOOL CLAMP
+3154-5       TOOL CLAMP
+3154-6       Roll Block
+3154-6-2-1   CENTER ROLL BLOCK - MODIFIED
+3154-7       CLAMPING STUD
+3154-8       ANGLE BLOCK
+3154-8-SA    MOUNTING BLOCK; 2ND OR 3RD POS
+3154-9       ADJUSTING SCREW
+3164-10-SA   TURNING HOLDER
+3264-1       SKIVE TOOL BODY
+3264-2       DOVETAIL MOUNT
+3264-20-2    SKIVE TOOL DOVETAIL MOUNT
+3264-20-3    ADJ SCREW
+3264-20-4    ADJUSTING PLUG
+3264-20-5    SPRING
+3264-20-6    TOOL CLAMP
+3264-20-7    BRASS GUIDE BUSHING
+3264-20-SA   SKIVE TOOL HOLDER
+3264-3       ANGLE BLOCK; SPEC
+3264-3-SA    MOUNTING BLOCK-1ST POS; SPEC
+3264-6       ADJ SCREW SLEEVE
+3289-1-SA    SPEC RECESS TOOL HOLDER
+329 EK       ERICKSON TOOL HOLDER
+335-1        BOX FRONT-SPEC
+335-25       SPINDLE FRONT BOX; SPEC
+335-32       EXT FRONT BOX; REV SPINDLE
+335-34       SPINDLE FRONT BOX ECCEN; SPEC
+335-O.S.     FRONT BOX - OLD STYLE
+335-SBA      FRONT BOX PICK OFF SPINDLE (BRZ)
+335-U        QUICK CHANGE OUTER SLEEVE, TOOL SPINDLES
+335-UB-1125     UNIV FRONT BRG, 1.125 SPIN
+335-UB-1375     UNIV FRONT BRG, STD SPIN
+335-UB-1656     UNIV FRONT BRG, O/S SPIN
+335-u-sa        QUICK CHANGE T/S FRONT BRG KIT
+335-U-SA-1125   UNIV FRONT BRG SLEEVE with 1.125 Brg
+335-U-SA-1375   UNIV FRONT BRG SLEEVE with 1.375 Brg
+335-U-SA-1656   UNIV FRONT BRG SLEEVE with 1.656 Brg
+337-8           SPECIAL FRONT BOX
+337-8-4         EXT FRONT BOX
+338 O.S.        REAR BOX - O/S
+338-9           BOX, REAR MODIFIED; SPEC
+339-13          BOX, MODIFIED FRONT
+339-14          FRONT BOX - CHUCKER
+339-8           BOX, SPEC EXTENDED FRONT
+34-27-6         LIMIT SWITCH, MINIATURE
+34-29-3         FUSE, 30A, CLASS FRS
+34-3-006        PB, CNT, 1NC W/BASE, ZB2
+34-39-15        CABLE, PLUG FOR DECLUTCH/BRAKE
+34-39-4         LUBE MOTOR CABLE - POWER
+34-39-5         LUBE MOTOR CABLE - LIMIT
+34-9            MOTOR 230/460V,10HP,1720 RPM
+368-1           BUSHING - SMALL
+368-2           BUSHING - LARGE
+369-1           FEED TUBE WASHER - O/S
+369-3           WASHER
+369-4           WASHER
+369-5           WASHER
+3L250           V-BELT
+446-1           FEED SLIDE, BALL BRG STYLE
+446-10          BEARING SLEEVE
+446-10-SA       BALL BEARING FEED TUBE ASSY
+446-7           FEED SLIDE - BEARING STYLE
+446-7-1-SA      OS CONVRSN KIT (no feed tube & hardware)
+446-7-2-SA      OS BAL BRG FD TUB ASSE (no brz slide)
+446-7-SA        OS BAL BRG FD TUB ASSE (complete)
+446-8           FEED TUBE SLEEVE - OUTER
+446-8-1         BALL BEARING FEED TUBE SPACER
+446-8-2         BALL BEARING FEED TUBE WASHER
+459-HS          TOOL ARM SCREW - HEX
+459-SA         Front Tool Arm Assembly
+470-11-SA      STOP COLLAR - 1ST POS
+470-12         SPRING
+470-13-SA      TOOL SPINDLE DEAD STOP
+470-5          SPRING
+470-7          LATCH PIN
+48-F           UNION - 3/8 X 1/4
+49-F           ELBOW - 3/8 X 1/4
+4TB46          4.6 DRIVE PULLEY
+4TB60          6.0 DRIVE PULLEY
+4TB70          7.0 DRIVE PULLEY
+4TB74          7.4 DRIVE PULLEY
+4TB86          8.6 DRIVE PULLEY
+5011-4         CAM SHAFT SUPPORT CAP - CENTER
+5011-5-SA      REAR WORM SHAFT BEARING
+5011-6         CAM SHAFT SUPPORT CAP - LEFT
+5011-7         CAM SHAFT SUPPORT CAP - RIGHT
+5015-7         FEED SLIDE GUIDE PLATE - LEFT CHECK
+5015-8         FEED SLIDE GUIDE PLATE - RIGHT
+5015-SA        FEED SLIDE GUIDE ROLLER ASSY
+5017-1         CHUCK OPEN LEVER W/KEY ASSY
+5017-1-K       LATCH KEY
+5017-1-SA      CHUCK OPENING LEVER ASSEMBLY
+5020-10-1-SA   ASSY - CYLINDER BRACKET
+5020-2         CHUCK SLIDE ROLLER OPENING GUIDE
+5020-20-SA     ASSY - PNEUMATIC DE-LATCH - MB
+5020-2-SA      CHUCK SLIDE ROLLER OPENING GUIDE
+5069-1         START CLUTCH BUSHING
+5070-7         BRAKE BUSHING - 4TH POS
+5072-30        ECCENTRIC ROD
+5072-32        SPLIT SLEEVE
+5072-33        COLLAR
+5072-34        TUBE CAP
+5072-8         THRUST NUT
+5072-9         THRUST COLLAR
+5080-10        HI-SPEED CLUTCH BUSHING
+5080-100       RISING BLOCK: FRONT TOOL POST
+5080-101       RISING BLOCK: REAR TOOL POST
+5080-101-1     BLOCK RR TOOL POST-SPEC RISING
+5080-102-3       REAR CROSS SLIDE ROD
+5080-102-3-1     REAR CROSS SLIDE ROD
+5080-102-3G      GUARD FOR 5080-102-3
+5080-103         REAR CROSS SLIDE PIN
+5080-105         DRIVING CLUTCH WASHER
+5080-106         DRIVING CLUTCH BKT/ARM BUSHING
+5080-108         BUSHING
+5080-110-1       DRIVING GEAR BUSHING
+5080-1-108       3RD Position Swing Arm for 108201 Block
+5080-111         IDLER GEAR STUD SPACER-SMALL
+5080-1-111       3RD Position Swing Arm for 111202 Block
+5080-113         IDLER GEAR STUD
+5080-114-1       CLUTCH ROLL
+5080-114-5       CLUTCH ROLL - O/S
+5080-115         CHANGE GEAR SPACER
+5080-117         HI-SPEED CLUTCH LEVER PIN
+5080-119-1       WORM SHAFT GEAR SPACER
+5080-121-1       WORM SHAFT BUSHING
+5080-122         IDLER SHAFT
+5080-122-L       IDLER SHAFT - LONG
+5080-125-1       END WORM SPACER - LONG
+5080-126         IDLER SHAFT DRIVE GEAR 60T
+5080-126-15-SA   DRIVE GEAR ASSY
+5080-126-18      BUSHING
+5080-126-19      PIN SHEAR
+5080-127         IDLER SHAFT DRIVE GEAR 32T
+5080-128         IDLER GEAR - UPPER 30/60T
+5080-129         IDLER GEAR - LOWER 24/72T
+5080-12-RB-1     BUSHING
+5080-12-RB-1-1   BUSHING
+5080-130         ROLL CLUTCH SLEEVE
+5080-131-1       CLUTCH BODY GEAR 80T
+5080-131-2       WEAR PLATE FOR 5080-131-3 (Single Plate)
+5080-131-3       CLUTCH BODY - WITH WEAR PLATES
+5080-131-3-SA    CLUTCH BODY- WEAR PLATE STYLE - COMPLETE
+5080-131-6       ROLLER CAGE
+5080-131-7       SPRING ROLLER GEAR
+5080-131-RK      ROLL-AWAY CLUTCH REPAIR KIT
+5080-134         CAM LEVER SHAFT - 3RD/5TH POS
+5080-134-1        CAM LEVER SHAFT 4.625 O.A.L.
+5080-134-10       SHAFT, CAM LEVER 2.593 O.A.L.
+5080-135          CAM LEVER SHAFT 2.218 O.A.L.
+5080-136-2        TIMING GEAR 24T
+5080-137-SA       CHANGE GEAR BOX
+5080-138          CHANGE GEAR BOX COVER
+5080-138-3        CHANGE GEAR BOX COVER - SHORT
+5080-139-1-A      REAR WORM DRIVE SHAFT - 2PC - HEAD
+5080-139-1-B      REAR WORM DRIVE SHAFT - 2PC - TAIL
+5080-139-1-B-L    REAR WORM DRV SHAFT EXT BED - 2PC - TAIL
+5080-139-1-C      SPLIT COUPLING - 2PC REAR WORM DRI SHFT
+5080-139-1-L-SA   REAR WORM DRV SHAFT EXT BED - 2PC ASMBLY
+5080-139-1-SA     REAR WORM DRV SHAFT REG BED - 2PC ASMBLY
+5080-139-2        REAR WORM DRIVE SHAFT - SHORT
+5080-13-G         REVOLVING HEAD COVER - FRONT
+5080-13-P         TOOL ARM THRUST PLUG
+5080-13-R-P       BRONZE REPAIR PIN
+5080-140-2        END WORM DRIVE SHAFT - SHORT
+5080-140-3        END WORM DRIVE SHAFT SLEEVE
+5080-141          STARTING CLUTCH SHAFT
+5080-141-12       STARTING CLUTCH SHAFT-EXT BED
+5080-142          END WORM DRIVE SHAFT NUT
+5080-146          CAM LEVER HANDLE
+5080-146-2        CAM LEVER HANDLE
+5080-146-VG       CAM LEVER HANDLE COVER
+5080-162-10       WORM WHEEL SPACER
+5080-165          CAM LEVER BRACKET BOLT
+5080-166-2        CHUCK/FEED CAM ROLL PIN NUT-LH
+5080-166-3        CHUCK / FEED CAM ROLL PIN- LEFT HAND
+5080-166-3-R032   CHUCK/ FEED CAM ROLL PIN - LH (+.032)
+5080-166-3-R063   CHUCK/ FEED CAM ROLL PIN - LH (+.063)
+5080-166-3-R125   CHUCK/ FEED CAM ROLL PIN - LH (+.125)
+5080-167          DRIVING CLUTCH SLEEVE
+5080-168          QUICK INDEX GEAR NUT - RH
+5080-182          Link End
+5080-183-1        HAND WHEEL SHAFT
+5080-183-1N       HAND WHEEL SHAFT NUT
+5080-183-C        HAND WHEEL SHAFT COLLAR
+5080-184          HS CLUTCH FORK LEVER STUD
+5080-184-1        HS CLUTCH STUD NUT
+5080-185          HS CLUTCH FORK LEVER C-WASHER
+5080-186          HS CLUTCH FORK LEVER SLEEVE
+5080-187          BRAKE SHOE
+5080-187-12       BRAKE SHOE (3.747 Dia)
+5080-187-12-1     HEX HEAD CAP SCREW
+5080-187-12-SA    BRAKE ASSY - OLD STYLE
+5080-187-13       BRAKE DRUM
+5080-187-47       BRAKE DRUM
+5080-187-53       BRAKE CLEVIS - MALE BRAKE CLEVIS
+5080-187-54       BRAKE LEVER
+5080-187-57       BRAKE SHOE (4.060 Dia)
+5080-187-57-SA    BRAKE ASSY - NEW STYLE
+5080-187-58       REAR WORM WHEEL SHAFT BRAKE ROLL SCREW
+5080-187-59       SPRING WASHER
+5080-187-S        BRAKE SPLIT SHOE
+5080-187-SA       HS CLUTCH BRAKE
+5080-187-S-SA     HS SPLIT BRAKE ASSY
+5080-187-S-SAC    HS SPLIT BRAKE ASSY COMPLETE
+5080-188          SPRING END SLEEVE
+5080-188-1        SPRING END SLEEVE
+5080-189          SPRING BRAKE SHOE
+5080-192          CHANGE GEAR ARM CLAMP STUD
+5080-194          GEAR GUARD - REAR
+5080-196          LOCATING LEVER ECC BUSHING
+5080-196-RM       BUSHING ECCENTRIC
+5080-1-SA         HS CLUTCH BRACKET
+5080-201          CAM LEVER SUPPORT BRACKET
+5080-20-10        WORM WHEEL - REAR
+5080-202-1        CAM LEVER STOP
+5080-203-1        CAM LEVER STOP SPRING HOLDER
+5080-207          SPRING
+5080-209-1        WORM WHEEL BUSHING - REAR
+5080-2103         INNER SPINDLE - O/S - 2-SLOT
+5080-2103-13      SPEC 3-SLOT INNER SPIN AIR FEED
+5080-2103-16      SPECIAL INNER SPINDLE - O/S
+5080-2103-8       SPEC 2-SLOT INNER SPIN AIR FEED
+5080-2103-9       Inner Spindle-O/S-3 Slot
+5080-2103-9-CBL   INNER SPIN O/S 3-SLOT - NO ID KEYWAY
+5080-2103-K       INNER SPINDLE KEY
+5080-2105         FEED TUBE - O/S
+5080-2105-1       FEED TUBE - O/S - REG FINGER
+5080-2105-1-1     BALL BRG FEED TUBE - O/S
+5080-2105-1-1SA   BALL BRG FEED TUBE ASSY - O/S
+5080-2105-12      FEED TUBE, O/S BALL BRG STYLE
+5080-2105-13      FEED TUBE, O/S BALL BRG STYLE
+5080-2105-1-SA    BALL BRG FEED TUBE ASSY - REG
+5080-2105-8       FEED TUBE-EXT FEED W/HD KEY FOR O/S FF.
+5080-2105-K       KEY, FEED TUBE
+5080-2105-SA      FEED TUBE ASSY - O/S
+5080-213          J-40 PIN & KEY PULLER
+5080-215          CAM LEVER BLOCK STUD
+5080-216          CLUTCH BODY DISC - SMALL
+5080-216-HD       H.S. CLUTCH PAD KIT
+5080-217          RETAINER
+5080-218          SPACER
+5080-2187         FEED TUBE OUTER BEARING - O/S
+5080-219          WORM SPACER
+5080-2-1-G        GUARD
+5080-2-1-SA       CHUCK/FEED CAM SUPPORT BRACKET
+5080-22-10        TOOL SPINDLE CAM SHAFT
+5080-22-10-K      TOOL SPINDLE CAM SHAFT KEY
+5080-22-10-K1     KEY - TOOL SPINDLE CAM SHAFT
+5080-22-11        TOOL SPINDLE CAM SHAFT
+5080-2217         Chuck Lever Extension
+5080-2217-6       Chuck Lever Extension-X
+5080-222          WASHER
+5080-2220         INNER SPINDLE - REG - 2 SLOT
+5080-2220-4       INNER SPINDLE - REG - 3 SLOT
+5080-2221         THRUST NUT INNER SPINDLE
+5080-223          SPACER
+5080-226-10       THREADING BRACKET CAP
+5080-226-108      THREAD SHAFT - EXT BED
+5080-226-11       FULCRUM - RIGHT
+5080-226-11-1     FULCRUM - LEFT
+5080-226-12       FULCRUM
+5080-226-13       THREAD GEAR - SMALL 21T
+5080-226-13-1     THREAD GEAR - 14T (4:1)
+5080-226-14       THREAD GEAR - LARGE 42T
+5080-226-15       LONG THREAD SHAFT BUSHING
+5080-226-16-3     GEAR - NYLON INTERM GEAR ONLY 35T (4:1)
+5080-226-16-3SA   INTERM GEAR ASSY 35T (4:1)
+5080-226-18       THREAD GEAR - SMALL 28T
+5080-226-22       THRD GEAR - LARGE 40T GEAR -NYLON
+5080-226-23       INTERM GEAR SHAFT - SHORT
+5080-226-24       INTERM GEAR SHAFT
+5080-226-26       THREAD SHAFT BUSHING - SHORT
+5080-226-27       SHAFT BUSHING
+5080-226-28       SHAFT BUSHING
+5080-226-29-1     INTERM STEM ARM BUSHING
+5080-226-32       THREAD CLUTCH GEAR 28T
+5080-226-35       THREAD CLUTCH COLLAR
+5080-226-36-1     Threading Attachment Centering Bushing
+5080-226-39       SHIFTING SLEEVE SHOE
+5080-226-3-BSA    THREADING BRACKET W/ BEARINGS
+5080-226-4        THREAD BRACKET COVER
+5080-226-40       SHIFTING SLEEVE NUT
+5080-226-41-2     CLUTCH BODY - THREADING CLUTCH
+5080-226-42-1     THREADING CLUTCH SHAFT
+5080-226-42-P     OIL PLUG
+5080-226-43       THREADING CLUTCH GEAR 16T
+5080-226-44       BALL BEARING SPACER - SHORT
+5080-226-46       BALL BEARING RETAINER
+5080-226-47       BALL BEARING RETAINER NUT
+5080-226-49       THREADING SHAFT
+5080-226-49-8     COLLAR
+5080-226-50       THREAD CLUTCH CAM LEVER PIN
+5080-226-51       CONNECTING LINK - SHORT
+5080-226-5-1      INTERM STEM ARM GEAR
+5080-226-52       CONNECTING LINK - LONG
+5080-226-5-2      STEM COLLAR
+5080-226-53       THREADING SPINDLE GEAR 16T
+5080-226-53-6     30T 10P SUPPORT SPINDLE GEAR
+5080-226-5-3SA    INTERM STEM ARM - REVERSE GEAR
+5080-226-55       THREAD SPINDLE REAR BOX
+5080-226-5-5      STEM COLLAR
+5080-226-55-A     REAR BOX
+5080-226-6      THREAD CLUTCH CAM LEVER
+5080-226-61     THREAD CLUTCH ADJ NUT SCREW
+5080-226-62     THREAD BRACKET GUARD
+5080-226-7      THREAD CLUTCH FORK - LEFT
+5080-226-73     TOOL SPINDLE REAR BOX COLLAR
+5080-226-77-1   THREAD GEAR LOCK
+5080-226-78     THREAD CLUTCH GEAR RING
+5080-226-78-1   RETAINING RING VH-287
+5080-226-8      THREAD CLUTCH FORK - RIGHT
+5080-226-82     THREAD SPINDLE BACK STOP
+5080-227-4      DRIVING CLUTCH GEAR HUB
+5080-227-4-SA   DRIVING CLUTCH GEAR ASSY
+5080-227-5      DRIVING CLUTCH RING GEAR
+5080-228-1      DRV PULLEY PINION 26T 1.375 OD
+5080-228-5      DRV PULLEY PINION 26T 1.625 OD
+5080-229        ANCHOR BOLT
+5080-23-2       TOOL SPINDLE CAM CARRIER-REAR SPINDLE
+5080-23-2-K     CAM CARRIER KEY - OLD STYLE KEY
+5080-23-2-SA    ASSY; CAM SHAFT, TOOL SPINDLE
+5080-23-5       CAM CARRIER KEY - NEW STYLE KEY
+5080-239        WEDGE PIN THREAD GEAR
+5080-24         CAM SPACER 1-3/8
+5080-24-11      CAM SPACER 7/16
+5080-24-14      CAM SPACER 5/16
+5080-24-15      CAM SPACER 13/32
+5080-24-16      CAM SPACER 23/32
+5080-24-17      SPACER CAM 1/4
+5080-24-19      CAM SPACER 15/16
+5080-24-20      CAM SPACER 9/16
+5080-24-21      SPACER CAM 11/16
+5080-24-4       CAM SPACER 1/2
+5080-246        STUD
+5080-247        BUSHING
+5080-24-7       SPACER CAM 21/32
+5080-248        SLEEVE
+5080-248-N      GENEVA STUD NUT
+5080-24-9       CAM SPACER 3/8
+5080-249-1      STARTING FORK SHAFT
+5080-250-2      CHUCK & FEED SLIDE GUIDE
+5080-251-2        OUTER SUPPORT - EXT BED
+5080-251-3        OUTER SUPPORT
+5080-25-2-K       CAM SHAFT KEY
+5080-254          HOUSING BRACKET
+5080-255-2        REV HEAD THRUST RING HOUSING
+5080-25-8         EXTENSION
+5080-26-3         CAM CARRIER NUT
+5080-267-3        OUTER SUPPORT SLIDE ROD
+5080-267-6        OUTER SUPPORT SLIDE ROD - EXT BED
+5080-269-1        CHUCK & FEED CAM BRACKET SCREW
+5080-27           CAM SHAFT BOLT
+5080-271          CROSS SLIDE CAM LEVER
+5080-272          CROSS SLIDE CAM LEVER BRACKET
+5080-272-5        CROSS SLIDE BRACKET BUSHING
+5080-272-L-SA     4TH POS CROSS WKG BRKT ASSEM EXT BED
+5080-272-SA       4TH POS CROSS WKG BRKT ASSEM REG BED
+5080-272-WS-SA    4TH POS CROSS WKG BRKT ASSEM REG BED W/S
+5080-272-WT-SA    C/S BRKT ASSEM REG BED 134-SA-4
+5080-274          CROSS SLIDE LEVER
+5080-276-1        CROSS SLIDE CONNECTING ROD
+5080-276-1-L      CONNECTING ROD - EXT BED
+5080-276-2        CONNECTING ROD FOR 1439-SA
+5080-277          SHAFT BRACKET
+5080-277-6        SHAFT
+5080-281          CROSS SLIDE - 5TH POS
+5080-281-16-SA    SLIDE & BASE ASSY
+5080-281-18       STOP BLOCK
+5080-281-18-1     BLOCK STOP
+5080-281-18-2     STOP BLOCK
+5080-281-27       BRACKET
+5080-281-27-SA    CROSS SLIDE BRACKET - 4TH POS
+5080-281-30       ADJUSTING BLOCK
+5080-281-30-3SA   DOVETAIL ADAPTER BLOCK ASSY
+5080-281-31       GUIDE PLATE
+5080-281-32       ADJUSTING SCREW
+5080-281-33       DOG SCREW
+5080-281-34       SPRING PIN
+5080-281-7        SLIDE CROSS
+5080-281-GS       SCREW
+5080-281-S&B     SLIDE & BASE
+5080-287-1       ROD, SLIDE (10'FOR 12'STK)
+5080-287-1-SA    SLIDE ROD ASSEM
+5080-292-1       CHUCK ROLL LEVER THROWOUT
+5080-292-3       CHUCK ROLL LEVER THROWOUT
+5080-292-3-1     CHUCK ROLL LEVER THROWOUT SPEC
+5080-292-4       CHUCK ROLL LEVER THROWOUT
+5080-292-6       CHUCK ROLL LEVER THROWOUT
+5080-294-1       SPRING 11-1/2 LONG
+5080-294-100     SPRING- CAM LEVER
+5080-294-2       SPRING 14-1/2 LONG
+5080-294-3       SPRING 11-1/2 LONG
+5080-294-4       SPRING 7-1/2 LONG
+5080-294-5       SPRING 9-1/2 LONG
+5080-294-6       SPRING 10-1/2 LONG
+5080-294-7       SPRING 6-1/2 LONG
+5080-294-8       SPRING 8-1/2 LONG
+5080-294-9       SPRING 6-1/2 LONG
+5080-303         CLUTCH BODY THRUST WASHER
+5080-328         REV HEAD OUTER SUPPORT BRACKET
+5080-329         CONVEYOR CHUTE
+5080-329-1       CONVEYOR CHUTE STRAINER
+5080-329-15      CONVEYOR LEVER BRACKET
+5080-329-16      CONVEYOR LEVER
+5080-329-18-A    LEVER PIN
+5080-329-2       CONVEYOR END SCREEN
+5080-329-50-SA   DOUBLE ACTION CHIP CONVEYOR FOR BAR
+5080-329-51      HOUSING RATCHET
+5080-329-52      CHIP CONVEYOR HOUSING
+5080-329-53      CHIP CONVEYOR BEARING
+5080-329-54      CHIP CONVEYOR LEVER ASSY
+5080-329-55      LEVER
+5080-329-65      BEARING
+5080-329-65-SA   CONTINUOUS ACTION CHIP CONVEYOR
+5080-329-68      SLEEVE
+5080-329-69      CRANK PLATE
+5080-329-70      CONNECTING ROD
+5080-329-72      SPACER
+5080-329-74      GUARD PLATE
+5080-330-2-A    CONNECTING ROD
+5080-330-3      CONNECTING ROD SWIVEL
+5080-330-3-A    CONNECTING ROD SWIVEL-UPPER
+5080-330-5      SPRING 1/2" - O/S
+5080-330-5-1    SPRING
+5080-330-6      CONNECTING ROD COLLAR
+5080-330-8      HOUSING RATCHET
+5080-333-1      CAM CARRIER BRKT BUSHING-LONG
+5080-336        CHIP CONVEYOR RATCHET
+5080-337        PAWL RATCHET
+5080-338        PAWL RATCHET SPRING
+5080-340-4      SPIRAL CONVEYOR SHAFT
+5080-340-5      CONVEYOR SHAFT COLLAR
+5080-34-1       LOCATING LEVER
+5080-34-1-SA    LOCATING LEVER ASSEMBLY KIT
+5080-342-2-SA   SPIRAL CONVEYOR W/SHAFT
+5080-345-SA     SUPPORT BRACKET W/BUSHING
+5080-346        CAM SHAFT OUTER BUSHING
+5080-348        BUSHING FULCRUM
+5080-351        RETAINER
+5080-35-1       CAM LEVER - LOCATING
+5080-35-1-S     CAM LEVER SCREW
+5080-352        WORM OIL RETAINER - LEFT END
+5080-354-1      SUPPORT
+5080-354-2      SUPPORT WIRE CASE STEM
+5080-355        SWIVEL
+5080-359-2      SWIVEL BEARING
+5080-35-SB      CAM LEVER BUSHING SCREW
+5080-35-SS      SOCKET SCREW 7/16-14 X 2-1/2
+5080-36         LOCATING LEVER ROLL
+5080-360        SWIVEL BEARING PIN
+5080-369        END WORM SLEEVE
+5080-37         LOCATING LEVER ROLL PIN
+5080-370-7-1    GRIPPING SLEEVE (6 PC MATCHED SET)
+5080-373        FRONT WORM SHAFT CAP
+5080-375        RETAINER
+5080-376        STARTING LEVER SHAFT
+5080-377        STARTING LEVER LINK
+5080-378        H.S. CLUTCH FULCRUM W/840-RE-3 RING
+5080-380-7        REV HEAD SUPPORT RING
+5080-38-1         CAM LEVER BRACKET, TOOL SPIN
+5080-381-3        OUTER WC CARRIER 1-1/8; SPEC
+5080-381-8        CENTER WIRE CASE CARRIER
+5080-381-9        OUTER CARRIER - STANDARD
+5080-381-9-1      OUTER CARRIER - SPECIAL
+5080-382-100      STOP
+5080-382-101      BUSHING
+5080-382-105P     SWIVEL JOINT
+5080-382-106      FLANGE PLUG VALVE; 3/8 PORTS
+5080-382-26       ARBOR
+5080-382-29       SPACER
+5080-382-30       SLEEVE - SHORT
+5080-382-32       STOP
+5080-382-33       WASHER
+5080-382-44       CARRIER INNER
+5080-382-45       STOP
+5080-382-45-1     STOP
+5080-382-54       STRAP-VERTICAL TANK
+5080-382-68       RUBBER STOP
+5080-382-69       LEATHER WASHER
+5080-382-71       WASHER
+5080-382-75-SA    ATT AIR FEED (12 FT STK) 2 SLOT IN/SPIN
+5080-382-76       END CAP
+5080-382-77       TUBE
+5080-382-78       SPACER
+5080-382-79       KNOB
+5080-382-8        INNER CARRIER HEADER 1-3/8 DIA
+5080-382-80       ROD
+5080-382-8-10SA   CARRIER 10', 12' STOCK (CARRIER ONLY)
+5080-382-810SAC   10'CARRIER 12'STOCK-LESS STAND
+5080-382-8-12SA   CARRIER 12', 14' STOCK (CARRIER ONLY)
+5080-382-8-14SA   CARRIER 14', 16' STOCK (CARRIER ONLY)
+5080-382-816SAC   16'CARRIER 18'STOCK-LESS STAND
+5080-382-82       RUBBER STOP
+5080-382-83       NUT
+5080-382-84       SHAFT
+5080-382-86       WASHER
+5080-382-87       NUT
+5080-382-88      WASHER
+5080-382-89      SLEEVE
+5080-382-90      STUD
+5080-382-92      SLEEVE - LONG
+5080-382-93-1    TUBE STOCK FOR 12' STOCK ONLY
+5080-382-95      CARRIER WIRE CASE (A/F)
+5080-382-97-1    ROD REEL FOR 12' STOCK ONLY
+5080-382-98      COLLAR
+5080-382-99      SLEEVE
+5080-382-SP      STOCK REEL SUPPORT POST STOCK REEL POST
+5080-382-SP-SA   STAND ASSY
+5080-383         STARTING SHAFT LEVER - FRONT
+5080-383-17      RETAINING COLLAR
+5080-383-17-SA   SPEC START SHAFT LEVER COMP
+5080-383-18      BALL DETENT PLATE
+5080-383-VG      VINYL GRIP
+5080-383-W       STARTING SHAFT LEVER - REAR
+5080-386         FRONT WORM WHEEL GUARD
+5080-388-1       RING-INNER SPINDLE THRUST FOR REG OR
+5080-388-2-SA    WORK SPIN ALIGNING SLEEVE
+5080-389         BALL BEARING RETAINER
+5080-390         BALL BEARING RETAINER NUT
+5080-391         BALL BEARING RETAINER BUSHING
+5080-393         ROD SUPPORT BRACKET
+5080-394         STOCK ADJ LEVER
+5080-395         STOCK PADDLE GUIDE
+5080-395-1       ASSEMBLY - HANDLE & GRIP
+5080-396-1       REVERSE CLUTCH
+5080-397         EXTENSION
+5080-399         REVERSE CLUTCH - OIL PIPE
+5080-400-3-1     LEFT SLIDE BRACKET COMP
+5080-400-3-2     LEFT SIDE STEEL BRACKET
+5080-400-3-5     CHUCK FEED SLIDE GUIDE
+5080-401         CLUTCH DETENT REVERSE SPRING
+5080-402         CLUTCH DETENT REVERSE PIN
+5080-405         3/4 WASHER
+5080-409         CLUTCH LEVER SAFETY CAM
+5080-409-24      SOLID SAFETY CAM
+5080-410-11-SA   STOCK CARRIER TUBE ASSY 10'
+5080-410-5-SA      STK CARRIER LINER-SET OF 5; SPEC
+5080-41-3          REAR CROSS SLIDE LEVER
+5080-41-3-SA       REAR INTERM CROSS SLIDE LEVER ASSEM
+5080-414-1         CROSS SLIDE END SPRING
+5080-415-F         CROSS SLIDE FILL PIECE-F
+5080-415-R         FILL PIECE - RIGHT
+5080-417           CROSS SLIDE SPRING PLUNGER
+5080-42            SEGMENT STUD
+5080-42-3          REAR SLIDE LEVER FULCRUM
+5080-426           WORK CHUTE
+5080-426-41        SPEC PARTS CHUTE
+5080-426-62-SA     PARTS CHUTE DIVERTER
+5080-426-67-R-SA   WIRE CHUTE
+5080-426-SA        PART CHUTE ASSY W/PLATE
+5080-429-3-B       SUPPORT - COOLANT MANIFOLD - 8 5/8 LG
+5080-429-4-B       SUPPORT - COOLANT MANIFOLD - 8 LG
+5080-43-3          EXTENSION RIB
+5080-43-FB         BUSHING
+5080-43-SA         CAM CARRIER ASSY
+5080-440-1         LATCH SPRING
+5080-447           FEED TUBE OUTER BEARING - REG
+5080-447-1         BALL BEARING TYPE OUTER BEARING
+5080-447-1-S       FEED TUBE OUTER BRG SPACER
+5080-447-5         BEARING OUTER
+5080-447-5-1-S     SPACER
+5080-450-1         FRONT STOP ECCENTRIC SCREW
+5080-450-2         ECCENTRIC SCREW
+5080-454           STATIONARY HEAD GUARD
+5080-457           END PLATE
+5080-45-SA         REAR CROSS SLIDE CAM LEVER
+5080-460-M         SLEEVE FOR 13-34 BEARING
+5080-462           ROLLER BEARING SPACER; SPEC
+5080-46-3          LEVER CAM - SPECIAL
+5080-469           START CLUTCH DRIVE SHAFT WASHER
+5080-46-SA         FRONT TOOL ARM CAM LEVER
+5080-470           CONE POINT SET SCREW
+5080-47-10         FRONT POSITIVE RETURN LEVER
+5080-47-10-SA      FRONT POSITIVE RETURN LEVER ASSY
+5080-47-12         ROLL PIN
+5080-47-13       FRONT CAM CARRIER NUT
+5080-47-14       KEY
+5080-47-15       CAM CARRIER KEY
+5080-47-20       POSITIVE RETURN LEVER; SPEC
+5080-47-21       PIN
+5080-47-SA       FRONT CROSS SLIDE CAM LEVER
+5080-48-2        CROSS SLIDE CAM LEVER STUD
+5080-48-3        FULCRUM; SPEC
+5080-49          CAM LEVER ROLL
+5080-49-14       CAM ROLL; SPEC 5/8 OD
+5080-49-3        ROLL 5/16 X 5/8 X 5/16
+5080-49-4        ROLL 5/16 X 5/8 X 7/16
+5080-496         STUD
+5080-500-60-1    OIL GUARD SUPPORT STUD
+5080-500-66      OIL GUARD STUD COLLAR
+5080-50-G        QUICK INDEX DRIVE GEAR 80T
+5080-50-H        DRIVE GEAR HUB
+5080-50-H-1      HUB
+5080-50-SA       ATT QUICK INDEX GEAR
+5080-51          QUICK INDEX DRIVEN GEAR 40T
+5080-52          CAM LEVER PIN
+5080-52-4        ROLL PIN
+5080-54-SA       CAM LEVER A/B-POS
+5080-55-SA       CAM LEVER E-POS
+5080-56          CAM LEVER D-POS
+5080-56-2-1      CAM LEVER, 4TH POS 2-1/2 TO 1
+5080-56-2-1-SA   CAM LEVER; 4TH POS SPEC 2-1/2:1
+5080-56-2-SA     2-1/2:1 CAM LEVER - 4TH POS
+5080-57-1-2-SA   CAM LEVER; SPEC 2:1 3RD POS
+5080-57-1-SA     2:1 CAM LEVER - 3RD POS
+5080-57-2-SA     2:1 CAM LEVER - 5TH POS
+5080-57-SA       CAM LEVER C-POS
+5080-59-4-SA     DRIVING CLUTCH BRACKET W/BUSHS
+5080-59-4-W      BEARING WASHER
+5080-60-1        DRIVING CLUTCH BRACKET ARM
+5080-607         BEVEL GEAR 34T
+5080-607-2       BEVEL GEAR 17T
+5080-61          WORM GEAR
+5080-62-1        SLIDE BASE - FRONT
+5080-62-1-FP    COVER PLATE FRONT SLIDE POCKET
+5080-62-1-P     WEAR STRIP - FRONT SLIDE
+5080-62-P-SA    FRONT CROSS SLIDE W/WEAR PLATE
+5080-63-1       SLIDE BASE - REAR
+5080-63-1-FP    COVER PLATE REAR SLIDE POCKET
+5080-63-1-P     WEAR STRIP - REAR SLIDE
+5080-63-2       SLIDE BASE - REAR - MODIFIED
+5080-636-1      FEED TUBE - REG CAP - STAKED KEY
+5080-636-13     TUBE FEED - SPECIAL
+5080-636-13-K   KEY
+5080-636-1-SA   FEED TUBE COMP - 9/16 CAPACITY
+5080-636-2      FEED TUBE - PLAIN BEARING
+5080-636-6      FEED TUBE; SPEC
+5080-636-6-SA   FEED TUBE LINERS-SET OF 5; SPEC
+5080-636-7      FEED TUBE ADAPTOR BUSHING; SPEC
+5080-636-8      TUBE FEED NUT BUSHING; SPEC
+5080-636-K      FEED TUBE KEY
+5080-63-P-SA    REAR CROSS SLIDE W/WEAR PLATE
+5080-64-1       3rd Position Swing Arm Casting With Key
+5080-64-1-SA    ARM ASSEM ONLY REAR TOOL
+5080-64-1-SAC   ARM ASSEM COMPLETE REAR TOOL
+5080-64-31      SPEC REAR TOOL ARM
+5080-64-33-3    BEARING; SPEC OUTBOARD SUPPORT
+5080-64-SA      REAR TOOL ARM ASSY
+5080-64-SAC     REAR TOOL ARM W/PARTS
+5080-65-2       REAR CONNECTING ROD
+5080-65-5       REAR CONNECTING ROD - LONG
+5080-66         PIN, REAR CONNECT ROD
+5080-67         FEED GEAR ARM SUPPORT
+5080-68         FEED CHANGE GEAR ARM
+5080-69         FRONT CAM SHAFT - LONG
+5080-69/75-1    SHAFT & LOCATING CAM CPL
+5080-70         FRONT CAM SHAFT BOLT
+5080-71-1       FRONT CAM SHAFT SLEEVE
+5080-71-2       SLEEVE; SPEC
+5080-73-4       FRONT CAM SHAFT SPACER
+5080-73-5       FRONT CAM SHAFT SPACER BRG
+5080-74         FRONT CAM CARRIER
+5080-74-3-SA    FRONT CAM CARRIER - SPEC
+5080-74-4         KEY; SPEC
+5080-74-SA        FRONT CAM CARRIER (4 Cams)
+5080-75-1         LOCATING & CLAMPING CAM
+5080-76           CLUTCH LEVER
+5080-77           FORK CLUTCH LEVER
+5080-774-13-SA    POSITIVE RET CAM LEV ASSEM 1st POS SPEC
+5080-774-18-SA    POSITIVE RET CAM LEV ASSEM 5th POS SPEC
+5080-774-19-SA    POSITIVE RET CAM LEV ASSEM 1st POS SPEC
+5080-774-2-1-SA   POSITIVE RET CAM LEV ASSEM 4th POS 2.5:1
+5080-774-4-SA     POSITIVE RET CAM LEV ASSEM 3rd POS
+5080-8            CLUTCH BODY
+5080-80-10        CAM CARRIER BRACKET CAP
+5080-82           WORM WHEEL GEAR - C&F CAM
+5080-83-1         CHUCK & FEED CAM
+5080-83-1P        HUNDREDTH INDICATOR PLATE
+5080-83-1T        CHUCK & FEED CAM TIMING TAPE
+5080-83-25        CAM CHUCK & FEED - AIR FEED
+5080-83-B-81      CHUCK & FEED CAM - LOADER
+5080-83-PT-SA     HUNDREDTH PLATE & TAPE ASSY
+5080-85           QUICK INDEX CLUTCH CAM
+5080-86-10        THREADING CLUTCH CAM - SPECIAL
+5080-86-4         THREADING CLUTCH CAM
+5080-87           HS CLUTCH BRACKET BUSHING
+5080-88           HS CLUTCH BRACKET SLEEVE
+5080-91-1         FRONT CROSS SLIDE
+5080-91-10-1      GIB
+5080-91-10-7      WEDGE SHOE
+5080-91-1-SA      FRONT CROSS SLIDE COMPLETE
+5080-91-G-1       FRONT CROSS SLIDE OIL GUARD
+5080-92-1         FRONT CROSS SLIDE GIB
+5080-93           SCREW
+5080-93-2         CROSS SLIDE GIB SCREW
+5080-94-1         REAR CROSS SLIDE
+5080-94-11        SLIDE REAR
+5080-94-1-SA      REAR CROSS SLIDE ASSY
+5080-95-1         REAR CROSS SLIDE GIB
+5080-96           STOP BLOCK - FRONT
+5080-97           STOP BLOCK - REAR
+5080-98-2         FRONT TOOL POST
+5080-98-2-SA      FRONT TOOL POST COMPLETE
+5080-99-2         REAR TOOL POST
+5080-99-2-QCT     Rear Tool Post Assembly (QCT)
+5080-99-2-QCT-1   Rear Tool Post Assembly (QCT)
+5080-99-2-SA      REAR TOOL POST COMPLETE
+5080-99-30        Tool Clamp (QCT)
+5080-99-32        Circular Tool Post - Base (QCT)
+5080-99-33        Rear Tool Post (QCT)
+5080-99-35        Worm Screw (QCT)
+5080-99-36        Taper Adjustment Screw
+5080-99-37        Dovetail Clamp
+5080-99-38        Bolt: Hex, 1/4-28 x 2.25
+5080-99-39        Pin: Spring, .094 dia. x .500
+5080-99-40        Screw: SSS, #10-32 x 1.00 Cup Pt.
+5080-99-41        Pin: Dowel, .250 x .375
+5080-99-42        Screw: SSS, 3/8-24 x 1.500, Half Dog
+5080-99-44        Pin: Dowel, .250 x .450
+5080-99-44-P      Pin: Dowel, .250 x .500
+5080-99-45        Screw: SSS, #10-32 x 1.00 Flat Pt.
+5080-B-2-P        PLUG WELCH 1-1/2
+5080-B-3-P        PLUG WELCH 1-3/4
+5080-B-4-P        PLUG WELCH 1-3/8
+5080-B-5-P        PLUG WELCH 1-5/8
+5080-B-6-P        PLUG WELCH 1-3/16
+5080-C-7          SHAVE CAM 3/32 RISE - 2ND POS
+5108-150          RETAINING RING: 1.500 x .050W EXT INV
+5133-HS           SCREW CAP - X-MACH
+5133-R            REVOLVING HEAD GEAR - FIELD REPAIR
+5133-S            FILLISTER HEAD SCREW - SOFT
+5134-1            GENEVA MOTION STAR WHEEL
+5139-1            CHUCK CLOSING LEVER
+5139-1-SA         CHUCK CLOSING LEVER ASSY
+5139-2            CHUCK CLOSING BLOCK
+5139-3-R          CLOSING LEVER BEARING
+5140-2            CAM ROLL
+5157-2            FEED SLIDE GUIDE SCREW BLOCK
+5157-2-SA         LONG FEED ASSEMBLY 4-1/2"
+5158-4            FEED LEVER ADJUSTING BLOCK
+5159-3            FEED SLIDE GUIDE ADJ BLOCK
+5161-1         OPENING GUIDE LATCH
+5161-5         OPENING GUIDE PLUNGER
+5164-1         DETENT PLUNGER
+5164-1-SA      DETENT PLUNGER ASSEMBLY - (ASSEMBLED)
+5164-1-SA-RK   DETENT PLUNGER - REPAIR KIT ONLY
+5165-1         FEED SLIDE GUIDE LATCH-EXT BED
+5166-1         DETENT PLUNGER KNOB
+5166-1-SA      PLUNGER & KNOB ASSEMBLY
+5172-5         OUTER SUPPORT SLIDE ROD - SHORT
+5172-7         OUTER SUPPORT SLIDE ROD-LONG
+5174-8         FEED LEVER ROLL THROWOUT
+5176-1         FEED LEVER ROLL PIN w/SNAP RING
+5180-2         CHUCK & FEED CAM INDEX ROLL
+5180-2-R032    CHUCK & FEED CAM INDEX ROLL (+.032)
+5180-2-R063    CHUCK & FEED CAM INDEX ROLL (+.063)
+5180-2-R125    CHUCK & FEED CAM INDEX ROLL (+.125)
+5191-4         STARTING SHAFT FORK KEY
+5286-36-5      SPROCKET 36T 1.625 HOLE
+5286-36-P      DRV SHAFT SPRKT PIN TAPER LOCK
+5320-20        FEED CHANGE GEAR 20T
+5320-21        FEED CHANGE GEAR 21T
+5320-23        FEED CHANGE GEAR 23T
+5320-24        FEED CHANGE GEAR 24T
+5320-25        FEED CHANGE GEAR 25T
+5320-26        FEED CHANGE GEAR 26T
+5320-28        FEED CHANGE GEAR 28T
+5320-29        FEED CHANGE GEAR 29T
+5320-30        FEED CHANGE GEAR 30T
+5320-31        FEED CHANGE GEAR 31T
+5320-32        FEED CHANGE GEAR 32T
+5320-34        FEED CHANGE GEAR 34T
+5320-36        FEED CHANGE GEAR 36T
+5320-38        FEED CHANGE GEAR 38T
+5320-39        FEED CHANGE GEAR 39T
+5320-40        FEED CHANGE GEAR 40T
+5320-43        FEED CHANGE GEAR 43T
+5320-44        FEED CHANGE GEAR 44T
+5320-48        FEED CHANGE GEAR 48T
+5320-50        FEED CHANGE GEAR 50T
+5320-52    FEED CHANGE GEAR 52T
+5320-54    FEED CHANGE GEAR 54T
+5320-60    FEED CHANGE GEAR 60T
+5320-64    FEED CHANGE GEAR 64T
+5320-67    FEED CHANGE GEAR 67T
+5320-75    FEED CHANGE GEAR 75T
+5320-86    FEED CHANGE GEAR 86T
+5320-99    FEED CHANGE GEAR 99T
+5330-16    SPINDLE CHANGE GEAR 16T
+5330-18    SPINDLE CHANGE GEAR 18T
+5330-20    SPINDLE CHANGE GEAR 20T
+5330-21    SPINDLE CHANGE GEAR 21T
+5330-23    SPINDLE CHANGE GEAR 23T
+5330-25    SPINDLE CHANGE GEAR 25T
+5330-27    SPINDLE CHANGE GEAR 27T
+5330-29    SPINDLE CHANGE GEAR 29T
+5330-31    SPINDLE CHANGE GEAR 31T
+5330-33    SPINDLE CHANGE GEAR 33T
+5330-35    SPINDLE CHANGE GEAR 35T
+5330-39    SPINDLE CHANGE GEAR 39T
+5330-41    SPINDLE CHANGE GEAR 41T
+5330-42    SPINDLE CHANGE GEAR 42T
+5330-44    SPINDLE CHANGE GEAR 44T
+5330-46    SPINDLE CHANGE GEAR 46T
+5330-48    SPINDLE CHANGE GEAR 48T
+5330-49    SPINDLE CHANGE GEAR 49T
+5336-3     CAM SHAFT BUSHING - BRONZE
+5340-59    LINK PIN
+5340-62    LINK PIN
+5512-1     DRIVING CLUTCH BODY
+5512-10    DRIVING CLUTCH BODY
+5512-1-R   STEEL RIVET
+5512-2     DRVG CLUTCH BODY PLUNGR WASHER
+5512-3     DRIVING CLUTCH BODY PLUNGER
+5540-154   FRONT/REAR TOOL ARM BUSHING
+5540-82    BUSHING
+5540-91    WASHER-BRZ THRUST
+5540-96    SHEAR PIN ASSY BUSHING
+5611-HD    STARTING CLUTCH PAD KIT
+5620-1       SLEEVE
+5621-1       ADJUSTING NUT
+568-012      O-RING
+568-113      O-RING
+568-214      O-RING
+568-218      O-RING
+568-327      O-RING FEDERAL-MOGUL #AS-327
+5686-1       WASTE COCK 1"
+5686-2       WASTE COCK 1/2" (P-41-1)
+5703-SA      OIL COOLANT VIBRATOR ATT
+5-C-10       TURNING CAM 1/2
+5-C-100      #3 STEEL THREADING CAM .317
+5-C-102      #4 STEEL THREADING CAM .452
+5-C-104      #5 STEEL THREADING CAM .715
+5-C-106      #6 STEEL THREADING CAM 1.140
+5-C-108      #7 STEEL THD CAM R=1.740 D=2.100
+5-C-11       FORM & CUTOFF CAM R-.156
+5-C-110      #8 STEEL THREADING CAM 2.000
+5-C-112      #9 STEEL THREADING CAM 2.000
+5-C-114      #10 STEEL THREADING CAM 2.000
+5-C-118      #1 STEEL THREADING CAM .118
+5-C-12       TURNING CAM 5/8
+5-C-13       FORM & CUTOFF CAM 3/16
+5-C-14       TURNING CAM 3/4
+5-C-1488     5TH PIECE SWING CAM
+5-C-1488-3   5TH PIECE SWING CAM
+5-C-15       FORM & CUTOFF CAM 7/32
+5-C-1510     BURRING CAM .015 RISE
+5-C-1560-3   6TH PIECE SWING CAM
+5-C-16       TURNING CAM 7/8
+5-C-1620-5   STOP & CO'SINK ARM CAM
+5-C-17       FORM & CUTOFF CAM 1/4
+5-C-170      FORM & CUTOFF CAM R=.500
+5-C-170-D    FORM & CUTOFF CAM R=.500
+5-C-18       TURNING CAM 1"
+5-C-19       FORM & CUTOFF CAM 9/32
+5-C-20       TURNING CAM R=1-1/8
+5-C-21       FORM & CUTOFF CAM 5/16
+5-C-214-1    CHIP CONVEYOR CAM
+5-C-214-3    CHIP CONVEYOR CAM - 2 LOBE
+5-C-214-4    CHIP CONVEYOR CAM - 4 LOBE
+5-C-22       TURNING CAM 1-1/4
+5-C-2254     TURN & DRILL CAM 5/32
+5-C-2284     STOCK STOP CAM - 1ST POS
+5-C-23       FORM & CUTOFF CAM 11/32
+5-C-24       TURNING CAM 1-1/2
+5-C-25       FORM & CUTOFF CAM 3/8
+5-C-2560     6TH PIECE SWING CAM
+5-C-2560-1   6TH PIECE SWING CAM
+5-C-259      POSITIVE RETURN CAM
+5-C-26       CAM TURNING 1-3/4
+5-C-27       FORM & CUTOFF CAM 13/32
+5-C-273      POSITIVE RETURN CAM
+5-C-28       TURNING CAM 2"
+5-C-29       FORM & CUTOFF CAM 7/16
+5-C-3        FORM & CUTOFF CAM 1/32
+5-C-30       TURNING CAM 2-1/8
+5-C-31       RECESS PUSHER CAM .100
+5-C-32-1     7-1/2" SUPPORT CAM 0-52
+5-C-35       FORM & CUTOFF CAM 9/16
+5-C-37       FORM & CUTOFF CAM 5/8
+5-C-3800-8   6TH PIECE BURRING CAM R=.020 (6th pc)
+5-C-4        TURNING CAM 1/8
+5-C-42       LOW POINTING CAM R=.031
+5-C-44       HIGH POINTING CAM .031
+5-C-4421-1   FORM & CUTOFF CAM .046
+5-C-4421-2   FORM & CUTOFF CAM .078 RISE
+5-C-45-1     BURRING SUPPORT CAM
+5-C-5        FORM & CUTOFF CAM R=.063
+5-C-5468-4   5TH PIECE BURR CAM .020
+5-C-6        TURNING CAM 1/4
+5-C-7        FORM & CUTOFF CAM 3/32
+5-C-706      TURN & DRILL CAM 1/32
+5-C-708      TURN & DRILL CAM 1/16
+5-C-710      TURN & DRILL CAM 3/32
+5-C-712      TURN & DRILL CAM 5/16
+5-C-792      TURN & DRILL CAM 3/16
+5-C-7-D      CUTOFF CAM R=.094
+5-C-8        TURNING CAM 3/8
+5-C-80       #8 BRASS THREADING CAM 2.000
+5-C-82       #1 BRASS THREADING CAM .238
+5-C-84       #2 BRASS THREADING CAM .389
+5-C-86       #3 BRASS THREADING CAM R=.560 D=.657
+5-C-88       #4 BRASS THREADING CAM .675
+5-C-9        FORM & CUTOFF CAM R=.125
+5-C-90       #5 BRASS THREADING CAM 1.095
+5-C-92       #6 BRASS THREADING CAM 1.525
+5-C-94       #7 BRASS THREADING CAM 2.000
+5-C-98       #2 STEEL THREADING CAM .200
+603-1        SHOULDER SCREW 1/2 X 2-1/2
+623-10-SA    TOOL SPINDLE QCT COMPLETE
+623-1-1      OIL SLEEVE
+623-1-1-SA   OIL SLEEVE ASSY
+623-1-B      BUSHING
+623-21-SA    TOOL SPINDLE COMP - O/S
+623-23       TOOL SPINDLE W/(1) 3/8-16 HOLE
+623-23-L     TOOL SPINDLE; SPEC EXT BED 3/8-16
+623-25       SPEC TOOL SPINDLE NO NOTCH
+623-3        Tool Spindle 1-1/8 No Oil Hole
+623-3-1      TOOL SPINDLE 1-1/8 W/ OIL HOLE
+623-3-1-L    SPINDLE TOOL W/OIL HOLE; EXT BED
+623-3-L      TOOL SPINDLE - SPECIAL, EXT BED, NO HOLE
+623-3-L-SA   STA SPIN ASSY W/THDG BOXES-EXT
+623-3-SA     STA SPIN ASSY W/THDG BOXES-REG
+623-3-SA-1   STA SPIN FOR USE W/THDG BOXES FRT & REAR
+623-40-SA    OIL SLEEVE & BUSHINGS
+623-44       TOOL SPINDLE, EXT BED
+623-44-SA    TOOL SPINDLE - EXT BED
+623-SA       TOOL SPINDLE COMPLETE
+624-1        LOCATING LEVER STUD
+625-13       WASHER
+625-7        PLUG
+626-A        STUD, SPIN CHANGE GEAR
+626-A-1      SPINDLE CHANGE GEAR SHAFT
+627-NB       TOOL ARM STUD, BRG STYLE
+627-NB-RK    TOOL ARM STUD, BRG STY REPLACE KIT
+627-NB-SA    TOOL ARM STUD, BRG STYLE ASSEMBLY
+627-SA        TOOL ARM STUD ASSY
+635-NK-S      CHUCK LEVER FULCRUM
+635-NK-S-RK   FULCRUM; STRAIGHT PIN REPAIR KIT
+635-NK-S-SA   STRAIGHT PIN FULCRUM ASSY
+635-S         STRAIGHT PIN FULCRUM .250 HOLE PIN
+635-SA        FULCRUM
+635-S-RK      FULCRUM; STRAIGHT PIN REPAIR KIT
+635-S-SA      STRAIGHT PIN FULCRUM ASSY
+637-1         SLEEVE
+639-1         SPINDLE THRUST BEARING NUT
+639-3         SPINDLE THRUST BRG NUT; SPEC
+641-1         NUT, CHUCK ADJUSTING
+641-2         CHUCK ADJ NUT
+642-2         FEED TUBE SLEEVE
+642-S         SLEEVE - REG
+642-W         WASHER - REG
+644-2-10      FEED TUBE NUT - O/S
+644-2-100     BUSHING - NYLON INSERT
+644-2-11      CLAMPING NUT - O/S
+644-2-2       Clamping Nut Bushing
+644-2-5       NUT, FEED TUBE
+644-7-3       FEED TUBE NUT
+644-7-4       CLAMPING NUT
+646-35-1      COLLAR
+651-A-5       DRIVE SHAFT
+651-P         SPINDLE CHANGE GEAR DRIVE PIN
+671-1         CLAMP COLLAR, TOOL SPIN
+671-1-OS      COLLAR TOOL RING O/S 1-21/32
+671-2         TOOL RING COLLAR
+672 O.S.      COLLAR - LARGE
+672-1         COLLAR w/FLAT
+672-3         COLLAR; SPEC
+672-6         COLLAR
+672-U1-SA     BACKLASH COLLAR ASSEM, REG
+672-U2-SA     BACKLASH COLLAR ASSEM, O/S
+680-10        NUT: TURNBUCKLE 6.750
+680-16        NUT: TURNBUCKLE 5.750
+680-2         NUT: TURNBUCKLE 1.875
+680-2-2       SPEC CAM LEVER LINK NUT
+680-2-SA       TURNBUCKLE NUT ASSEM. SHORT
+680-6          NUT: TURNBUCKLE 5.000
+680-7          NUT: TURNBUCKLE 3.500
+680-9          NUT: TURNBUCKLE 4.500
+680-SA         TURNBUCKLE ASSY
+680-SAC        TURNBUCKLE ASSEM - STD - COMP
+682-3          CLAMP - Oversized
+682-A          CLAMP TOOL
+682-B          CLAMP TOOL NUT
+682-SA         TOOL COLLAR CLAMP
+687-1          TOOL ARM STUD NUT - THICK
+687-2          TOOL ARM STUD NUT - THIN
+696-1          WASHER
+70-AS-021-IN   PART LENGTH DETECTOR - INCHES
+70-AS-021-MM   PART LENGTH DETECTOR - METRIC
+70-LT-003      LT, BULB, 24VDC, STACK LIGHT
+713-1          CIRCULAR TOOL ADJ. WORM (.375)
+713-1-O.S.     OVERSIZE ADJUSTING WORM (.405)
+713-2          REAR ADJUSTING WORM
+713-3          TOOL POST ADJUSTING WORM
+713-4          ADJUSTING WORM
+716-2          ADJUSTABLE TOOL PLATE
+717-2          TOOL ARM PLATE
+7186-1         FEED SCREW CRANK HANDLE
+719-1          TOOL CLAMP
+719-2          SPEC TOOL CLAMP
+719-9          CIRCULAR TOOL CLAMP
+724-1          LOCATING BLOCK
+735-3          END LINK
+739-1          JACK SCREW - 1" UNDER HEAD
+739-2          JACK SCREW - 1-1/2" UNDER HEAD
+739-3          JACK SCREW - 2" UNDER HEAD
+739-4          JACK SCREW - 2-1/2" UNDER HEAD
+739-5          JACK SCREW - 3" UNDER HEAD
+739-6          JACK SCREW - 3-1/2" UNDER HEAD
+739-7          JACK SCREW - 4" UNDER HEAD
+740-1          Tool Post Screw 1-5/8
+740-2          TOOL POST SCREW 1-5/32
+740-3          ADJ SLIDE STOP SCREW 1-5/8
+740-3-1      ADJ SLIDE STOP SCREW 1-3/8
+742-1        SAFETY STOP SCREW 3-5/8
+747-1        CAM LEVER PIN
+747-3        PIN
+747-3-1      PIN
+748-1        CHUCK SLIDE ROLL STUD
+748-2        CHUCK SLIDE WEDGE PIN
+749-1        LATCH PIN
+760-11       ROLL - CAM LEVER; SPECIAL
+773-2-4      PIN, HARDENED DOWEL 1/8 X 1/4
+773-27       PIN - HARDENED 5/32 D X 13/16
+773-27-5     5/32 DIA. X 5/16 HARD PIN
+773-4-11     DOWEL PIN - HARDENED 1/4 x 11/16
+773-4-12     PIN - HARDENED DOWEL
+773-4-13     DOWEL PIN - HARDENED
+773-4-16     PIN - HARDENED DOWEL
+773-4-17     DOWEL PIN - HARDENED
+773-4-20     DOWEL PIN - HARDENED PIN
+773-4-9      PIN - HARDENED 1/4 D X 9/16
+785-2        PLUG FOR TOOL SPINDLES
+791-1        T-BOLT CAM LEVER MODIFIED
+792-1        REAR TOOL POST BOLT 3-3/8
+792-2        T-Bolt: 3/8-16 x 3.688 OAL
+792-3        BOLT 4-9/16
+792-3-1      T-Bolt: 3/8-16 x 3.938 OAL
+792-4        T-Bolt: 3/8-16 x 2.625 OAL
+794-27-L     LINK - LEFT HAND 1-3/8" STD
+794-27-R     LINK - RIGHT HAND 1-3/8" STD
+794-L        LINK - LEFT HAND 2" STD
+794-R        LINK - RIGHT HAND 2" STD
+794-S-2-LH   LINK - LEFT HAND 2-3/4"
+794-S-2-RH   LINK - RIGHT HAND 2-3/4"
+794-S-5-LH   LINK - LEFT HAND 4"
+794-S-5-RH   LINK - RIGHT HAND 4"
+794-S-6      LINK - LH 3 1/4" SPEC
+794-S-6-R    LINK - RIGHT HAND 3-1/4"
+7Y-1-1/8     ADAPTER
+823-12       CAM
+834-10-10    SLOT HEAD SCREW 1/4-24 X 5/8
+834-10-12     SLOT HEAD SCREW 1/4-24 X 3/4
+834-10-14     SLOT HEAD SCREW 1/4-24 X 7/8
+834-10-16     SLOT HEAD SCREW 1/4-24 X 1
+834-10-16-S   SLOT HEAD SCREW 1/4-24 X 1 - SOFT
+834-10-18     SLOT HEAD SCREW 1/4-24 X 1-1/8
+834-10-20     SLOT HEAD SCREW 1/4-24 X 1-1/4
+834-10-48     SLOT HEAD SCREW 1/4-24 X 3
+834-10-6      SLOT HEAD SCREW 1/4-24 X 3/8
+834-10-8      SLOT HEAD SCREW 1/4-24 X 1/2
+834-1-10      SLOT HEAD SCREW J-40 X 5/8
+834-1-12      SLOT HEAD SCREW J-40 X 3/4
+834-12-10     SLOT HEAD SCREW 5/16-18 X 5/8
+834-12-12     SLOT HEAD SCREW 5/16-18 X 3/4
+834-12-14     SLOT HEAD SCREW 5/16-18 X 7/8
+834-12-16     SLOT HEAD SCREW 5/16-18 X 1
+834-12-18     SLOT HEAD SCREW 5/16-18 x1-1/8
+834-1-3       SLOT HEAD SCREW J-40 X 3/16
+834-1-4       SLOT HEAD SCREW J-40 X 1/4
+834-14-10     SLOT HEAD SCREW 3/8-16 X 5/8
+834-14-12     SLOT HEAD SCREW 3/8-16 X 3/4
+834-14-14     SLOT HEAD SCREW 3/8-16 X 7/8
+834-14-16     SLOT HEAD SCREW 3/8-16 X 1
+834-14-18     SLOT HEAD SCREW 3/8-16 X 1-1/8
+834-14-20     SLOT HEAD SCREW 3/8-16 X 1-1/4
+834-14-22     SLOT HEAD SCREW 3/8-16 X 1-3/8
+834-14-23     SLOT HEAD SCREW 3/8-16 x1-7/16
+834-14-24     SLOT HEAD SCREW 3/8-16 X 1-1/2
+834-14-28     SLOT HEAD SCREW 3/8-16 X 1-3/4
+834-14-32     SLOT HEAD SCREW 3/8-16 X 2
+834-14-40     SLOT HEAD SCREW 3/8-16 X 2-1/2
+834-14-6      SLOT HEAD SCREW 3/8-16 X 3/8
+834-14-8      SLOT HEAD SCREW 3/8-16 X 1/2
+834-16-14     FIL HD SC 7/16-14 NC X 7/8
+834-16-20     FIL HD SC 7/16-14 NC X 1-1/4
+834-1-8       SLOT HEAD SCREW J-40 X 1/2
+834-18-18     FIL HD SC 1/2-13 NC X 1-1/8
+834-2         Fillister Head Screw H-32 x 1/2
+834-2-10      SLOT HEAD SCREW H-32 X 5/8
+834-2-12      SLOT HEAD SCREW H-32 X 3/4
+834-2-14      SLOT HEAD SCREW H-32 X 7/8
+834-2-5       SLOT HEAD SCREW H-32 X 5/16
+834-2-6       SLOT HEAD SCREW H-32 X 3/8
+834-2-8       SLOT HEAD SCREW H-32 X 1/2
+834-A-11-10   SHCS 1/4-28 X 5/8
+834-A-11-12   SHCS 1/4-28 X 3/4
+834-A-11-14   SHCS 1/4-28 X 7/8
+834-A-11-16   SHCS 1/4-28 X 1
+834-A-11-20   SHCS 1/4-28 X 1-1/4
+834-A-11-28   SHCS 1/4-28 X 1-3/4
+834-A-11-32   SHCS 1/4-28 X 2
+834-A-11-48   SHCS 1/4-28 X 3
+834-A-11-6    SHCS 1/4-28 X 3/8
+834-A-11-8    SHCS 1/4-28 X 1/2
+834-A-12-10   SHCS 5/16-18 X 5/8
+834-A-12-12   SHCS 5/16-18 X 3/4
+834-A-12-14   SHCS 5/16-18 X 7/8
+834-A-12-16   SHCS 5/16-18 X 1
+834-A-12-20   SHCS 5/16-18 X 1-1/4
+834-A-12-22   SHCS 5/16-18 X 1-3/8
+834-A-12-24   SHCS 5/16-18 X 1-1/2
+834-A-12-28   SHCS 5/16-18 X 1-3/4
+834-A-12-32   SHCS 5/16-18 X 2
+834-A-12-36   SHCS 5/16-18 X 2-1/4
+834-A-12-40   SHCS 5/16-18 X 2 1/2
+834-A-12-48   SHCS 5/16-18 X 3
+834-A-12-52   SHCS 5/16-18 X 3 1/4
+834-A-12-56   SHCS 5/16-18 X 3 1/2
+834-A-12-6    SHCS 5/16-18 X 3/8
+834-A-12-8    SHCS 5/16-18 X 1/2
+834-A-13-10   SHCS 5/16-24 X 5/8
+834-A-13-16   SHCS 5/16-24 X 1"
+834-A-13-20   SHCS 5/16-24 X 1 1/4
+834-A-13-28   SHCS 5/16-24 X 1-3/4
+834-A-14-10   SHCS 3/8-16 X 5/8
+834-A-14-12   SHCS 3/8-16 X 3/4
+834-A-14-14   SHCS 3/8-16 X 7/8
+834-A-14-16   SHCS 3/8-16 X 1
+834-A-14-20   SHCS 3/8-16 X 1-1/4
+834-A-14-24    SHCS 3/8-16 X 1-1/2
+834-A-14-28    SHCS 3/8-16 X 1-3/4
+834-A-14-32    SHCS 3/8-16 X 2
+834-A-14-40    SHCS 3/8-16 X 2-1/2
+834-A-14-44    SHCS 3/8-16 X 2-3/4
+834-A-14-48    SHCS 3/8-16 X 3
+834-A-14-56    SHCS 3/8-16 X 3-1/2
+834-A-14-64    SHCS 3/8-16 X 4
+834-A-14-8     SHCS 3/8-16 X 1/2
+834-A-14-80    SHCS 3/8-16 X 5
+834-A-16-16    SHCS SCREW 7/16-14 X 1
+834-A-16-20    SHCS 7/16-14 X 1 1/4
+834-A-16-24    SHCS 7/16-14 X 1 1/2
+834-A-16-28    SHCS 7/16-14 X 1-3/4
+834-A-16-40    SHCS 7/16-14 X 2 1/2
+834-A-18-16    SHCS 1/2-13 X 1
+834-A-18-20    SHCS 1/2-13 X 1-1/4
+834-A-18-24    SHCS 1/2-13 X 1-1/2
+834-A-18-28    SHCS 1/2-13 X 1 3/4
+834-A-18-32    SHCS 1/2-13 X 2
+834-A-18-36    SHCS 1/2-13 X 2-1/4
+834-A-18-40    SHCS 1/2-13 X 2-1/2
+834-A-18-48    SHCS 1/2-13 X 3
+834-A-18-72    SHCS 1/2-13 X 4 1/2
+834-A-21-100   SHCS 5/8-11 X 6-1/4
+834-A-21-16    SHCS 5/8-11 X 1
+834-A-21-20    SHCS 5/8-11 X 1-1/4
+834-A-21-24    SHCS 5/8-11 X 1-1/2
+834-A-21-40    SHCS 5/8-11 X 2 1/2
+834-A-21-72    SHCS 5/8-11 X 4-1/2
+834-A-21-80    SHCS 5/8-11 X 5
+834-A-3-4      SHCS 2-56 X 1/4
+834-A-4-2      SHCS 4-40 X 1/8
+834-A-4-6      SHCS 4-40 X 3/8
+834-A-5-10     SHCS 6-32 X 5/8
+834-A-5-12     SHCS 6-32 X 3/4
+834-A-6-10     SHCS 8-32 X 5/8
+834-A-6-12     SHCS 8-32 X 3/4
+834-A-6-20     SHCS 8-32 X 1 1/4
+834-A-6-24     SHCS 8-32 X 1 1/2
+834-A-6-28     SHCS 8-32 X 1 3/4
+834-A-6-4      SHCS 8-32 X 1/4
+834-A-6-6      SHCS 8-32 X 3/8
+834-A-6-8      SHCS 8-32 X 1/2
+834-A-8-10     SHCS 10-32 X 5/8
+834-A-8-12     SHCS 10-32 X 3/4
+834-A-8-14     SHCS 10-32 X 7/8
+834-A-8-16     SHCS 10-32 X 1
+834-A-8-20     SHCS 10-32 X 1 1/4 GRADE 5
+834-A-8-24     SHCS 10-32 X 1-1/2
+834-A-8-28     SHCS 10-32 X 1-3/4
+834-A-8-3      SHCS 10-32 X 3/16
+834-A-8-32     SHCS 10-32 X 2
+834-A-8-36     SHCS 10-32 X 2-1/4
+834-A-8-6      SHCS 10-32 X 3/8
+834-A-8-8      SHCS 10-32 X 1/2
+834-A-9-10     SHCS 1/4-20 X 5/8
+834-A-9-12     Screw: SHCS, 1/4-20 x .750
+834-A-9-14     SHCS 1/4-20 X 7/8
+834-A-9-16     SHCS 1/4-20 x 1
+834-A-9-24     SHCS 1/4-20 X 1 1/2
+834-A-9-28     SHCS 1/4-20 X 1 3/4
+834-A-9-40     SHCS 1/4-20 X 2 1/2
+834-a-9-72     SHCS 1/4-20 X 4 1/2
+834-A-9-8      SHCS 1/4-20 X 1/2
+834-A-M10-30   SHCS M10 X 30 LG
+834-A-M4-10    SHCS M4 X 10 LG
+834-A-M4-16    SHCS M4 X 16 LG
+834-A-M8-20    SHCS M8 X 20 LG
+834-L-11-8     SHCS LOW HD 1/4-28 X 1/2 LG
+834-L-12-8     SHCS LOW HD 5/16-18 X 1/2 LG
+834-L-14-12    SHCS LOW HD 3/8-16 X 3/4LG
+834-L-8-10     SHCS LOW HD #10-32 X 5/8 LG
+834-L-8-9      SHCS LOW HD #10-32 X 9/16 LG
+834-L-9-12     SHCS LOW HD 1/4-20 X 3/4 LG
+834-L-9-8      SHCS LOW HD 1/4-20 X 1/2 LG
+834-S          SPECIAL SPINDLE SCREW
+834-SS-4-3     SOCK SHOU SCR 10-32 .197 SH
+834-SS-6-16   Screw: SHSS, .375 dia x .750
+834-SS-6-8    SOCK SHOU SCR 5/16-18 1/2 SH
+834-SS-8-36   SOCK SHOU SCR 1/2 BD X 2.25 LG
+835-1         Hex Head Bolt 1/4-24 x 3/4
+835-10-10     HEX HEAD SCREW 1/4-24 X 5/8
+835-10-12     HEX HEAD SCREW 1/4-24 X 3/4
+835-10-14     HEX HEAD SCREW 1/4-24 X 7/8
+835-10-16     HEX HEAD SCREW 1/4-24 X 1
+835-10-18     HEX HEAD SCREW 1/4-24 X 1-1/8
+835-10-20     HEX HEAD SCREW 1/4-24 X 1-1/4
+835-10-8      HEX HEAD SCREW 1/4-24 X 1/2
+835-11-12     HEX HEAD SCREW 1/4-28 X 3/4
+835-12-10     HEX HEAD SCREW 5/16-18 X 5/8
+835-12-12     HEX HEAD SCREW 5/16-18 X 3/4
+835-12-14     HEX HEAD SCREW 5/16-18 X 7/8
+835-12-16     HEX HEAD SCREW 5/16-18 X 1
+835-12-20     HEX HEAD SCREW 5/16-18 X 1-1/4
+835-12-24     HEX HEAD SCREW 5/16-18 X 1-1/2
+835-12-32     HEX HEAD SCREW 5/16-18 X 2
+835-12-36     HEX HEAD SCREW 5/16-18 X 2-1/4
+835-12-40     HEX HEAD SCREW 5/16-18 X 2-1/2
+835-12-52     HEX HEAD SCREW 5/16-18 X 3-1/4
+835-12-9      HEX HEAD SCREW 5/16 X 9/16
+835-14-12     HEX HEAD SCREW 3/8-16 X 3/4
+835-14-14     HEX HEAD SCREW 3/8-16 X 7/8
+835-14-16     HEX HEAD SCREW 3/8-16 X 1
+835-14-20     HEX HEAD SCREW 3/8-16 X 1-1/4
+835-14-22     HEX HEAD SCREW 3/8-16 X 1-3/8
+835-14-24     HEX HEAD SCREW 3/8-16 X 1-1/2
+835-14-28     HEX HEAD SCREW 3/8-16 X 1-3/4
+835-14-32     HEX HEAD SCREW 3/8-16 X 2
+835-14-40     HEX HEAD SCREW 3/8-16 X 2-1/2
+835-14-42     HEX HEAD SCREW 3/8-16 X 2-5/8
+835-14-44     HEX HEAD SCREW 3/8-16 X 2-3/4
+835-14-48     HEX HEAD SCREW 3/8-16 X 3
+835-14-54     HEX HEAD SCREW 3/8-16 X 3-3/8
+835-14-60     HEX HEAD SCREW 3/8-16 X 3-3/4
+835-16-14     HEX HEAD SCREW 7/16-14 X 7/8
+835-16-18     HEX HEAD SCREW 7/16-14 X 1-1/8
+835-16-20      HEX HEAD SCREW 7/16-14 X 1-1/4
+835-16-24      HEX HEAD SCREW 7/16-14 X 1-1/2
+835-16-28      HEX HEAD SCREW 7/16-14 X 1-3/4
+835-16-30      HEX BOLT 7/16-14 X 1-7/8
+835-16-32      HEX HEAD SCREW 7/16-14 X 2
+835-16-34      HEX HEAD SCREW 7/16-14 X 2-1/8
+835-16-40      HEX HEAD SCREW 7/16-14 X 2-1/2
+835-16-48      HEX HEAD SCREW 7/16-14 X 3
+835-16-54      HEX HEAD SCREW 7/16-14 X 3-1/2
+835-16-64      HEX HEAD SCREW 7/16-14 X 4
+835-18-16      HEX HEAD SCREW 1/2-13 X 1
+835-18-20      HEX HEAD SCREW 1/2-13 X 1-1/4
+835-18-24      HEX HEAD SCREW 1/2-13 X 1-1/2
+835-18-28      HEX HEAD SCREW 1/2-13 X 1-3/4
+835-18-32      HEX HEAD SCREW 1/2-13 X 2
+835-18-48      HEX HEAD SCREW 1/2-13 X 3
+835-18-54      HEX HEAD SCREW 1/2-13 X 3-1/2
+835-18-76      HEX HEAD SCREW 1/2-13 X 4-3/4
+835-20-28      HEX BOLT 9/16-12 X 1-3/4
+835-20-36      HEX BOLT 9/16-12 X 2-1/4
+835-20-50      HEX HEAD SCREW 9/16-12 X 3-1/8
+835-21-120     HEX HEAD SCREW 5/8-11 X 7-1/2
+835-21-154     HEX HEAD SCREW 5/8-11 X 9-5/8
+835-21-24      HEX HEAD SCREW 5/8-11 X 1-1/2
+835-21-28      HEX HEAD SCREW 5/8-11 X 1-3/4
+835-21-32      HEX HEAD SCREW 5/8-11 X 2
+835-21-36      HEX HEAD SCREW 5/8-11 X 2-1/4
+835-21-48      HEX BOLT SCREW 5/8-11 X 3
+835-21-56      HEX HEAD SCREW 5/8-11 X 3-1/2
+835-21-64      HEX HEAD SCREW 5/8-11 X 4
+835-21-72      HEX HEAD SCREW 5/8-11 X 4-1/2
+835-21-80      HEX HEAD SCREW 5/8-11 X 5
+835-8-10       HEX HEAD SCREW 10-32 X 5/8
+835-8-10SDTS   #10 X 5/8LG SELF TAP METAL SCR
+835-9-12       HEX BOLT 1/4-20 X 3/4
+835-9-20       HEX BOLT 1/4-20 X 1 1/8
+835-FB-18-40   HEX HEAD FRAME BOLT 1/2-13 X 2-1/2
+835-M10-30     HEX BOLT M10 X 30
+835-ST-14-16   SELF TAP HEX WASH DR SCR #14x1
+836-10-10     FLAT HD SC 1/4-24 NS X 5/8
+836-10-6      FLAT HEAD SCREW 1/4-24 X 3/8
+836-10-8      FLAT HEAD SCREW 1/4-24 X 1/2
+836-1-10      FLAT HEAD SCREW J-40 X 5/8
+836-1-6       FLAT HEAD SCREW J-40 X 3/8
+836-1-8       FLAT HEAD SCREW J-40 X 1/2
+836-3-3-3     ROUND HEAD SCREW 2-56 X 3/16
+836-3-5-10    RD HEAD SC 6-32 NC X 5/8
+836-3-5-12    RD HEAD SC 6-32 NC X 3/4
+836-3-5-16    RD HEAD SC 6-32 NC X 1
+836-3-5-20    RD HEAD SC 6-32 NC X 1-1/4
+836-3-5-24    RD HEAD SC 6-32 NC X 1-1/2
+836-3-5-4     RD HEAD SC 6-32 NC X 1/4
+836-3-5-6     RD HEAD SC 6-32 NC X 3/8
+836-3-5-8     RD HEAD SC 6-32 NC X 1/2
+836-3-6-16    RD HEAD SC 8-32 NC X 1
+836-3-6-20    RD HEAD SC 8-32 NC X 1-1/4
+836-3-6-24    RD HEAD SC 8-32 NC X 1-1/2
+836-3-6-4     RD HEAD 8-32 NC X 1/4
+836-3-6-5     RD HEAD SC 8-32 NC X 5/16
+836-3-6-6     RD HEAD SC 8-32 NC X 3/8
+836-3-6-8     RD HEAD SC 8-32 NC X 1/2
+836-3-7-4     RD HEAD SC 10-24 NC X 1/4
+836-3-7-5     ROUND HEAD SCREW 10-24 X 5/16
+836-3-7-6     ROUND HEAD SCREW 10-24 X 3/8
+836-3-8-5     RD HEAD SC 10-32 NF X 5/16
+836-3-8-6     ROUND HEAD SCREW 10-32 X 3/8
+836-3-8-8     RD HEAD SC 10-32 NF X 1/2
+836-4-11-10   FLAT HD SOCK CAP 1/4-28 X 5/8
+836-4-11-12   FLAT HD SOCK CAP 1/4-28 X3/4
+836-4-11-16   FLAT HD SOCK CAP 1/4-28 X 1
+836-4-11-4    FLAT HD SOCK CAP 1/4-28 X 1/4
+836-4-11-6    FLAT HD SOCK CAP 1/4-28 X 3/8
+836-4-11-8    FLAT HD SOCK CAP 1/4-28 X 1/2
+836-4-12-12   FLAT HD SOCK CAP 5/16-18 X3/4
+836-4-12-14   FLAT HD SOCK CAP 5/16-18 X 7/8
+836-4-12-16   FLAT HD SOCK CAP 5/16-18 X 1
+836-4-14-12   FLAT HD SOCK CAP 3/8-16 X 3/4
+836-4-15-12   FLAT HD SOCK CAP 3/8-24 x 3/4
+836-4-15-16   FLAT HD SOCK CAP 3/8-24 X 1
+836-4-16-12   FLAT HD SOCK CAP 7/16-14 X 3/4
+836-4-4       FLAT HD SLOTTED CAP 4-40 X 1/4
+836-4-4-4     FLAT HD SOCK CAP 4-40 X 1/4
+836-4-5-6     FLAT HD SOCK CAP 6-32 X 3/8
+836-4-6-10    FLAT HD SOCK CAP 8-32 X 5/8
+836-4-6-12    FLAT HD SOCK CAP 8-32 X 3/4
+836-4-6-16    FLAT HD SOCK CAP 8-32 X 1
+836-4-6-6     FLAT HD SOCK CAP 8-32 X 3/8
+836-4-6-8     FLAT HD SOCK CAP 8-32 X 1/2
+836-4-8-10    FLAT HD SOCK CAP 10-32 X 5/8
+836-4-8-11    FLAT HD SOCK CAP 10-32 X 11/16
+836-4-8-12    FLAT HD SOCK CAP 10-32 X 3/4
+836-4-8-16    FLAT HD SOCK CAP 10-32 NF X 1
+836-4-8-6     FLAT HD SOCK CAP 10-32 X 3/8
+836-4-8-8     FLAT HD SOCK CAP 10-32 X 1/2
+836-4-9-10    FLAT HD SOCK CAP 1/4-20 X 5/8
+836-4-9-12    FLAT HD SOCK CAP 1/4-20 X 3/4
+836-4-9-8     FLAT HD SOCK CAP 1/4-20 X 1/2
+836-4-M3-8    FLAT HD SOCK CAP M3 X 8
+836-4-M4-8    FLAT HD SOCK CAP M4 X 8
+836-6-4       FLT HD SC 8-32 NC X 1/4
+836-6-8       FLT HD SC 8-32 NC X 1/2
+836-8-10      FLT HD SC 10-32 NF X 5/8
+836-8-12      FLT HD SC 10-32 NF X 3/4
+836-8-16      FLT HD SC 10-32 NF X 1
+836-8-8       FLT HD SC 10-32 NF X 1/2
+836-A-1       Headless Set Screw 1/4-24 x 1/4
+836-A-10-10   HEX SET SCREW 1/4-24 X 5/8
+836-A-10-12   HEX SET SCREW 1/4-24 X 3/4
+836-A-10-16   HEX SET SCREW 1/4-24 X 1
+836-A-10-4    HEX SET SCREW 1/4-24 X 1/4
+836-A-10-5    HEX SET SCREW 1/4-24 X 5/16
+836-A-10-6    HEX SET SCREW 1/4-24 X 3/8
+836-A-10-8    HEX SET SCREW 1/4-24 X 1/2
+836-A-11-10   HEX SET SCREW 1/4-28 X 5/8
+836-A-11-12   HEX SET SCREW 1/4-28 X 3/4
+836-A-11-16   HEX SET SCREW 1/4-28 X 1
+836-A-11-20   HEX SET SCREW 1/4-28 X 1-1/4
+836-A-11-4    HEX SET SCREW 1/4-28 X 1/4
+836-A-11-6    HEX SET SCREW 1/4-28 X 3/8
+836-A-11-8    HEX SET SCREW 1/4-28 X 1/2
+836-A-12-10   HEX SET SCREW 5/16-18 X 5/8
+836-A-12-12   HEX SET SCREW 5/16-18 X 3/4
+836-A-12-14   HEX SET SCREW 5/16-18 X 7/8
+836-A-12-16   HEX SET SCREW 5/16-18 X 1
+836-A-12-20   HEX SET SCREW 5/16-18 X 1-1/4
+836-A-12-4    HEX SET SCREW 5/16-18 X 1/4
+836-A-12-5    Screw: SSS, 5/16-18 x .313 Half Dog Pt
+836-A-12-6    HEX SET SCREW 5/16-18 X 3/8
+836-A-12-8    HEX SET SCREW 5/16-18 X 1/2
+836-A-13-10   HEX SET SCREW 5/16-24 X 5/8
+836-A-13-8    HEX SET SCREW 5/16-24 X 1/2
+836-A-14-10   HEX SET SCREW 3/8-16 X 5/8
+836-A-14-12   HEX SET SCREW 3/8-16 X 3/4
+836-A-14-16   HEX SET SCREW 3/8-16 X 1
+836-A-14-24   HEX SET SC 3/8-16 X 1-1/2
+836-A-14-32   HEX SET SCREW 3/8-16 X 2
+836-A-14-4    HEX SET SCREW 3/8-16 X 1/4
+836-A-14-5    HEX SET SC 3/8-16 NC X 5/16
+836-A-14-6    HEX SET SCREW 3/8-16 X 3/8
+836-A-14-8    HEX SET SCREW 3/8-16 X 1/2
+836-A-15-16   HEX SET SCREW 3/8-24 X 1
+836-A-15-4    HEX SET SCREW 3/8-24 X 1/4
+836-A-15-8    Screw: SSS, 3/8-24 x .500 Cup Pt
+836-A-16-16   HSSS 7/16-14 X 1 LONG
+836-A-16-20   HEX SET SCREW 7/16-14 X 1-1/4
+836-A-16-6    HEX SET SCREW 7/16-14 X 3/8
+836-A-16-8    HEX SET SCREW 7/16-14 X 1/2
+836-A-16A-8   HEX SET SC 7/16-20 NF X 1/2
+836-A-18-12   HEX SET SCREW 1/2-13 X 3/4
+836-A-18-16   HEX SET SC 1/2-13 NC X 1
+836-A-18-24   HEX SET SC 1/2-13 NC X 1-1/2
+836-A-18-40   HEX SET SC 1/2-13 NC X 2-1/2
+836-A-18-6    HEX SET SC 1/2-13 NC X 3/8
+836-A-18-8    HEX SET SC 1/2-13 NC X 1/2
+836-A-19-12   HEX SET SCREW 1/2-20 X 3/4
+836-A-19-20   HEX SET SCREW 1/2-20 X 1-1/4
+836-A-3-3       HEX SET SC 2-56 NC X 3/16
+836-A-40-5      HEX SET SC 5-40 NC X 5/16
+836-A-4-3       HEX SET SC 4-40 NC X 3/16
+836-A-4-4       HEX SET SC 4-40 NC X 1/4
+836-A-5-3       HEX SET SC 6-32 NC X 3/16
+836-A-5-4       HEX SET SC 6-32 NC X 1/4
+836-A-5-6       HEX SET SC 6-32 NC X 3/8
+836-A-6-10      HEX SET SC 8-32 NC X 5/8
+836-A-6-12      HEX SET SC 8-32 NC X 3/4
+836-A-6-3       HEX SET SC 8-32 NC X 3/16
+836-A-6-4       HEX SET SC 8-32 NC X 1/4
+836-A-6-5       HEX SET SC 8-32 NC X 5/16
+836-A-6-6       HEX SET SC 8-32 NC X 3/8
+836-A-6-8       HEX SET SC 8-32 NC X 1/2
+836-A-8-10      Screw: SSS, #10-32 x .625 Cup Pt.
+836-A-8-12      HEX SET SC 10-32 NF X 3/4
+836-A-8-16      HEX SET SC 10-32 NF X 1
+836-A-8-3       HEX SET SC 10-32 NF X 3/16
+836-A-8-4       HEX SET SC 10-32 NF X 1/4
+836-A-8-6       HEX SET SC 10-32 NF X 3/8
+836-A-8-8       HEX SET SC 10-32 NF X 1/2
+836-A-9-10      HEX SET SC 1/4-20 NC X 5/8
+836-A-9-12      HEX SET SC 1/4-20 NC X 3/4
+836-A-9-16      HEX SET SC 1/4-20 NC X 1
+836-A-9-20      HEX SET SC 1/4-20 NC X 1-1/4
+836-A-9-24      HEX SET SC 1/4-20 NC X 1-1/2
+836-A-9-4       HEX SET SC 1/4-20 NC X 1/4
+836-A-9-6       HEX SET SC 1/4-20 NC X 3/8
+836-A-9-8       HEX SET SC 1/4-20 NC X 1/2
+836-AD-11-6     Screw: SSS, 1/4-28 x .375 Half Dog
+836-A-M8-10     HEX SET SC M8 x 1.25 x 10MM
+836-ANL-14-10   HEX SET SC 3/8-16 X 5/8 NYLOK
+836-ANL-5-6     HEX SET SCREW 6-32 X 3/8 NYLOK
+836-B-11-16     ROUND HEAD SCREW 1/4-28 X 1
+836-B-11-4      BUTTON HCS 1/4-28 X 1/4 LONG
+836-B-11-8      ROUND HEAD SCREW 1/4-28 X 1/2
+836-B-12-10     BUTTON HCS 5/16-18 X 5/8 LONG
+836-B-12-12     BUTTON HCS 5/16-18 X 3/4 LONG
+836-B-12-8      ROUND HEAD SCREW 5/16-18 X 1/2
+836-B-5-4     Screw: BHCS, #6-32 x .250
+836-B-6-12    Screw: BHCS, #8-32 x .750
+836-B-6-16    Screw: BHCS, #8-32 x 1.000
+836-B-6-4     Screw: BHCS, #8-32 x .250
+836-B-6-5     Screw: BHCS, #8-32 x .313
+836-B-6-8     Screw: BHCS, #8-32 x .500
+836-B-8-10    BUTTON HCS #10-32 X 5/8 LONG
+836-B-8-16    BUTTON HCS #10-32 X 1 LONG
+836-B-8-4     ROUND HEAD SCREW 10-32 X 1/4
+836-B-8-5     BUTTON HCS #10-32 X 5/16 LONG
+836-B-8-6     BUTTON HCS #10-32 X 3/8 LONG
+836-B-8-8     BUTTON HCS #10-32 X 1/2 LONG
+836-B-9-6     BUTTON HCS 1/4-20 X 3/8 LONG
+836-B-9-8     BUTTON HCS 1/4-20 X 1/2 LONG
+836-B-M4-10   BUTTON HCS M4 X 10
+836-B-M4-6    BUTTON HCS M4 X 6
+836-B-M4-8    BUTTON HCS M4 X 8
+836-H-1-10    SLOT SET SCREW J-40 X 5/8
+836-H-1-12    SLOT SET SCREW J-40 X 3/4
+836-H-1-14    SLOT SET SC J-40 X 7/8
+836-H-1-2     SLOT SET SCREW J-40 X 1/8
+836-H-1-4     SLOT SET SCREW J-40 X 1/4
+836-H-1-5     SLOT SET SCREW J-40 X 5/16
+836-H-1-6     SLOT SET SCREW J-40 X 3/8
+836-H-1-8     SLOT SET SCREW J-40 X 1/2
+836-HB-8-4    SLOT SET SC 10-32 X 1/4 BRASS
+836-ST        SELF TAPPING SCREW 10-24 X 3/8
+837-10-10     SQ HEAD SET SCREW 1/4-24 X 5/8
+837-10-12     SQ HEAD SET SCREW 1/4-24 X 3/4
+837-10-14     SQ HEAD SET SCREW 1/4-24 X 7/8
+837-10-16     SQ HEAD SET SCREW 1/4-24 X 1
+837-10-18     SQ HEAD SET SCREW 1/4-24x1-1/8
+837-10-20     SQ HEAD SET SCREW 1/4-24x1-1/4
+837-10-22     SQ HEAD SET SCREW 1/4-24x1-3/8
+837-10-24     SQ HEAD SET SCREW 1/4-24x1-1/2
+837-10-26     SQ HEAD SET SCREW 1/4-24x1-3/4
+837-10-28     SQ HD SET SC 1/4-24 NS X 1-3/4
+837-10-4      SQ HEAD SET SCREW 1/4-24 X 1/4
+837-10-6      SQ HEAD SET SCREW 1/4-24 X 3/8
+837-10-8    SQ HEAD SET SCREW 1/4-24 X 1/2
+837-1-12    SQ HEAD SET SCREW J-40 X 3/4
+837-12-10   SQ HEAD SET SCREW 5/16-18 X 5/8
+837-12-12   SQ HEAD SET SCREW 5/16-18 X 3/4
+837-12-14   SQ HEAD SET SCREW 5/16-18 X 7/8
+837-12-16   SQ HEAD SET SCREW 5/16-18 X 1
+837-12-18   SQ HEAD SET SCREW 5/16-18 x 1-1/8
+837-12-20   SQ HEAD SET SCREW 5/16-18 x 1-1/4
+837-12-24   SQ HEAD SET SCREW 5/16-18 x 1-1/2
+837-12-26   SQ HEAD SET SCREW 5/16-18 X 1-3/4
+837-12-32   SQ HEAD SET SCREW 5/16-18 X 2
+837-12-6    SQ HEAD SET SCREW 5/16-18 X 3/8
+837-12-7    SQ HEAD SET SCREW 5/16-18x7/16
+837-12-8    SQ HEAD SET SCREW 5/16-18 X 1/2
+837-14-10   SQ HEAD SET SCREW 3/8-16 X 5/8
+837-14-12   SQ HEAD SET SCREW 3/8-16 X 3/4
+837-14-14   SQ HEAD SET SCREW 3/8-16 X 7/8
+837-14-16   SQ HEAD SET SCREW 3/8-16 X 1
+837-14-20   SQ HEAD SET SCREW 3/8-16x1-1/4
+837-14-24   SQ HEAD SET SCREW 3/8-16x1-1/2
+837-14-32   SQ HEAD SET SCREW 3/8-16 X 2
+837-14-40   SQ HEAD SET SCREW 3/8-16x2-1/2
+837-14-8    SQ HEAD SET SCREW 3/8-16 X 1/2
+837-1-6     SQ HEAD SET SCREW J-40 X
+837-1-7     SQ HD SET SC J-40 NS X 7/16
+837-1-8     SQ HD SET SC J-40 NS X 1/2
+837-18-12   SQ HEAD SET SCREW 1/2-13 X 3/4
+837-18-20   SQ HEAD SET SCREW 1/2-13x1-1/4
+837-18-32   SQ HEAD SET SCREW 1/2-13 X 2
+837-18-36   SQ HEAD SET SCREW 1/2-13x2-1/4
+837-1-9     SQ HD SET SC J-40 NS X 9/16
+837-2-10    SQ HEAD SET SCREW H-32 X 5/8
+837-21-16   SQ HEAD SET SCREW 5/8-11 X 1
+837-2-12    SQ HEAD SET SCREW H-32 X 3/4
+837-2-14    SQ HEAD SET SCREW H-32 X 7/8
+837-2-16    SQ HEAD SET SCREW H-32 X 1
+837-2-4     SQ HEAD SET SCREW H-32 X 1/4
+837-2-5     SQ HEAD SET SCREW H-32 X 5/16
+837-2-6     SQ HEAD SET SCREW H-32 X 3/8
+837-2-8    SQ HEAD SET SCREW H-32 X 1/2
+837-9-20   SQ HEAD SET SCREW 1/4-20x1-1/4
+838-16     PIN, HARD w/ FLAT 5/16 X 1
+838-17     PIN, HARD 5/16 X 2
+838-18     PIN, HARD 5/16 X 2-3/8
+838-20     PIN, HARDENED, SPECIAL
+838-23     PIN, SOFT 3/16 X 9/32
+838-24     PIN, SOFT 3/16 X 5/16
+838-25     PIN, SOFT 3/16 X 3/8
+838-26     PIN, SOFT 3/16 X 7/16
+838-27     PIN, SOFT 3/16 X 1/2
+838-28     PIN, SOFT 3/16 X 25/32
+838-3      PIN, HARD 5/16 X 1-7/16
+838-33     PIN, 5/16 X 1-1/8
+838-34     PIN, ADJ SLEEVE BLOCK
+838-35     PIN, SOFT 9/64 x 3/8
+838-36     PIN, HARD W/ FLAT 5/16 X 1-7/16
+838-4      PIN, HARD 5/16 X 1-5/16
+838-42     PIN, HARD 5/16 X 1-1/16
+838-44     PIN, HARD 1/4 X 7/8
+838-46     PIN, FRONT BOX BEARING
+838-5      PIN, HARD 3/8 X 1-3/8
+838-50     PIN, SOFT 3/32 X 1/4
+838-51     PIN, SOFT 3/32 X 25/32
+838-51-1   PIN, SOFT 3/32 X 1/2
+838-52     PIN, SOFT 1/8 X 3/16
+838-53     PIN, SOFT 1/8 X 9/32
+838-54     PIN, SOFT 1/8 X 3/8
+838-55     PIN, SOFT 1/8 X 7/16
+838-56     PIN, SOFT 1/8 X 1/2
+838-57     PIN, SOFT 1/8 X 5/8
+838-58     PIN, SOFT 1/8 X 3/4
+838-6      PIN, HARD 3/8 X 1-3/4
+838-60     PIN, SOFT 5/32 X 9/32
+838-61     PIN, SOFT 5/32 X 15/32
+838-62     PIN, SOFT 5/32 X 5/8
+838-63     PIN, SOFT 5/32 X 11/16
+838-64     PIN, SOFT 5/32 X 1-1/8
+838-65     PIN, SOFT 5/32 X 1-1/4
+838-66        PIN, SOFT 3/16 X 7/32
+838-67        PIN, SOFT 3/16 X 5/8
+838-68        PIN, SOFT 3/16 X .730/.731
+838-69        PIN, SOFT 3/16 X 3/4
+838-7         PIN, HARD GROOVED 5/16 X 1
+838-70        PIN, SOFT 3/16 X 1-1/8
+838-71        PIN, SOFT 1/4 X 3/8
+838-72        PIN, SOFT 1/4 X 1/2
+838-73        PIN, SOFT 1/4 X 5/8
+838-74        PIN, SOFT 1/4 X 3/4
+838-75        PIN, SOFT 1/4 X 7/8
+838-76        PIN, SOFT 1/4 X 1
+838-77        PIN, SOFT 1/4 X 1-1/4
+838-78        PIN, SOFT 1/4 X 1-1/2
+838-79        PIN, SOFT 1/4 X 2
+838-8         PIN, HARD 5/16 X 1-9/16
+838-80        PIN, SOFT 5/16 X 1/2
+838-81        PIN, HARD 5/16 X 13/16
+838-82        PIN, HARD 5/16 X 1-1/8
+838-83        PIN, HARD 5/16 X 1-1/4
+838-84        PIN, HARD 5/16 X 1-3/4
+838-84-1      PIN, HARD W/FLAT 5/16 X 1-3/4
+838-85        PIN, HARD 5/16 X 3
+838-86        PIN, HARD 5/16 X 4
+838-87        PIN, SOFT 3/8 X 2
+838-88        PIN, SOFT 1/2 X 1
+838-89        PIN, SOFT 7/32 X 3/4
+838-9         PIN, HARD 5/16 X 1-5/8
+838-B-4-1     PLUG, BRASS 1/8 X 1/16
+838-B-5-3     PIN, BRASS 5/32 DIA X 3/16 LG
+838-B-8-2     PIN, BRASS 1/4 DIA X 1/8 LG
+838-H-8-12    PIN, DOWEL HDN STEEL .250 X .75
+838-M10-40    PIN, M10 X 40MM
+838-SP-2-4    SPRING PIN 1/16 DIA. X 1/4
+838-SP-3-9    SPRING PIN 3/32 X 9/16
+838-SP-4-10   SPRING PIN 1/8 X 5/8 SPRING PIN 1/8 X
+838-SP-4-12   SPRING PIN 1/8 X 3/4
+838-SP-4-16   SPRING PIN 1/8 X 1
+838-SP-4-4    SPRING PIN 1/8 X 1/4
+838-SP-4-6    SPRING PIN 1/8 X 3/8
+838-SP-5-10   SPRING PIN 5/32 X 5/8
+838-SP-5-12   Pin: Spring, .156 dia. x .750
+838-SP-5-20   SPRING PIN 5/32 X 1-1/4
+838-SP-5-22   SPRING PIN 5/32 X 1-3/8
+838-SP-6-10   SPRING PIN 3/16 X 5/8
+838-SP-6-12   SPRING PIN 3/16 X 3/4
+838-SP-6-24   SPRING PIN 3/16 X 1-1/2
+838-SP-6-5    SPRING PIN 3/16 X 5/16
+838-SP-6-6    SPRING PIN 3/16 X 3/8
+838-SP-6-8    SPRING PIN 3/16 X 1/2
+838-SP-7-24   SPRING PIN 7/32 X 1-1/2
+838-SP-8-10   Pin: Spring, .250 dia. x .625
+838-SP-8-6    Pin: Spring, .250 dia. x 0.375
+838-SP-8-8    Pin: Spring, .250 dia. x 0.500
+839-1         0 X 1/2 TAPER PIN
+839-11        TAPER PIN #2 X 1
+839-12        PIN, TAPER 2 X 1-1/2
+839-13        PIN, TAPER 2 X 2
+839-15        PIN, TAPER 3 X 1
+839-16        PIN, TAPER 3 X 1-1/4
+839-17        PIN, TAPER #3 X 1-1/2
+839-18        PIN, TAPER 3 X 2
+839-19        PIN, TAPER #3 X 2-1/2
+839-2         PIN, TAPER 0 X 3/4
+839-21        PIN, TAPER #4 X 3/4
+839-22        PIN, TAPER 4 X 1-1/4
+839-23        PIN, TAPER #4 X 1-3/8
+839-24        PIN, TAPER #4 X 1-1/2
+839-25        PIN, TAPER 4 X 1-3/4
+839-26        PIN, TAPER 4 X 2
+839-27        PIN, TAPER 4 X 2-1/2
+839-28        PIN, TAPER #4 X 3
+839-3         PIN, TAPER #0 X 1
+839-31        PIN, TAPER 5 X 1
+839-32        PIN, TAPER 5 X 1-1/8
+839-33        PIN, TAPER 5 X 1-1/4
+839-34        PIN, TAPER 5 X 1-3/8
+839-35        PIN, TAPER 5 X 1-1/2
+839-36        PIN, TAPER #5 X 1-3/4
+839-37        PIN, TAPER #5 X 2
+839-38        PIN, TAPER 5 X 2-1/4
+839-39        PIN, TAPER #5 X 2-1/2
+839-4         PIN, TAPER 0 X 1-1/2
+839-40        PIN, TAPER #5 X 2-3/4
+839-41        PIN, TAPER 5 X 3
+839-43        PIN, TAPER #6 X 1
+839-44        PIN, TAPER 6 X 1-1/4
+839-45        PIN, TAPER #6 X 1-1/2
+839-46        PIN, TAPER #6 X 1-3/4
+839-47        PIN, TAPER #6 X 2
+839-48        PIN, TAPER 6 X 2-1/4
+839-49        PIN, TAPER 6 X 2-1/2
+839-50        PIN, TAPER 6 X 2-3/4
+839-51        PIN, TAPER 6 X 3
+839-53        PIN, TAPER 7 X 2-1/4
+839-54        PIN, TAPER #7 X 3-1/2
+839-56        PIN, TAPER 8 X 3-1/2
+839-6         PIN, TAPER 1 X 1
+839-7         PIN, TAPER 1 X 1-1/4
+839-8         PIN, TAPER 1 X 1-1/2
+839-9         PIN, TAPER 1 X 2
+839-D         PIN, TAPER CHUCK LEVER
+839-S         PIN, STRAIGHT CHUCK LEVER
+840-10        NUT, 1/4-24
+840-1-11      CHECK NUT 1/4-28
+840-1-13      CHECK NUT 5/16-24
+840-1-13-LH   CHECK NUT, LH 5/16-24
+840-1-15      CHECK NUT 3/8-24 (RH)
+840-1-17      CHECK NUT 7/16-20
+840-1-19      CHECK NUT 1/2-20 X 7/16
+840-1-19-1    CHECK NUT 1/2-20 X 5/16
+840-12        NUT, HEX 5/16-18
+840-1-24      CHECK NUT 3/4-16
+840-14        NUT, HEX 3/8-16
+840-16-1      NUT, 7/16-14 X 1/4
+840-18        NUT, HEX 1/2-13
+840-18-1      NUT, THIN 1/2-13
+840-20       NUT, HEX 9/16-12
+840-21       NUT, 5/8-11
+840-23       NUT, 3/4-10
+840-5        NUT, HEX 6-32
+840-6        NUT, 8-32
+840-8        NUT, HEX 10-32
+840-9        NUT, HEX 1/4-20 UNC-3B
+840-AN-18    NUT 1/2-13 ALLEN
+840-CC1-16   SHAFT COLLAR (1.000)
+840-CC2-16   CLAMP COLLAR 2pc 1.000 ID 1.75 OD .500 W
+840-CL-18    COLLAR CLAMP 1.125 HOLE
+840-CP-1     PIN, COTTER 1/16 X 1/2
+840-CP-2     PIN, COTTER 1/16 X 1-1/2
+840-CP-3     PIN, COTTER 3/32 X 1-1/2
+840-CP-4     PIN, COTTER 1/8 X 1
+840-CP-5     PIN, COTTER 1/8 X 1-1/2
+840-CP-6     PIN, COTTER 1/8 X 1-3/4
+840-CP-7     PIN, COTTER 5/32 X 1-1/2
+840-CT-24    3/4-16 CLAMP COLLAR
+840-F-11     HEX LOCKNUT 1/4-28
+840-F-12     HEX LOCKNUT 5/16-18
+840-F-13     HEX LOCKNUT 5/16-24
+840-F-14     HEX LOCKNUT 3/8-16
+840-F-15     HEX LOCKNUT 3/8-24
+840-F-16     HEX LOCKNUT 7/16-14
+840-F-17     HEX LOCKNUT 7/16-20
+840-F-18     HEX LOCKNUT 1/2-13
+840-F-19     HEX LOCKNUT 1/2-20
+840-F-22     HEX LOCKNUT 5/8-18
+840-F-24     HEX LOCKNUT 3/4-16
+840-M12      NUT, HEX M12
+840-M5       NUT, HEX M5
+840-N-00     LOCKNUT, STANDARD N-00
+840-N-01     LOCKNUT, STANDARD N-01
+840-N-02     LOCKNUT, STANDARD N-02
+840-N-03     LOCKNUT, STANDARD N-03
+840-N-04     LOCKNUT, STANDARD N-04
+840-N-05     LOCKNUT, STANDARD N-05
+840-N-06     LOCKNUT, STANDARD N-06
+840-NT-03   LOCKNUT, NT-03
+840-RE-10   RETAINING RING: 0.375 x .042W EXT MHS
+840-RE-12   RETAINING RING: 0.875 x .042W EXT
+840-RE-2    RETAINING RING: 0.750 x .042W EXT
+840-RE-20   RETAINING RING
+840-RE-21   RETAINING RING
+840-RE-22   RETAINING RING: 0.625 x .050W EXT HD
+840-RE-25   RETAINING RING: 0.375 x .035W EXT KLIPR
+840-RE-3    RETAINING RING .750 SHAFT
+840-RE-36   RETAINING RING .984 SHAFT
+840-RE-37   RETAINING RING .500 SHAFT
+840-RE-38   RETAINING RING .250 SHAFT
+840-RE-39   RETAINING RING .750 SHAFT
+840-RE-4    RETAINING RING 1.000 SHAFT
+840-RE-5    RETAINING RING: 0.375 x .025W EXT
+840-RE-6    RETAINING RING: 0.500 x .050W EXT KLIPR
+840-RE-8    RETAINING RING: 0.500 x .035W EXT INV
+840-RE-9    RETAINING RING: 0.500 x .035W EXT
+841-10      5/8 WASHER
+841-12      3/4 WASHER
+841-3       3/16 WASHER
+841-3-6     3/8 EXTERNAL TOOTH LOCK-WASHER
+841-4       WASHER, 1/4
+841-4-1     WASHER MOD, 1/4
+841-5       WASHER, 5/16
+841-6       WASHER, 3/8
+841-7       WASHER, 7/16
+841-8       WASHER, 1/2
+841-9       WASHER, 9/16
+841-LW-10   WASHER, LOCK 5/8
+841-LW-2    WASHER, LOCK #8
+841-LW-4    WASHER, LOCK 1/4
+841-LW-5    WASHER, LOCK 5/16
+841-LW-6    WASHER, LOCK 3/8
+841-LW-7    WASHER, LOCK 7/16
+841-LW-8    WASHER, LOCK 1/2
+841-LW-9    WASHER, LOCK 9/16
+841-S-4     WASHER, FLAT SOFT 1/4
+841-S-5     WASHER, FLAT SOFT 5/16
+841-W-00    WASHER, STANDARD LOCK W-00
+841-W-01    WASHER, STANDARD LOCK W-01
+841-W-02    WASHER, STANDARD LOCK W-02
+841-W-03    WASHER, STANDARD LOCK W-03
+841-W-04    WASHER, STANDARD LOCK W-04
+841-W-05    WASHER, STANDARD LOCK W-05
+841-W-06    WASHER, STANDARD LOCK W-06
+841-W-07    WASHER, STANDARD LOCK W-07
+841-W-10    WASHER, STANDARD LOCK W-10
+842-1       TOOL SPINDLE SPRING 10
+842-10      CLUTCH SPRING 1
+842-11      STOCK FEED SPRING 9/16
+842-16      PAWL SPRING 2-1/2
+842-17      CROSS SLIDE SPRING 5-1/2
+842-19      CROSS SLIDE SPRING 7-3/4
+842-19-1    CONNECTING SINK SPRING 6
+842-21      SPRING OILER 844-11-SA7/32
+842-22      CONNECTING LEVER SPRING 3-1/4
+842-22-1    SPRING CONNECTING LEVER 3 1/8
+842-29      RECESS HOLDER SPRING 1
+842-3       SPRING STARTING LEV CL 2 1/2
+842-37      EJECTOR SPRING 2
+842-4-1     TOOL ARM SPRING 3
+842-43      SPRING SPEC TOOL ARM
+842-46      SPRING DETENT 11/16
+842-7       SPRING CLAMPING 4
+842-P-12    SPRING, COMPRESSION
+843-10-14   KEY 1/8 X 3/16 X 7/8
+843-10-8    KEY 1/8 X 3/16 X 1/2
+843-1-14    KEY 1/8 X 1/8 X 7/8
+843-1-20    KEY 1/8 X 1/8 X 1-1/4
+843-12-10   KEY 3/32 SQ. X 5/8 LG
+843-12-12   KEY 3/32 SQ. X 3/4 LG
+843-1-4     KEY 1/8 X 1/8 X 1/4 LG
+843-14-40   KEY 3/8 X 3/8 X 2-1/2
+843-2-10    KEY 3/16 X 3/16 X 5/8
+843-2-12    KEY 3/16 X 3/16 X 3/4
+843-2-14    KEY 3/16 X 3/16 X 7/8
+843-2-16    KEY 3/16 X 3/16 X 1
+843-2-18    KEY 3/16 X 3/16 X 1-1/8
+843-2-20    KEY 3/16 X 3/16 X 1-1/4
+843-2-24    KEY 3/16 X 3/16 X 1-1/2
+843-2-26    KEY 3/16 X 3/16 X 1-5/8
+843-2-28    KEY 3/16 X 3/16 X 1-3/4
+843-2-32    KEY 3/16 X 3/16 X 2
+843-2-36    KEY 3/16 X 3/16 X 2-1/4
+843-2-38    KEY 3/16 X 3/16 X 2-3/8
+843-2-40    KEY 3/16 X 3/16 X 2-1/2
+843-2-46    KEY 3/16 X 3/16 X 2-7/8
+843-2-48    KEY 3/16 X 3/16 X 3
+843-2-52    KEY 3/16 X 3/16 X 3-1/4
+843-2-58    KEY 3/16 X 3/16 X 3-5/8
+843-2-6     KEY 3/16 X 3/16 X 3/8
+843-2-8     KEY 3/16 X 3/16 X 1/2
+843-2-84    KEY 3/16 X 3/16 X 5-1/4
+843-2-96    KEY 3/16 X 3/16 X 6
+843-3-24    KEY 3/16 X 3/8 X 1-1/2
+843-4-10    KEY 1/4 X 1/4 X 5/8
+843-4-13    KEY 1/4 X 1/4 X 13/16
+843-4-14    KEY 1/4 X 1/4 X 7/8
+843-4-16    KEY 1/4 X 1/4 X 1
+843-4-18    KEY 1/4 X 1/4 X 1-1/8
+843-4-20    KEY 1/4 X 1/4 X 1-1/4
+843-4-22    KEY 1/4 X 1/4 X 1-3/8
+843-4-24    KEY 1/4 X 1/4 X 1-1/2
+843-4-28    KEY 1/4 X 1/4 X 1-3/4
+843-4-30    KEY 1/4 X 1/4 X 1-7/8
+843-4-32    KEY 1/4 X 1/4 X 2
+843-4-36    KEY 1/4 X 1/4 X 2-1/4
+843-4-38    KEY 1/4 X 1/4 X 2-3/8
+843-4-4     KEY 1/4 X 1/4 X 1/4
+843-4-8     KEY 1/4 X 1/4 X 1/2
+843-4-94    KEY; JACK SHAFT PULLEY
+843-50-32   KEY 1/2 X 1/2 X 2
+843-5-17    KEY 1/4 X 5/16 X 1-1/16
+843-5-24    KEY 1/4 X 5/16 X 1-1/2
+843-5-32    KEY 1/4 X 5/16 X 2
+843-6-28    KEY 1/4 X 1/2 X 1-3/4
+843-7-38     KEY 1/4 X 5/8 X 2-3/8
+843-8-147    KEY 5/16 X 5/16 X 9-3/16
+843-8-16     KEY 5/16 X 5/16 X 1
+843-8-22     KEY 5/16 X 5/16 X 1-3/8
+843-8-24     KEY 5/16 X 5/16 X 1-1/2
+843-8-27     KEY 5/16 X 5/16 X 1-11/16
+843-8-30     KEY 5/16 X 5/16 X 1-7/8
+843-8-32     KEY 5/16 X 5/16 X 2
+843-8-36     KEY 5/16 X 5/16 X 2-1/4
+843-9-40     KEY 1/4 X 3/8 X 2-1/2
+843-H-1-16   KEY HARD
+843-W-11     WOODRUFF KEY (607) 3/16 X 7/8
+843-W-13     WOODRUFF KEY (608) 3/16 X 1
+843-W-15     WOODRUFF KEY (808) 1/4 X 1
+843-W-18     WOODRUFF KEY (809) 1/4 X 1-1/8
+843-W-3      WOODRUFF KEY (404) 1/8 X 1/2
+843-w-5      WOODRUFF KEY (405) 1/8 X 5/8
+843-W-61     WOODRUFF KEY (605) 3/16 X 5/8
+843-W-7      WOODRUFF KEY (406) 1/8 X 3/4
+843-W-9      WOODRUFF KEY (606) 3/16 X 3/4
+843-W-91     WOODRUFF KEY (806) 1/4 X 3/4
+844-11-SA    OILER FITTINGS
+844-12       GREASE FITTINGS
+844-8        FITTING 5/16-32 STR
+844-9        ANGLE OILER FITTING
+848-1        WRENCH FOR TURNBUCKLE NUTS
+848-3        FEED FINGER WRENCH
+848-474      SPANNER WRENCH w/HOOK
+848-484      SPANNER WRENCH w/PINS
+848-B        FEED TUBE WRENCH BLOCK
+849-10       PUMP PARTS SPRING
+849-26       PUMP PARTS GEAR SHAFT
+849-27       PUMP PARTS GEAR SHAFT
+849-28,29    PUMP PARTS GEARS
+849-30-1     PACKING FLANGE
+849-45-1     PUMP PARTS PACKING (2 FOOT LONG PIECE)
+849-49       PUMP PARTS GASKET
+849-50       PUMP PARTS POPPET
+849-52       PUMP PARTS DISC RELF SPRNG BLK
+849-53            PUMP PARTS VALVE BODY
+849-55            PUMP PARTS SCREW
+849-56            PUMP PARTS SPRING
+849-57            PUMP PARTS GASKET - LARGE
+849-58            PUMP PARTS GASKET - SMALL
+849-60-RK         CUTTING OIL PUMP REPAIR KIT
+849-60-SA         PUMP BODY PUMP 1850LPO TYPE 5
+849-61            Pump Face Plate
+849-9             PITCH CHAIN 1/2" X 27"
+849-9-L           CHAIN LINK
+850-1             WRENCH 1/4"
+850-2             WRENCH 5/16"
+850-4             WRENCH 3/8"
+888-1             STOCK STOP SCREW
+888-2             STOCK STOP SCREW - LONG
+897-1             CHUCK ADJ NUT WASHER
+8-SA              REV HEAD, BASIC (Blocks & Index Gear)
+8-SA_OS_8790      OVERSIZE 8-SA HEAD 8.7900-8.7895 Dia
+904-2             LATCH
+9-27_OS_8790      OVERSIZE 9-27 HEAD +40 THOU OVERSIZED
+934-R             PINION GEAR - REPAIR
+9351-1            BELT, 225-L-100 1"
+938-1             Clutch Body Screw
+991-1             SLEEVE
+A-2835            BIJUR STRAIGHT ADAPTER
+A34DAV3RD         134SA,Davenport,3rd Position
+A34DAV4TH         134SA,Davenport,4th Position
+B-60              V-BELT (2 PER SET)
+B-60-4            V-BELT (4 PER SET)
+BORE & BAND       BORE AND BAND - CUST PROPERTY
+BORE & BAND 8SA   BORE & BAND WITH NEW 8-SA
+DL31              Links 1 3/8 (1.3750)
+DL33              Links 1 13/32 (1.4063)
+DL35              Links 1 7/16 (1.4375)
+HML-6             HEIM END LINK - L.H.
+HMR-6             HEIM END LINK - R.H.
+HP-8-050-AG-SA    HP Head -Reg- Aligning Gears - Std Bed
+HP-8-100-AG-SA    HP Head -O/S- Aligning Gears - Reg Bed
+HP-8-100-SS-SA    HP Head -O/S- Spin. Stopping - Reg Bed
+HTK-SA            HAND TOOL KIT
+INSTRUCTION BK    INSTRUCTION BOOK, MODEL B - 1983 Edition
+LX1-1-1/8         FLANGE BEARING
+MB-102-100        PUMP SPROCKET
+MB-102-11         SPROCKET 24T
+MB-102-32         LARGE GEAR
+MB-102-33-1       PINION GEAR 16P 28T
+MB-102-34         SHAFT
+MB-102-35         BEARING
+MB-102-36         PLATE
+MB-102-37         BRACKET
+MB-102-38         PLATE
+MB-102-39         SUPPORT
+MB-102-44         COUPLING SHAFT
+MB-102-45         GUARD
+MB-187-1&2        HAND WHEEL SHAFT BRAKE
+MB-187-10         BRAKE LEVER PIN
+MB-187-3          BRAKE DRUM
+MB-187-4          BRAKE LEVER
+MB-187-6          BRAKE LEVER
+MB-187-7          CONNECTING ROD
+MB-187-9          PIN
+MB-187-SA         HAND WHEEL BRAKE ASSY -REG BED
+MB-18-LA-22       STOP SPACER 2.56 OAL
+MB-18-LA-22-2     STOP SPACER 1.41 OAL
+MB-18-LA-22-24    STOP SPACER 1.88 OAL
+MB-19             WASHER
+MB-2              BELT GUARD
+MB-20             WASHER
+MB-213-1          TOOL RACK
+MB-22             MOTOR BRACKET FULCRUM
+MB-226-1          CLOSING RING
+MB-226-10         SLEEVE - LONG
+MB-226-10-1       BUSHING
+MB-226-12         KEY
+MB-226-150        OIL DRIP
+MB226-160-10-SA   THREAD ATT - RETROFIT
+MB-226-160-3      CLUTCH COLLAR
+MB-226-160-4      STEEL BALL (.344 DIA)
+MB-226-16-2        INTERMEDIATE GEAR 28T
+MB-226-16-3        STEM, INTERMEDIATE GEAR
+MB-226-16-4        GEAR, STL INTERMEDIATE 28T
+MB-226-16-4-SA     28T STL THRD GEAR & SHFT ASSEM
+MB-226-165         INNER CLOSING RING
+MB-226-165-2       CLUTCH CLOSING RING
+MB-226-165-SA      CLUTCHES - DISC STYLE ASSEMBLY
+MB-226-16-SA       INTERMEDIATE GEAR 28T SUB ASSEMBLY
+MB-226-2-4         ADJ SLEEVE
+MB-226-2-5         ADJ BLOCK SLEEVE
+MB-226-4           THREADING CLUTCH SLEEVE
+MB-226-5           NUT
+MB-226-54-16       REV SPINDLE-REG BED 1.000 HOLE SPINDLE
+MB-226-54-17       THREADING SPINDLE - EXT BED
+MB226-54-17-1SA    REV THREAD SPIN ASSM (EXT BED)
+MB226-54-17-2SA    REV DRILL SPIN    (EXT BED)
+MB226-54-17-3SA    REV SUPPORT SPIN (EXT BED)
+MB226-54-17-4SA    REV BROACH SPIN ASSM (EXT BED)
+MB226-54-17-6SA    REV SPIN ASSMBLY-LESS GEAR & BOX-EXT BED
+MB226-54-17-SA     REV SPIN, SLEEVE, BOXES (EXT BED)
+MB-226-54-2        THREADING SPINDLE
+MB226-54-2-1-SA    REV THREAD SPIN (REG BED)
+MB226-54-2-2-SA    REV DRILL SPINDLE (REG BED)
+MB226-54-2-3-SA    REV SUPPORT SPINDLE (REG BED)
+MB226-54-2-4-SA    REV BROACH SPINDLE (REG BED)
+MB-226-54-2-SA     THREADING SPINDLE ASSY ONLY
+MB-226-54-3        THREADING SPINDLE SLEEVE
+MB-226-54-3K       Key, Spin Sleeve
+MB-226-54-4        SPINDLE SLEEVE NUT
+MB-226-54-5        SPINDLE PLUG
+MB-226-54-5-1      PLUG SPINDLE
+MB-226-54-60       QCT Revolving Tool Spindle
+MB226-54-60-2-SA   REV DRILL SPINDLE QCT (REG BED)
+MB-226-54-60-SA    THREADING SPINDLE QCT ASSY ONLY
+MB-226-54-61       QCT Revolving Tool Spindle (Ext Bed)
+MB-226-55          CLUTCH LOCK
+MB-226-5-P         PIN
+MB-226-6           ADJUSTING NUT
+MB-226-8           NUT
+MB-226-9         SLEEVE - SHORT
+MB-226-9-1       BUSHING
+MB-226-SAC1      THREAD ATT - COMPLETE W/DISC CLUTCH
+MB-227           THRUST PLATE
+MB-228           SPACER - LARGE
+MB-229           SPACER - SMALL
+MB-23            MOTOR MOUNT OLD STYLE
+MB-23-2          NEW STYLE MOTOR MOUNT ARM
+MB-233           COVER - MB THREADING GEAR
+MB-281-7         SPRING BRACKET
+MB-2-SL-SA       SPIN LOCATING ATT
+MB-3             BELT GUARD COVER
+MB-38            OUTER PLATE
+MB-380-2         Revolving Head Support Ring
+MB-380-4         REV HEAD RING SUPPORT 4-1/2 FD
+MB-381-8         CENTER SUPPORT 1-1/8
+MB-382-8         INNER CARRIER 1-1/8
+MB-387-1,-3,-4   UPPER GEAR GUARD
+MB-387-2         LOWER GEAR GUARD
+MB-387-3         REMOVABLE GUARD
+MB-387-4         REMOVABLE GUARD
+MB-387-5         REMOVABLE GUARD
+MB-39            THRUST PLATE
+MB-40            ANCHOR
+MB-41            COMPOUND GEAR 32T
+MB-4-1           MAIN MOTOR BRACKET
+MB-4-1-SA1       ASSEM MAIN MOTOR BRKT 215T NF
+MB-42            OILER BRACKET
+MB-426           WORK CHUTE EXTENSION
+MB-43            DRIVE PULLEY
+MB-500-50        OIL GUARD SUPPORT
+MB-500-55-F      FRONT SIDE GUARD
+MB-500-55-R      REAR SIDE GUARD
+MB-500-56-1      OVERHEAD GUARD - SIDE PIECE
+MB-500-56-3      OVERHEAD GUARD - SIDE PIECE
+MB-500-56-4      DZUS SPRING RECEPTACLE
+MB-500-56-5      DZUS WING FASTENER
+MB-500-56-6      TRANSOM CATCH
+MB-500-56-SA     OVERHEAD GUARD ASSY (complete weldment)
+MB-5209-1-56      FEED TUBE; 1-PC 7/8 RD
+MB-5209-2-48      FEED TUBE, 1-PC 3/4 HEX
+MB-5-B            STRAINER BASKET
+MB-5-F            FLAT SCREEN
+MB-635-13         EXTENSION: BARREL CHUCKING
+MB-635-16-1       BALL CHUCKING COLLAR
+MB-635-21         BALL CHUCKING INNER SLEEVE
+MB-635-24         BALL CHUCKING EXTENSION
+MB-635-25         WIRE RING
+MB-635-30         OUTER SLEEVE - BALL CHUCK
+MB-635-30-1-LSA   EXT O/T/S CHUCK MECH - EXT BED
+MB-635-30-1-SA    EXT O/T/S CHUCK MECH - REG BED
+MB-635-30-L-SA    REG O/T/S CHUCK MECH - EXT BED
+MB-635-30-SA      REG O/T/S CHUCK MECH - REG BED
+MB-635-31-1       BALL CHUCKING COLLAR - THIN
+MB-635-32-1       BALL CHUCKING COLLAR - WIDE
+MB-7              FACE PLATE
+MB-9              DRIVE SHAFT - LONG
+MB-9-16           DRIVE SHAFT - (EXTENDED BED)
+MB-994-P          PIN
+MBCD-1-3          BRACKET
+MBCD-2            GUARD
+MBCD-20           IDLER GEAR 20T
+MBCD-20-20        MOTOR GEAR 20T
+MBCD-28-1         MOTOR GEAR 28T
+MBCD-28-2         GEAR, IDLER 28T 12P
+MBCD-28-3         SHAFT
+MBCD-28-4         IDLER SHAFT BUSHING
+MBCD-3            DRILL SPINDLE - 3RD POS
+MBCD-40           GEAR MOTOR 40 T
+MBCD-5            KEY
+MBCD-61-11        HEAD BUSHING
+MBCD-61-12        BUSHING
+MBCD-61-13        BUSHING
+MBCD-61-14        WASHER
+MBCD-61-15        GUIDE ROD
+MBCD-61-16-2      PUSHER ROD
+MBCD-61-17        PUSHER ROD PLATE
+MBCD-61-20        GEAR 14T
+MBCD-61-21         CHUCK NUT
+MBCD-61-30         UPPER/LOWER CO'SINK BRACKET
+MBCD-61-30-SA      INSIDE CO'SINK BRACKET PARTS
+MBCD-61-30-SA-1    INSIDE CO'SINK 3RD POS RETRO ASSEMBLED
+MBCD-61-32         GEAR GUARD
+MBCD-61-36         HOUSING PLATE
+MBCD-61-41         SPRING
+MBCD-61-42         GUARD CHIP
+MBCD-61-5          SPINDLE QUILL
+MBCD-61-6          DRIVING GEAR 32T
+MBCD-61-7          GEAR 20T
+MBCD-61-8-1        SPINDLE
+MBCD-7             PIVOT PIN
+MBCD-9             DRILL BUSHING HOLDER
+MBCD-P12-21        GEAR, IDLER 21T
+MBCD-P12-24        GEAR, IDLER 24T
+MBCD-P12-32        GEAR, IDLER 21T
+MBLA-118           BUSHING, CAM LEVER
+MBLA-12            CAM LEVER STUD - 5TH POS
+MBLA-191           LEVER
+MBLA-192           LINK
+MBLA-194-1         PIN
+MBLA-196-1         CAM LEVER
+MBLA-196-10        SPRING PIN
+MBLA-196-11        LINK
+MBLA-196-11-L      LINK - EXT BED
+MBLA-196-12        CYLINDER MOUNT
+MBLA-196-15-10     AIR REGULATOR W/NUT
+MBLA-196-15-14     BRACKET REGULATOR
+MBLA-196-15-6      STREET ELBOW
+MBLA-196-2         LEVER
+MBLA-196-3         SWITCH BLOCK
+MBLA-196-35-1      BRACKET STOP
+MBLA-196-35-1-SA   DECLUTCH & BRAKE LIMIT SWITCH KIT
+MBLA-196-35-2      BRACKET SWITCH
+MBLA-196-35-3      CONNECTING LINK
+MBLA-196-35-4N     NUT MOUNTING; AIR CYLINDER
+MBLA-196-35-6      GUARD
+MBLA-196-35-SA     DECLUTCH & BRAKE MECHANISM
+MBLA-196-4       SWITCH PLATE
+MBLA-196-40-SA   SPLIT LEVER LOAD NO BRAKE ATT.
+MBLA-196-5       SWITCH RAMP
+MBLA-196-5-SA    AUTOMATIC SHUTOFF
+MBLA-196-7       LINK STARTING LEVER
+MBLA-196-8       PLATE RATCHET
+MBLA-196-9       BLOCK RATCHET
+MBLA-196-SA      SWING ARM LOADING SHUTOFF ATT
+MBLA-52-2        SPEC FEED SLIDE ROLLER GUIDE
+MBLA-53          BUSHING SQUARE
+MBLA-53-1        BUSHING
+MBLA-54          OUTER SUPPORT SLIDE ROD
+MBLA-55          SLIDE ROD EJECTOR - REG BED
+MBLA-55-1        EJECTOR CAM SLIDE ROD; EXT BED
+MBLA-55-2        SPEC EJECTOR CAM SLIDE ROD
+MBLA-56          SLEEVE
+MBLA-56-2        SLIDE ROD SLEEVE
+MBLA-84          BRAKE DRUM
+MBMA-10          BUSHING
+MBSF-1           HOUSING
+MBSF-11          THRUST PLATE
+MBSF-12          CAM SHAFT EXTENSION
+MBSF-13          CAM CARRIER
+MBSF-14          KEY
+MBSF-15          HEAD LEVER SHAFT
+MBSF-16-4        MOTOR PINION 35 T
+MBSF-17-1        GEAR 25T
+MBSF-18          IDLER SHAFT
+MBSF-20          PLATE
+MBSF-21-1        COVER
+MBSF-22          END PLATES
+MBSF-24-D        THROWOUT
+MBSF-25          BLOCK
+MBSF-26          NUT
+MBSF-27          CAM
+MBSF-28          SECOND FEED CLUTCH
+MBSF-31          WORM SHAFT BUSHING
+MBSF-6           BUSHING
+MBSH-14-12       SEAL
+MBSH-15-23-12   RETRACTOR
+MBSH-15-23-62   RETRACTOR
+MBSH-15-23-8    RETRACTOR
+MBSH-15-79      NYLON PULLEY
+MBSL-1          CAM LEVER; SPEC
+MBSL-103        ANCHOR; SPEC
+MBSL-2          INTERMEDIATE LEVER
+MBSL-200-SA     SPINDLE LOCATING ATT REG BED
+MBSL-201        SPINDLE LOCATING GEAR 40T
+MBSL-201-1      GEAR INTERMEDIATE 40T
+MBSL-202        DRIVER GEAR 16T
+MBSL-204        SHAFT
+MBSL-205        SLEEVE
+MBSL-215        SPEC DRIVE GEAR 36T
+MBSL-250-1      IDLER GEAR 20T 8P
+MBSL-250-2      THRUST BEARING
+MBSL-250-4      BEARING
+MBSL-250-5      SPEC SPINDLE GEAR 20T
+MBSL-250-7      CENTER DRIVE IDLER GEAR 28T 8P
+MBSL-250-8      CENTER DRIVE BEARING
+MBSL-256-SA     SPEC SPINDLE LOCATING ATT
+MBSL-258-2      IDLER BEARING
+MBSL-4          LEVER
+MBSL-50-1       X-MACH BRACKET
+MBSL-50-2       FULCRUM
+MBSL-5-1        FULCRUM
+MBSL-7          ROD, SPINDLE LOCATE LEVER; SPEC
+MBSL-7-L        ROD LEVER
+MBSS-10         THRUST WASHER; SPEC
+MBSS-17         COLLAR
+MC-2124         REV HEAD THRUST ADJ RING
+MC-2125         REV HEAD THRUST PIN
+MC-343          CHIP HOPPER
+MC-343-1        CHIP HOPPER FOR AUTO SHUTOFF
+MC-44-1         CAM LEVER
+MC-44-2         CAM LEVER EXTENSION
+MC-44-3         BUSHING
+MC-507          WASHER, THRUST
+MC-77-B         BUSHING, CAM LEVER; SPEC
+MH-100            FRONT BEARING HOUSING
+MH-100-2          WORK SPINDLE BOX ONLY
+MH-100-3          NUT
+MH-100-34         WORK SPINDLE BOX - BRONZE FRONT BEARING
+MH-100-34-FS      WORK SPINDLE BOX - FAST START
+MH-100-34-SP      WORK SPINDLE BOX - PRECISION FRONT
+MH-100-34-T       WORK SPINDLE BOX - THREADED
+MH-100-SA         WORK SPINDLE BOX ASSEMBLY
+NC41011           Idler Sprocket
+NC41012           Roll Sprocket
+NC41032-26        Chain: Roller, .1475P x 26 Links
+OK-22 X 1/2       PULLEY - 45 CYCLE BIJUR
+OK-30 X 1/2       PULLEY - 60 CYCLE
+OK-35 X 1/2       PULLEY - LUBE PUMP 75 CYCLE
+OST               OPERATOR'S SET-UP TAPES - 7 VHS TAPES
+OST-DVD           Setup Training DVD - Model B
+OST-M             Operator Setup Manual
+OTP-DVD           Operator Training DVD - General Operator
+OTP-M             OPERATOR'S TRAINING MANUAL
+OTP-T             TRAINING TAPES - GENERAL OPERATING
+P-1-1-1/8         PULLEY BUSHING
+P-1-1-3/8         PULLEY BUSHING
+P-39              REDUCER 1/2 X 1/4
+P-41              VALVE
+P-41-11           CHECK VALVE - 1"
+P-41-2            COOLANT MANIFOLD
+P-41-4            GAS COCK
+P-41-5            Flare Nut (3/8 Pipe)
+P-41-6-2          FILTER ELEMENT
+P-41-6-SA         COOLANT LINE FILTER ASSY
+P-89              HOSE W/FITTINGS
+P-89-1            Adapter
+PARTS LIST BOOK   PARTS LIST BOOK
+PLUG - ORANGE     PLASTIC PLUG FOR 9-27 (.750 Dia Hole)
+PLUG - YELLOW     PLASTIC PLUG FOR 9-27 (.563 Dia Hole)
+Q1-1-1/8          DRIVE SHAFT PULLEY BUSHING
+Q1-1-3/8          MOTOR PULLEY BUSHING
+R-2098/MH100-2    REPAIR 2098 & REPLACE BRZ BRG
+R-2098/MH100-34   REPR 2098 W/STD ONE PC FRT BOX
+R-2098/MH10034F   REPR 2098 W/F START ONE PC BOX
+R-2098/MH10034T   REPR 2098 W/ONE PC FRT BOX THREADED
+R-2098-23-SA      REPAIR NEEDLE BEARING SPINDLE
+R-2098-SA/MH      REPR 2098-SA W/CUST BX(MH-100)
+R-2102/MH100-2    REPAIR 2102 & REPLACE BRZ BRG
+R-2102/MH100-34   REPR 2102 W/STD ONE PC FRT BOX REPAIR
+R-2102/MH10034F   REPR 2102 W/F START ONE PC BOX
+R-2102/MH10034T   REPR 2102 W/ONE PC FRT BOX THREADED
+R-2102-13-SA      REPAIR NEEDLE BEARING SPINDLE
+R-2102-SA/MH      Repair 2102 W/CUST BOX (MH-100)
+R-2486-2-SA       REPAIR SPINDLE STOP CLUTCH (1 UNIT)
+SB-2446-1         LUBE PUMP
+SB-9L             MOTOR SHAFT - LONG
+TOOL HOLDER CAT   TOOL HOLDER CATALOG
+WORLD OF ATTACH   WORLD OF ATTACHMENT BOOK
+

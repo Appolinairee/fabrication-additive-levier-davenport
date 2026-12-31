@@ -75,7 +75,8 @@ def entree_arrondie(radius, arrondi, origin, axis="Y"):
 def build(p):
     base = p["epaisseur_base"]
     tall = p["epaisseur_cadre"]
-    if min(p[k] for k in p if k != "statut") <= 0:
+    nums=[v for v in p.values() if isinstance(v,(int,float)) and not isinstance(v,bool)]
+    if min(nums) <= 0:
         raise ValueError("Les paramètres numériques doivent être positifs.")
     if not (base < p["epaisseur_grand_bossage"] <= tall and base < p["epaisseur_oeillet"] <= tall):
         raise ValueError("Épaisseurs incompatibles : base < bossages <= cadre.")
@@ -98,16 +99,18 @@ def build(p):
         .lineTo(-30,head).close().extrude(80,both=True))
     part = blank.intersect(envelope)
     # Le disque atteint le contour du talon : pas de fausse collerette périphérique.
-    part = part.union(cq.Workplane("XY").circle(22).extrude(p["epaisseur_grand_bossage"]))
-    part = part.union(cq.Workplane("XY").center(88,12).circle(10).extrude(p["epaisseur_oeillet"]))
+    pg,po=p["pt_alesage_grand"],p["pt_oeillet"]
+    part = part.union(cq.Workplane("XY").center(*pg).circle(p["rayon_disque_grand"]).extrude(p["epaisseur_grand_bossage"]))
+    part = part.union(cq.Workplane("XY").center(*po).circle(p["rayon_bossage_oeillet"]).extrude(p["epaisseur_oeillet"]))
     # Ouverture centrale traversante, arrondis continus sur toute la profondeur.
-    window = (cq.Workplane("XY").center(44,-4)
+    pf=p["pt_fenetre"]
+    window = (cq.Workplane("XY").center(*pf)
               .rect(p["fenetre_largeur"],p["fenetre_hauteur"]).extrude(tall+4)
               .edges("|Z").fillet(p["fenetre_rayon"]))
     part = part.cut(window)
     # Arrondis extérieurs construits par un profil circulaire, sans congé global
     # fragile aux jonctions des surfaces splines. La face inférieure reste plane.
-    rad=2.0
+    rad=p.get("rayon_bords",2.0)
     cap_profile=(cq.Workplane("YZ").moveTo(-28,0).lineTo(22,0)
         .lineTo(22,tall-rad)
         .threePointArc((22-rad*.292893,tall-rad*.292893),(22-rad,tall))
@@ -115,29 +118,38 @@ def build(p):
         .threePointArc((-28+rad*.292893,tall-rad*.292893),(-28,tall-rad))
         .close().extrude(160,both=True))
     part=part.intersect(cap_profile)
-    for x,y,key in [(0,0,"diametre_grand_alesage"),(88,12,"diametre_petit_alesage")]:
+    for pt,key in [(pg,"diametre_grand_alesage"),(po,"diametre_petit_alesage")]:
+        x,y=pt
         r=p[key]/2
         part = part.cut(cylinder(r,tall+4,(x,y,-1),(0,0,1)))
         # Petits chanfreins d'entrée modélisés explicitement, sans affecter les gradins.
-        top=p["epaisseur_grand_bossage"] if x==0 else p["epaisseur_oeillet"]
+        top=p["epaisseur_grand_bossage"] if pt==pg else p["epaisseur_oeillet"]
         cone=cq.Solid.makeCone(r,r+.5,.5,cq.Vector(x,y,top-.5),cq.Vector(0,0,1))
         part=part.cut(cq.Workplane(obj=cone))
     # Gros passage latéral dans une seule paroi, débouchant dans la lumière.
-    part=part.cut(cylinder(p["diametre_trou_lateral_cadre"]/2,16,(44,-32,14),(0,1,0)))
+    pe,pi=p["pt_trou_lateral_cadre_ext"],p["pt_trou_lateral_cadre_int"]
+    zc=p["z_trou_lateral_cadre"]
+    part=part.cut(cylinder(p["diametre_trou_lateral_cadre"]/2,16,(*pe,zc),(0,1,0)))
     # L'élément bombé observé dans la paroi opposée n'est plus un faux trou traversant.
     # Sa nature restant inconnue, il est uniquement figuré par un petit relief solidaire.
-    cap=cq.Workplane(obj=cq.Solid.makeSphere(1.6,cq.Vector(44,10.7,14),angleDegrees1=-90))
+    rc=p["relief_bombe_rayon"]
+    cap=cq.Workplane(obj=cq.Solid.makeSphere(rc,cq.Vector(*p["relief_bombe_centre"]),angleDegrees1=-90))
     part=part.union(cap)
     # Passage radial de l'œillet : il croise son alésage principal, sans traverser l'autre côté.
-    part=part.cut(cylinder(p["diametre_trou_lateral_oeillet"]/2,14,(88,-1,10),(0,1,0)))
-    part=part.cut(entree_arrondie(p["diametre_trou_lateral_cadre"]/2,.65,(44,-28,14)))
-    part=part.cut(entree_arrondie(p["diametre_trou_lateral_oeillet"]/2,.75,(88,2,10)))
+    qe,qi=p["pt_trou_lateral_oeillet_ext"],p["pt_trou_lateral_oeillet_int"]
+    zo=p["z_trou_lateral_oeillet"]
+    part=part.cut(cylinder(p["diametre_trou_lateral_oeillet"]/2,14,(*qe,zo),(0,1,0)))
+    part=part.cut(entree_arrondie(p["diametre_trou_lateral_cadre"]/2,.65,(*pi,zc)))
+    part=part.cut(entree_arrondie(p["diametre_trou_lateral_oeillet"]/2,.75,(*qi,zo)))
     part=part.cut(entree_arrondie(p["diametre_petit_alesage"]/2,.7,
-                                (88,12,p["epaisseur_oeillet"]),axis="-Z"))
-    part=taraudage_visuel(part,p["diametre_trou_lateral_cadre"]/2,
-                         p["pas_filet_cadre"],p["profondeur_filet_cadre"],14,(44,-30,14))
-    part=taraudage_visuel(part,p["diametre_trou_lateral_oeillet"]/2,
-                         p["pas_filet_oeillet"],p["profondeur_filet_oeillet"],12,(88,0,10))
+                                (*po,p["epaisseur_oeillet"]),axis="-Z"))
+    if p.get("taraudages_visuels", True):
+        part=taraudage_visuel(part,p["diametre_trou_lateral_cadre"]/2,
+                             p["pas_filet_cadre"],p["profondeur_filet_cadre"],14,
+                             (pe[0],pe[1]+2,zc))
+        part=taraudage_visuel(part,p["diametre_trou_lateral_oeillet"]/2,
+                             p["pas_filet_oeillet"],p["profondeur_filet_oeillet"],12,
+                             (qe[0],qe[1]+1,zo))
     shape=part.val().clean().scale(p["echelle"])
     if not shape.isValid() or len(shape.Solids()) != 1:
         raise RuntimeError("Le résultat CAO doit être un solide unique valide.")

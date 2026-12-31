@@ -1,6 +1,44 @@
 {
   "statut": "ESTIMATIONS VISUELLES — AUCUNE COTE MESUREE",
   "echelle": 1.0,
+  "pt_alesage_grand": [
+    0,
+    0
+  ],
+  "rayon_disque_grand": 22.0,
+  "pt_oeillet": [
+    88,
+    12
+  ],
+  "rayon_bossage_oeillet": 10.0,
+  "pt_fenetre": [
+    44,
+    -4
+  ],
+  "pt_trou_lateral_cadre_ext": [
+    44,
+    -32
+  ],
+  "pt_trou_lateral_cadre_int": [
+    44,
+    -28
+  ],
+  "z_trou_lateral_cadre": 14.0,
+  "pt_trou_lateral_oeillet_ext": [
+    88,
+    -1
+  ],
+  "pt_trou_lateral_oeillet_int": [
+    88,
+    2
+  ],
+  "z_trou_lateral_oeillet": 10.0,
+  "relief_bombe_centre": [
+    44,
+    10.7,
+    14
+  ],
+  "relief_bombe_rayon": 1.6,
   "epaisseur_base": 8.0,
   "epaisseur_grand_bossage": 14.0,
   "epaisseur_cadre": 24.0,
@@ -13,8 +51,8 @@
   "fenetre_largeur": 28.0,
   "fenetre_hauteur": 28.0,
   "fenetre_rayon": 3.0,
-  "pas_filet_cadre": 1.4,
+  "pas_filet_cadre": 1.814,
   "profondeur_filet_cadre": 0.42,
-  "pas_filet_oeillet": 0.8,
+  "pas_filet_oeillet": 1.058,
   "profondeur_filet_oeillet": 0.25
 }

@@ -1,4 +1,6 @@
-# Traçabilité — Levier de verrouillage
+# Traçabilité — Cam Lever « Locating »
+
+> **⚠ Révision d'identification** : pièce probablement = **5080-35-1** (extension). La matrice ci-dessous reflète l'hypothèse « levier principal » — les lignes FS1–FS9 seront remappées sur les fonctions FS1'–FS6' (`FUNCTIONAL-ANALYSIS.md` §3a) après confirmation du repère gravé.
 
 Matrice maîtresse : chaque fonction est reliée à ses contraintes (K#), ses risques, son mode de vérification et la mesure de relevé qui la lève. C'est l'outil de consolidation M6 et la checklist de validation des variantes.
 

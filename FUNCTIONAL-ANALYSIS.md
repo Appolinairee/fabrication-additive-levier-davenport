@@ -1,6 +1,10 @@
-# Analyse fonctionnelle — Levier de verrouillage (locating lever, Davenport Model B)
+# Analyse fonctionnelle — Cam Lever « Locating » (Davenport Model B)
 
-**Statut** : première passe — déduite de la documentation OEM et des photos. À valider et corriger sur la pièce réelle (voir `PLAN.md`, étape 1).
+> **⚠ Révision d'identification (à confirmer)** : la pièce photographiée est **probablement le 5080-35-1 « CAM LEVER - LOCATING »** — l'**extension** qui prolonge le levier principal 5080-34-1 et porte le galet contre la came — et non le levier principal lui-même. Indices : le slide Howmet la nomme « Cam Lever – Locating » (désignation exacte du 5080-35-1 dans le catalogue ISMS / Parts List Book), la topologie des photos OEM eBay correspond, et sa position sur machine (WA0028) est entre la came et le grand levier. **La certitude exige le repère gravé au relevé.**
+>
+> **Conséquence** : les fonctions FS1–FS9 ci-dessous ont été écrites sous l'hypothèse « levier principal » (verrouille le barillet). Sous l'hypothèse 5080-35-1, la pièce est un **maillon intermédiaire** : elle reçoit l'effort de la came via le galet et le transmet au levier principal — c'est le levier principal qui verrouille les blocs. Les contraintes OEM « bearing 90 %, excentrique 5080-196, goupille 624-1 Ø .250", pin .248" » proviennent de TT-5080-34-1 et **appartiennent vraisemblablement au levier principal, pas à notre pièce**. Elles restent utiles comme contexte du système, mais leur attribution à la pièce étudiée est suspendue jusqu'au relevé.
+>
+> **Statut** : première passe — déduite de la documentation OEM et des photos. À valider et corriger sur la pièce réelle (voir `PLAN.md`, étape 1).
 
 Méthode : bête à cornes → pieuvre (interacteurs) → fonctions de service → fonctions techniques. Sources : `research/part1-locking-lever.md`, nomenclature OEM, tech tips Davenport.
 
@@ -8,7 +12,7 @@ Méthode : bête à cornes → pieuvre (interacteurs) → fonctions de service �
 
 - **À qui** : la machine Davenport Model B (et indirectement l'opérateur/maintenance)
 - **Sur quoi** : le barillet (tête tournante 8-SA) et son système d'indexation
-- **Dans quel but** : verrouiller et localiser le barillet après chaque indexation, pour que les broches soient positionnées avec précision avant usinage — malgré vibrations, huile et cadence (~8 600 index/h)
+- **Dans quel but** : verrouiller et localiser le barillet après chaque indexation, pour que les broches soient positionnées avec précision avant usinage — malgré vibrations, huile et cadence (index 0,4 s ; débit documenté jusqu'à 75 pièces/min)
 - **Validation du besoin** : la pièce est au catalogue OEM (non obsolète) → le besoin de rechange relève de la maintenance de la machine.
 
 ## 2. Pieuvre — interacteurs
@@ -27,6 +31,19 @@ Méthode : bête à cornes → pieuvre (interacteurs) → fonctions de service �
 | Mainteneur | Montage, réglage, remplacement |
 
 ## 3. Fonctions de service (verbe + complément)
+
+### 3a. Sous l'hypothèse dominante — pièce = 5080-35-1 (cam lever / extension)
+
+| Repère | Fonction de service | Type | Interacteur visé |
+|---|---|---|---|
+| FS1' | Suivre la came de localisation et transmettre son mouvement au levier principal | Principale | Came 5080-75-1 → levier 5080-34-1 |
+| FS2' | Maintenir le contact galet/came sur toute la course (pression réglable) | Principale | Galet 5080-36 / axe 5080-37 |
+| FS3' | Reporter l'effort came → levier sans se déformer ni s'user prématurément | Contrainte | Levier principal 5080-34-1 |
+| FS4' | Se fixer sur le levier principal (cam lever screw, bushing screw, socket screw 7/16-14) | Contrainte | Visses 5080-35-1-S / -SB / -SS |
+| FS5' | Résister aux vibrations et à l'huile de coupe | Contrainte | Environnement |
+| FS6' | Rester interchangeable avec la pièce d'origine | Contrainte | Maintenance |
+
+### 3b. Sous l'ancienne hypothèse — pièce = 5080-34-1 (levier principal) — conservée par prudence
 
 | Repère | Fonction de service | Type | Interacteur visé |
 |---|---|---|---|

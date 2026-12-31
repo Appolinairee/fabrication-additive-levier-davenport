@@ -1,5 +1,7 @@
 # Levier Davenport — prototype photographique V3
 
+> **⚠ Identification révisée** : la pièce est **probablement le cam lever 5080-35-1 « CAM LEVER - LOCATING »** (extension du levier principal 5080-34-1), pas le levier principal — à confirmer par le repère gravé. Le modèle reste une maquette de la **forme photographiée**, quel que soit le repère : ses cotes sont des estimations, pas des mesures.
+
 Cette reconstruction permet de comparer la forme et de réaliser une maquette plastique. Elle repose sur les photos de `../part-1/photos/`, notamment les vues de 11.51.07, 12.51.10 (1), 12.51.13 (1), 12.51.20 (2), 12.51.25 et 12.51.31 (1). Les copies de certaines photos ne sont pas des prises de vue supplémentaires.
 
 ## Fichiers utiles
@@ -35,7 +37,7 @@ Environnement local installé dans `.cad-venv` dans le dossier parent, avec CadQ
 .cad-venv/bin/python levier-verrouillage/cad-model/build.py
 ```
 
-Le script produit STEP, STL, maillage JSON et rapport de vérification. Les coordonnées du contour et des centres sont dans `build.py` ; `parameters.json` expose l'échelle, les épaisseurs, les diamètres et la lumière. Après une modification de géométrie, régénérer aussi l’aperçu depuis le STL :
+Le script produit STEP, STL, maillage JSON et rapport de vérification. `parameters.json` pilote tout le modèle mesurable : échelle, épaisseurs, diamètres, fenêtre, pas de filets **et positions des features** (`pt_alesage_grand`, `pt_oeillet`, `pt_fenetre`, `pt_trou_lateral_*`, `z_trou_lateral_*`, `relief_bombe_*`). Restent codés en dur dans `build.py` : le contour 2D (`contour()`), l'enveloppe de hauteur et l'arrondi de bord (`cap_profile`) — à adapter manuellement si les proportions réelles diffèrent. Après une modification de géométrie, régénérer aussi l’aperçu depuis le STL :
 
 ```bash
 .cad-venv/bin/python levier-verrouillage/cad-model/prepare-preview.py
@@ -48,6 +50,21 @@ Les exports utilisent l'API officielle CadQuery : https://cadquery.readthedocs.i
 ## Corrections de la V2
 
 Deux rainures hélicoïdales réelles ont été ajoutées aux passages latéraux. Le grand talon a maintenant une épaisseur continue jusqu’à son bord arrondi ; le disque n’est plus posé sur un socle plus large. L’absence du rebord est vérifiée par un point de contrôle dans le solide, les rainures par leur enlèvement de matière. Les fichiers V1 sont conservés dans `archives/v1/`.
+
+## Variantes A et B
+
+`variants/build-variants.py` génère deux variantes depuis `parameters.json` (mêmes estimations, aucune cote mesurée) :
+
+- **`output/levier-A.*`** — réplique avec surépaisseurs d'usinage : alésages et trous latéraux réduits (0,5 mm/face sur le grand alésage, moins sur les autres) pour re-perçage/alésage après impression. Filets non modélisés (usinés après coup).
+- **`output/levier-B.*`** — DfAM : interfaces identiques à A, formes libérées — coins de fenêtre rayonnés 6 mm, rayons de bord 3,5 mm, base allégée à 6,5 mm, poche de décharge ellipsoïdale dans la zone pleine à droite de la fenêtre. Hypothèses à recaler sur le relevé.
+
+Régénération :
+
+```bash
+.cad-venv/bin/python levier-verrouillage/cad-model/variants/build-variants.py
+```
+
+Le prototype V3 garde ses rainures hélicoïdales illustratives (`taraudages_visuels`, actif par défaut) ; les variantes les désactivent car leurs filets seront usinés. `rayon_bords` est un paramètre de `parameters.json` (défaut 2,0 mm).
 
 ## Corrections de la V3
 
